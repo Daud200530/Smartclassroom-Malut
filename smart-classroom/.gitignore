@@ -12,7 +12,7 @@
 
 # testing
 /coverage
-
+npm install lucide-react
 # next.js
 /.next/
 /out/
