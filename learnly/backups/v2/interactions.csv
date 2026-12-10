@@ -1,0 +1,1507 @@
+student_id,grade,material_id,subject,topic,material_type,quiz_score_before,attempts,study_time_minutes,completion_rate,quiz_score_after,learning_gain,label
+S0001,4,M004,Matematika,Pecahan,Video,9,3,24,0.61,45,36,0
+S0001,4,M005,Matematika,Pecahan,Ringkasan,38,1,34,0.89,63,25,1
+S0001,4,M006,Matematika,Pecahan,Latihan,53,1,5,0.57,66,13,0
+S0001,4,M007,Matematika,Bangun Datar,Video,50,1,32,0.86,78,28,1
+S0001,4,M008,Matematika,Bangun Datar,Ringkasan,29,4,26,0.48,37,8,0
+S0001,4,M009,Matematika,Bangun Datar,Latihan,55,5,27,0.82,71,16,1
+S0001,4,M010,Bahasa Indonesia,Ide Pokok,Video,60,2,5,0.63,76,16,0
+S0001,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,66,5,9,0.5,92,26,0
+S0001,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,87,5,22,0.93,100,13,1
+S0001,4,M013,Bahasa Indonesia,Kosakata,Video,40,3,30,0.88,61,21,1
+S0001,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,82,3,26,0.49,100,18,0
+S0001,4,M015,Bahasa Indonesia,Kosakata,Latihan,73,2,9,0.79,92,19,1
+S0001,4,M019,IPA,Rantai Makanan,Video,54,4,24,0.83,84,30,1
+S0001,4,M020,IPA,Rantai Makanan,Ringkasan,79,5,9,0.86,87,8,1
+S0001,4,M021,IPA,Rantai Makanan,Latihan,59,5,6,0.84,80,21,1
+S0001,4,M022,IPAS,Lingkungan,Video,42,2,35,0.76,71,29,1
+S0001,4,M023,IPAS,Lingkungan,Ringkasan,43,5,28,0.64,63,20,0
+S0001,4,M024,IPAS,Lingkungan,Latihan,40,3,33,0.68,57,17,0
+S0002,6,M004,Matematika,Pecahan,Video,78,5,29,0.74,100,22,1
+S0002,6,M005,Matematika,Pecahan,Ringkasan,64,4,27,0.85,94,30,1
+S0002,6,M006,Matematika,Pecahan,Latihan,43,4,25,0.48,74,31,0
+S0002,6,M010,Bahasa Indonesia,Ide Pokok,Video,65,1,32,0.78,85,20,1
+S0002,6,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,64,4,21,0.65,81,17,0
+S0002,6,M012,Bahasa Indonesia,Ide Pokok,Latihan,53,1,31,0.95,91,38,1
+S0002,6,M013,Bahasa Indonesia,Kosakata,Video,71,3,13,0.92,92,21,1
+S0002,6,M014,Bahasa Indonesia,Kosakata,Ringkasan,61,3,7,0.62,86,25,0
+S0002,6,M015,Bahasa Indonesia,Kosakata,Latihan,89,1,7,0.53,93,4,0
+S0002,6,M016,IPA,Tata Surya,Video,25,4,28,0.51,50,25,0
+S0002,6,M017,IPA,Tata Surya,Ringkasan,10,5,25,0.68,41,31,0
+S0002,6,M018,IPA,Tata Surya,Latihan,12,5,33,0.97,61,49,1
+S0002,6,M019,IPA,Rantai Makanan,Video,35,4,8,0.51,55,20,0
+S0002,6,M020,IPA,Rantai Makanan,Ringkasan,49,3,7,0.65,55,6,0
+S0002,6,M021,IPA,Rantai Makanan,Latihan,56,2,14,0.99,93,37,1
+S0002,6,M022,IPAS,Lingkungan,Video,18,5,8,0.71,45,27,1
+S0002,6,M023,IPAS,Lingkungan,Ringkasan,25,4,7,0.46,43,18,0
+S0002,6,M024,IPAS,Lingkungan,Latihan,42,2,8,0.63,62,20,0
+S0003,3,M007,Matematika,Bangun Datar,Video,49,4,27,0.57,54,5,0
+S0003,3,M008,Matematika,Bangun Datar,Ringkasan,74,4,33,0.97,91,17,1
+S0003,3,M009,Matematika,Bangun Datar,Latihan,56,4,6,0.66,71,15,0
+S0003,3,M013,Bahasa Indonesia,Kosakata,Video,78,1,10,0.81,92,14,1
+S0003,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,64,5,28,0.6,77,13,0
+S0003,3,M015,Bahasa Indonesia,Kosakata,Latihan,76,5,5,0.76,99,23,1
+S0003,3,M022,IPAS,Lingkungan,Video,73,3,24,0.77,92,19,1
+S0003,3,M023,IPAS,Lingkungan,Ringkasan,87,1,34,0.72,100,13,1
+S0003,3,M024,IPAS,Lingkungan,Latihan,83,2,28,0.71,100,17,1
+S0004,5,M004,Matematika,Pecahan,Video,50,5,33,0.79,74,24,1
+S0004,5,M005,Matematika,Pecahan,Ringkasan,50,5,31,0.83,71,21,1
+S0004,5,M006,Matematika,Pecahan,Latihan,53,3,31,0.79,79,26,1
+S0004,5,M007,Matematika,Bangun Datar,Video,32,4,9,0.9,68,36,1
+S0004,5,M008,Matematika,Bangun Datar,Ringkasan,31,5,24,0.64,55,24,0
+S0004,5,M009,Matematika,Bangun Datar,Latihan,47,1,28,0.66,71,24,0
+S0004,5,M010,Bahasa Indonesia,Ide Pokok,Video,67,2,21,0.8,82,15,1
+S0004,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,61,3,34,0.7,67,6,0
+S0004,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,37,5,24,0.64,60,23,0
+S0004,5,M013,Bahasa Indonesia,Kosakata,Video,77,2,32,0.61,96,19,0
+S0004,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,85,2,7,0.5,100,15,0
+S0004,5,M015,Bahasa Indonesia,Kosakata,Latihan,84,1,10,0.54,100,16,0
+S0004,5,M016,IPA,Tata Surya,Video,85,3,21,0.58,100,15,0
+S0004,5,M017,IPA,Tata Surya,Ringkasan,62,2,17,0.9,74,12,1
+S0004,5,M018,IPA,Tata Surya,Latihan,73,5,10,0.49,78,5,0
+S0004,5,M019,IPA,Rantai Makanan,Video,77,3,9,0.62,100,23,0
+S0004,5,M020,IPA,Rantai Makanan,Ringkasan,55,3,20,0.77,82,27,1
+S0004,5,M021,IPA,Rantai Makanan,Latihan,63,3,13,0.89,79,16,1
+S0004,5,M022,IPAS,Lingkungan,Video,80,3,7,0.83,100,20,1
+S0004,5,M023,IPAS,Lingkungan,Ringkasan,49,1,18,0.56,75,26,0
+S0004,5,M024,IPAS,Lingkungan,Latihan,73,3,31,0.82,97,24,1
+S0005,1,M001,Matematika,Penjumlahan,Video,66,2,17,0.97,100,34,1
+S0005,1,M002,Matematika,Penjumlahan,Ringkasan,68,1,18,0.54,87,19,0
+S0005,1,M003,Matematika,Penjumlahan,Latihan,63,4,30,0.66,85,22,0
+S0005,1,M013,Bahasa Indonesia,Kosakata,Video,100,5,16,0.69,100,0,0
+S0005,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,96,1,33,0.56,100,4,0
+S0005,1,M015,Bahasa Indonesia,Kosakata,Latihan,97,3,29,0.99,100,3,0
+S0006,2,M001,Matematika,Penjumlahan,Video,58,4,32,0.74,77,19,1
+S0006,2,M002,Matematika,Penjumlahan,Ringkasan,40,3,28,0.86,70,30,1
+S0006,2,M003,Matematika,Penjumlahan,Latihan,28,5,33,0.58,59,31,0
+S0006,2,M013,Bahasa Indonesia,Kosakata,Video,39,4,16,0.84,80,41,1
+S0006,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,31,3,16,0.92,54,23,1
+S0006,2,M015,Bahasa Indonesia,Kosakata,Latihan,66,5,34,0.94,91,25,1
+S0007,2,M001,Matematika,Penjumlahan,Video,85,4,23,0.85,100,15,1
+S0007,2,M002,Matematika,Penjumlahan,Ringkasan,76,2,12,0.86,100,24,1
+S0007,2,M003,Matematika,Penjumlahan,Latihan,51,1,16,0.87,76,25,1
+S0007,2,M013,Bahasa Indonesia,Kosakata,Video,37,4,22,0.84,70,33,1
+S0007,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,24,3,20,0.83,57,33,1
+S0007,2,M015,Bahasa Indonesia,Kosakata,Latihan,22,2,21,0.77,36,14,1
+S0008,2,M001,Matematika,Penjumlahan,Video,31,4,11,0.99,65,34,1
+S0008,2,M002,Matematika,Penjumlahan,Ringkasan,30,5,16,0.71,59,29,1
+S0008,2,M003,Matematika,Penjumlahan,Latihan,26,4,17,0.45,68,42,0
+S0008,2,M013,Bahasa Indonesia,Kosakata,Video,50,1,22,0.47,62,12,0
+S0008,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,35,1,20,0.83,46,11,1
+S0008,2,M015,Bahasa Indonesia,Kosakata,Latihan,35,3,22,0.76,67,32,1
+S0009,4,M004,Matematika,Pecahan,Video,41,3,20,0.85,70,29,1
+S0009,4,M005,Matematika,Pecahan,Ringkasan,36,3,34,0.55,64,28,0
+S0009,4,M006,Matematika,Pecahan,Latihan,39,2,27,0.55,67,28,0
+S0009,4,M007,Matematika,Bangun Datar,Video,37,3,7,0.62,68,31,0
+S0009,4,M008,Matematika,Bangun Datar,Ringkasan,45,5,34,0.75,66,21,1
+S0009,4,M009,Matematika,Bangun Datar,Latihan,35,2,12,0.92,62,27,1
+S0009,4,M010,Bahasa Indonesia,Ide Pokok,Video,61,2,24,0.77,79,18,1
+S0009,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,65,2,23,0.89,87,22,1
+S0009,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,54,1,7,0.92,69,15,1
+S0009,4,M013,Bahasa Indonesia,Kosakata,Video,42,2,19,0.77,61,19,1
+S0009,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,11,2,30,0.82,39,28,1
+S0009,4,M015,Bahasa Indonesia,Kosakata,Latihan,37,3,18,0.57,65,28,0
+S0009,4,M019,IPA,Rantai Makanan,Video,82,5,19,0.46,100,18,0
+S0009,4,M020,IPA,Rantai Makanan,Ringkasan,76,2,12,0.95,97,21,1
+S0009,4,M021,IPA,Rantai Makanan,Latihan,69,3,32,0.65,83,14,0
+S0009,4,M022,IPAS,Lingkungan,Video,54,1,27,0.72,80,26,1
+S0009,4,M023,IPAS,Lingkungan,Ringkasan,23,5,35,0.92,47,24,1
+S0009,4,M024,IPAS,Lingkungan,Latihan,79,1,29,0.69,89,10,0
+S0010,3,M007,Matematika,Bangun Datar,Video,87,1,27,0.68,99,12,0
+S0010,3,M008,Matematika,Bangun Datar,Ringkasan,57,4,13,0.69,85,28,0
+S0010,3,M009,Matematika,Bangun Datar,Latihan,48,2,13,0.82,60,12,1
+S0010,3,M013,Bahasa Indonesia,Kosakata,Video,65,2,28,0.83,86,21,1
+S0010,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,57,5,32,0.77,75,18,1
+S0010,3,M015,Bahasa Indonesia,Kosakata,Latihan,47,4,31,0.97,78,31,1
+S0010,3,M022,IPAS,Lingkungan,Video,48,3,11,0.5,75,27,0
+S0010,3,M023,IPAS,Lingkungan,Ringkasan,66,4,11,0.99,100,34,1
+S0010,3,M024,IPAS,Lingkungan,Latihan,38,5,7,0.7,62,24,1
+S0011,4,M004,Matematika,Pecahan,Video,24,4,18,1.0,55,31,1
+S0011,4,M005,Matematika,Pecahan,Ringkasan,7,4,32,0.68,32,25,0
+S0011,4,M006,Matematika,Pecahan,Latihan,7,4,7,0.78,34,27,1
+S0011,4,M007,Matematika,Bangun Datar,Video,62,4,28,0.69,94,32,0
+S0011,4,M008,Matematika,Bangun Datar,Ringkasan,57,5,27,0.84,73,16,1
+S0011,4,M009,Matematika,Bangun Datar,Latihan,64,3,9,0.59,95,31,0
+S0011,4,M010,Bahasa Indonesia,Ide Pokok,Video,70,5,11,0.84,92,22,1
+S0011,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,73,5,29,0.99,96,23,1
+S0011,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,70,5,10,0.76,97,27,1
+S0011,4,M013,Bahasa Indonesia,Kosakata,Video,28,4,6,0.62,48,20,0
+S0011,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,23,5,9,0.88,44,21,1
+S0011,4,M015,Bahasa Indonesia,Kosakata,Latihan,34,2,20,0.51,58,24,0
+S0011,4,M019,IPA,Rantai Makanan,Video,90,2,11,0.66,90,0,0
+S0011,4,M020,IPA,Rantai Makanan,Ringkasan,88,1,34,0.64,100,12,0
+S0011,4,M021,IPA,Rantai Makanan,Latihan,79,1,32,0.52,78,-1,0
+S0011,4,M022,IPAS,Lingkungan,Video,90,4,16,0.62,99,9,0
+S0011,4,M023,IPAS,Lingkungan,Ringkasan,80,4,23,0.47,87,7,0
+S0011,4,M024,IPAS,Lingkungan,Latihan,96,2,34,0.89,100,4,0
+S0012,3,M007,Matematika,Bangun Datar,Video,78,2,19,0.65,93,15,0
+S0012,3,M008,Matematika,Bangun Datar,Ringkasan,76,5,22,0.52,87,11,0
+S0012,3,M009,Matematika,Bangun Datar,Latihan,90,4,11,0.54,100,10,0
+S0012,3,M013,Bahasa Indonesia,Kosakata,Video,54,5,27,0.97,81,27,1
+S0012,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,40,5,24,0.89,75,35,1
+S0012,3,M015,Bahasa Indonesia,Kosakata,Latihan,70,2,10,0.99,89,19,1
+S0012,3,M022,IPAS,Lingkungan,Video,24,5,17,0.69,50,26,0
+S0012,3,M023,IPAS,Lingkungan,Ringkasan,32,1,8,0.7,38,6,0
+S0012,3,M024,IPAS,Lingkungan,Latihan,26,3,18,0.7,48,22,1
+S0013,2,M001,Matematika,Penjumlahan,Video,41,5,33,0.53,72,31,0
+S0013,2,M002,Matematika,Penjumlahan,Ringkasan,50,3,22,0.95,74,24,1
+S0013,2,M003,Matematika,Penjumlahan,Latihan,53,3,32,0.48,63,10,0
+S0013,2,M013,Bahasa Indonesia,Kosakata,Video,42,2,16,0.98,61,19,1
+S0013,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,47,1,22,0.96,64,17,1
+S0013,2,M015,Bahasa Indonesia,Kosakata,Latihan,99,2,33,0.74,100,1,0
+S0014,1,M001,Matematika,Penjumlahan,Video,23,2,33,0.6,48,25,0
+S0014,1,M002,Matematika,Penjumlahan,Ringkasan,20,2,13,0.68,47,27,0
+S0014,1,M003,Matematika,Penjumlahan,Latihan,33,2,5,0.66,46,13,0
+S0014,1,M013,Bahasa Indonesia,Kosakata,Video,71,3,25,0.92,91,20,1
+S0014,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,73,2,5,0.77,83,10,1
+S0014,1,M015,Bahasa Indonesia,Kosakata,Latihan,91,5,9,0.87,100,9,1
+S0015,2,M001,Matematika,Penjumlahan,Video,44,2,23,0.62,63,19,0
+S0015,2,M002,Matematika,Penjumlahan,Ringkasan,37,5,11,0.7,56,19,1
+S0015,2,M003,Matematika,Penjumlahan,Latihan,22,4,18,0.76,46,24,1
+S0015,2,M013,Bahasa Indonesia,Kosakata,Video,62,2,23,0.85,77,15,1
+S0015,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,51,4,26,0.7,83,32,1
+S0015,2,M015,Bahasa Indonesia,Kosakata,Latihan,69,3,20,0.83,95,26,1
+S0016,6,M004,Matematika,Pecahan,Video,47,1,5,0.61,48,1,0
+S0016,6,M005,Matematika,Pecahan,Ringkasan,31,2,21,0.65,54,23,0
+S0016,6,M006,Matematika,Pecahan,Latihan,65,3,30,0.56,80,15,0
+S0016,6,M010,Bahasa Indonesia,Ide Pokok,Video,60,4,16,0.47,73,13,0
+S0016,6,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,69,3,16,0.54,81,12,0
+S0016,6,M012,Bahasa Indonesia,Ide Pokok,Latihan,79,4,27,0.54,100,21,0
+S0016,6,M013,Bahasa Indonesia,Kosakata,Video,47,5,25,0.78,71,24,1
+S0016,6,M014,Bahasa Indonesia,Kosakata,Ringkasan,63,3,24,0.62,82,19,0
+S0016,6,M015,Bahasa Indonesia,Kosakata,Latihan,40,4,14,0.71,65,25,1
+S0016,6,M016,IPA,Tata Surya,Video,74,3,7,0.47,90,16,0
+S0016,6,M017,IPA,Tata Surya,Ringkasan,93,4,24,0.84,100,7,0
+S0016,6,M018,IPA,Tata Surya,Latihan,65,2,25,0.78,67,2,0
+S0016,6,M019,IPA,Rantai Makanan,Video,51,3,30,0.75,74,23,1
+S0016,6,M020,IPA,Rantai Makanan,Ringkasan,63,4,14,0.77,88,25,1
+S0016,6,M021,IPA,Rantai Makanan,Latihan,81,4,35,0.75,100,19,1
+S0016,6,M022,IPAS,Lingkungan,Video,47,2,19,0.69,67,20,0
+S0016,6,M023,IPAS,Lingkungan,Ringkasan,26,3,33,0.75,56,30,1
+S0016,6,M024,IPAS,Lingkungan,Latihan,40,1,7,0.45,50,10,0
+S0017,5,M004,Matematika,Pecahan,Video,44,5,17,0.64,58,14,0
+S0017,5,M005,Matematika,Pecahan,Ringkasan,55,3,11,0.78,81,26,1
+S0017,5,M006,Matematika,Pecahan,Latihan,77,4,10,0.6,96,19,0
+S0017,5,M007,Matematika,Bangun Datar,Video,22,1,23,0.47,52,30,0
+S0017,5,M008,Matematika,Bangun Datar,Ringkasan,37,5,26,0.93,69,32,1
+S0017,5,M009,Matematika,Bangun Datar,Latihan,36,3,30,0.93,61,25,1
+S0017,5,M010,Bahasa Indonesia,Ide Pokok,Video,76,3,31,0.77,100,24,1
+S0017,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,89,3,25,0.94,100,11,1
+S0017,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,100,2,34,0.65,100,0,0
+S0017,5,M013,Bahasa Indonesia,Kosakata,Video,35,3,14,0.99,58,23,1
+S0017,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,38,5,13,0.49,54,16,0
+S0017,5,M015,Bahasa Indonesia,Kosakata,Latihan,16,4,22,0.85,42,26,1
+S0017,5,M016,IPA,Tata Surya,Video,28,1,31,0.84,48,20,1
+S0017,5,M017,IPA,Tata Surya,Ringkasan,19,5,9,0.46,31,12,0
+S0017,5,M018,IPA,Tata Surya,Latihan,31,2,16,0.72,63,32,1
+S0017,5,M019,IPA,Rantai Makanan,Video,52,4,8,0.59,86,34,0
+S0017,5,M020,IPA,Rantai Makanan,Ringkasan,57,3,26,0.86,73,16,1
+S0017,5,M021,IPA,Rantai Makanan,Latihan,46,4,7,0.72,72,26,1
+S0017,5,M022,IPAS,Lingkungan,Video,85,1,32,0.89,100,15,1
+S0017,5,M023,IPAS,Lingkungan,Ringkasan,75,5,11,0.83,88,13,1
+S0017,5,M024,IPAS,Lingkungan,Latihan,69,2,27,0.7,100,31,1
+S0018,5,M004,Matematika,Pecahan,Video,74,2,30,0.92,95,21,1
+S0018,5,M005,Matematika,Pecahan,Ringkasan,98,3,30,0.91,100,2,0
+S0018,5,M006,Matematika,Pecahan,Latihan,87,3,30,0.98,100,13,1
+S0018,5,M007,Matematika,Bangun Datar,Video,73,2,13,0.53,75,2,0
+S0018,5,M008,Matematika,Bangun Datar,Ringkasan,62,5,12,0.73,63,1,0
+S0018,5,M009,Matematika,Bangun Datar,Latihan,48,1,23,0.6,76,28,0
+S0018,5,M010,Bahasa Indonesia,Ide Pokok,Video,82,3,31,0.67,94,12,0
+S0018,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,69,5,12,0.53,75,6,0
+S0018,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,77,3,15,0.72,90,13,1
+S0018,5,M013,Bahasa Indonesia,Kosakata,Video,90,4,28,0.73,100,10,1
+S0018,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,88,3,9,0.89,100,12,1
+S0018,5,M015,Bahasa Indonesia,Kosakata,Latihan,83,1,27,0.73,100,17,1
+S0018,5,M016,IPA,Tata Surya,Video,52,3,10,0.72,71,19,1
+S0018,5,M017,IPA,Tata Surya,Ringkasan,60,2,33,0.79,77,17,1
+S0018,5,M018,IPA,Tata Surya,Latihan,50,2,20,0.83,75,25,1
+S0018,5,M019,IPA,Rantai Makanan,Video,83,2,12,0.96,100,17,1
+S0018,5,M020,IPA,Rantai Makanan,Ringkasan,77,1,8,0.96,100,23,1
+S0018,5,M021,IPA,Rantai Makanan,Latihan,73,1,11,0.91,100,27,1
+S0018,5,M022,IPAS,Lingkungan,Video,88,4,13,0.88,100,12,1
+S0018,5,M023,IPAS,Lingkungan,Ringkasan,85,4,25,0.56,85,0,0
+S0018,5,M024,IPAS,Lingkungan,Latihan,83,2,30,0.91,100,17,1
+S0019,5,M004,Matematika,Pecahan,Video,53,4,24,0.82,70,17,1
+S0019,5,M005,Matematika,Pecahan,Ringkasan,56,4,15,0.79,74,18,1
+S0019,5,M006,Matematika,Pecahan,Latihan,53,1,21,0.99,75,22,1
+S0019,5,M007,Matematika,Bangun Datar,Video,72,4,20,0.7,92,20,1
+S0019,5,M008,Matematika,Bangun Datar,Ringkasan,56,1,30,0.63,55,-1,0
+S0019,5,M009,Matematika,Bangun Datar,Latihan,68,3,14,0.5,78,10,0
+S0019,5,M010,Bahasa Indonesia,Ide Pokok,Video,100,4,29,0.79,100,0,0
+S0019,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,65,1,20,0.69,71,6,0
+S0019,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,84,5,13,0.92,100,16,1
+S0019,5,M013,Bahasa Indonesia,Kosakata,Video,65,2,10,0.73,99,34,1
+S0019,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,60,1,22,0.73,73,13,1
+S0019,5,M015,Bahasa Indonesia,Kosakata,Latihan,67,4,33,0.75,92,25,1
+S0019,5,M016,IPA,Tata Surya,Video,68,2,26,0.83,90,22,1
+S0019,5,M017,IPA,Tata Surya,Ringkasan,51,4,26,0.78,81,30,1
+S0019,5,M018,IPA,Tata Surya,Latihan,80,1,22,0.47,94,14,0
+S0019,5,M019,IPA,Rantai Makanan,Video,60,5,5,0.59,83,23,0
+S0019,5,M020,IPA,Rantai Makanan,Ringkasan,57,4,32,0.65,79,22,0
+S0019,5,M021,IPA,Rantai Makanan,Latihan,41,2,34,0.97,69,28,1
+S0019,5,M022,IPAS,Lingkungan,Video,1,2,30,0.98,31,30,1
+S0019,5,M023,IPAS,Lingkungan,Ringkasan,7,4,9,0.75,28,21,1
+S0019,5,M024,IPAS,Lingkungan,Latihan,30,3,32,0.53,54,24,0
+S0020,1,M001,Matematika,Penjumlahan,Video,43,5,11,0.87,66,23,1
+S0020,1,M002,Matematika,Penjumlahan,Ringkasan,42,4,15,0.99,62,20,1
+S0020,1,M003,Matematika,Penjumlahan,Latihan,36,3,11,0.53,61,25,0
+S0020,1,M013,Bahasa Indonesia,Kosakata,Video,31,1,19,0.73,58,27,1
+S0020,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,45,2,33,0.99,66,21,1
+S0020,1,M015,Bahasa Indonesia,Kosakata,Latihan,63,1,14,0.64,88,25,0
+S0021,1,M001,Matematika,Penjumlahan,Video,24,4,32,0.66,56,32,0
+S0021,1,M002,Matematika,Penjumlahan,Ringkasan,51,1,16,0.99,76,25,1
+S0021,1,M003,Matematika,Penjumlahan,Latihan,42,4,22,0.68,75,33,0
+S0021,1,M013,Bahasa Indonesia,Kosakata,Video,42,3,32,0.97,62,20,1
+S0021,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,42,2,10,0.49,61,19,0
+S0021,1,M015,Bahasa Indonesia,Kosakata,Latihan,45,3,27,0.87,75,30,1
+S0022,6,M004,Matematika,Pecahan,Video,55,5,7,0.99,85,30,1
+S0022,6,M005,Matematika,Pecahan,Ringkasan,20,1,23,0.76,38,18,1
+S0022,6,M006,Matematika,Pecahan,Latihan,40,1,25,0.47,47,7,0
+S0022,6,M010,Bahasa Indonesia,Ide Pokok,Video,35,4,32,0.78,60,25,1
+S0022,6,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,41,5,23,0.57,57,16,0
+S0022,6,M012,Bahasa Indonesia,Ide Pokok,Latihan,42,5,19,0.86,69,27,1
+S0022,6,M013,Bahasa Indonesia,Kosakata,Video,59,3,18,0.98,88,29,1
+S0022,6,M014,Bahasa Indonesia,Kosakata,Ringkasan,61,4,6,0.84,76,15,1
+S0022,6,M015,Bahasa Indonesia,Kosakata,Latihan,60,2,11,0.57,74,14,0
+S0022,6,M016,IPA,Tata Surya,Video,68,5,25,0.71,90,22,1
+S0022,6,M017,IPA,Tata Surya,Ringkasan,44,5,32,0.49,69,25,0
+S0022,6,M018,IPA,Tata Surya,Latihan,69,3,6,0.67,97,28,0
+S0022,6,M019,IPA,Rantai Makanan,Video,31,3,35,0.94,52,21,1
+S0022,6,M020,IPA,Rantai Makanan,Ringkasan,32,3,31,0.93,65,33,1
+S0022,6,M021,IPA,Rantai Makanan,Latihan,12,2,17,0.69,27,15,0
+S0022,6,M022,IPAS,Lingkungan,Video,67,3,5,0.61,76,9,0
+S0022,6,M023,IPAS,Lingkungan,Ringkasan,76,5,34,0.9,100,24,1
+S0022,6,M024,IPAS,Lingkungan,Latihan,83,3,23,0.65,100,17,0
+S0023,6,M004,Matematika,Pecahan,Video,22,1,24,0.66,56,34,0
+S0023,6,M005,Matematika,Pecahan,Ringkasan,25,4,20,0.53,38,13,0
+S0023,6,M006,Matematika,Pecahan,Latihan,48,3,33,0.59,59,11,0
+S0023,6,M010,Bahasa Indonesia,Ide Pokok,Video,67,1,30,0.62,62,-5,0
+S0023,6,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,56,5,24,0.59,75,19,0
+S0023,6,M012,Bahasa Indonesia,Ide Pokok,Latihan,46,1,28,0.92,64,18,1
+S0023,6,M013,Bahasa Indonesia,Kosakata,Video,36,3,18,0.64,68,32,0
+S0023,6,M014,Bahasa Indonesia,Kosakata,Ringkasan,46,4,18,0.76,59,13,1
+S0023,6,M015,Bahasa Indonesia,Kosakata,Latihan,14,5,13,0.54,28,14,0
+S0023,6,M016,IPA,Tata Surya,Video,77,1,12,0.45,88,11,0
+S0023,6,M017,IPA,Tata Surya,Ringkasan,57,1,22,0.5,64,7,0
+S0023,6,M018,IPA,Tata Surya,Latihan,72,5,23,0.8,91,19,1
+S0023,6,M019,IPA,Rantai Makanan,Video,71,3,10,0.77,100,29,1
+S0023,6,M020,IPA,Rantai Makanan,Ringkasan,97,1,9,0.74,100,3,0
+S0023,6,M021,IPA,Rantai Makanan,Latihan,69,5,21,0.57,100,31,0
+S0023,6,M022,IPAS,Lingkungan,Video,53,3,22,0.86,80,27,1
+S0023,6,M023,IPAS,Lingkungan,Ringkasan,60,3,10,0.53,73,13,0
+S0023,6,M024,IPAS,Lingkungan,Latihan,69,3,27,0.73,91,22,1
+S0024,1,M001,Matematika,Penjumlahan,Video,81,5,21,0.5,87,6,0
+S0024,1,M002,Matematika,Penjumlahan,Ringkasan,59,4,33,0.7,77,18,1
+S0024,1,M003,Matematika,Penjumlahan,Latihan,70,2,14,0.59,82,12,0
+S0024,1,M013,Bahasa Indonesia,Kosakata,Video,60,5,32,0.64,77,17,0
+S0024,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,56,4,24,0.9,81,25,1
+S0024,1,M015,Bahasa Indonesia,Kosakata,Latihan,74,5,29,0.86,83,9,1
+S0025,2,M001,Matematika,Penjumlahan,Video,60,4,11,0.81,82,22,1
+S0025,2,M002,Matematika,Penjumlahan,Ringkasan,56,2,22,0.85,75,19,1
+S0025,2,M003,Matematika,Penjumlahan,Latihan,59,4,29,0.58,85,26,0
+S0025,2,M013,Bahasa Indonesia,Kosakata,Video,14,5,27,0.79,35,21,1
+S0025,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,37,3,17,0.87,64,27,1
+S0025,2,M015,Bahasa Indonesia,Kosakata,Latihan,46,2,34,0.54,64,18,0
+S0026,2,M001,Matematika,Penjumlahan,Video,51,1,25,0.91,78,27,1
+S0026,2,M002,Matematika,Penjumlahan,Ringkasan,58,4,29,0.94,73,15,1
+S0026,2,M003,Matematika,Penjumlahan,Latihan,36,5,34,0.76,65,29,1
+S0026,2,M013,Bahasa Indonesia,Kosakata,Video,89,1,8,0.5,100,11,0
+S0026,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,84,4,33,0.76,94,10,1
+S0026,2,M015,Bahasa Indonesia,Kosakata,Latihan,65,3,6,0.61,92,27,0
+S0027,1,M001,Matematika,Penjumlahan,Video,68,1,6,0.9,84,16,1
+S0027,1,M002,Matematika,Penjumlahan,Ringkasan,76,3,26,0.71,95,19,1
+S0027,1,M003,Matematika,Penjumlahan,Latihan,70,5,17,0.65,83,13,0
+S0027,1,M013,Bahasa Indonesia,Kosakata,Video,25,3,29,0.77,59,34,1
+S0027,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,50,5,25,0.61,64,14,0
+S0027,1,M015,Bahasa Indonesia,Kosakata,Latihan,20,3,17,0.92,53,33,1
+S0028,1,M001,Matematika,Penjumlahan,Video,53,1,10,0.91,77,24,1
+S0028,1,M002,Matematika,Penjumlahan,Ringkasan,59,4,22,0.83,87,28,1
+S0028,1,M003,Matematika,Penjumlahan,Latihan,64,1,34,0.55,78,14,0
+S0028,1,M013,Bahasa Indonesia,Kosakata,Video,44,4,35,0.98,62,18,1
+S0028,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,36,2,8,0.73,52,16,1
+S0028,1,M015,Bahasa Indonesia,Kosakata,Latihan,17,5,28,0.46,45,28,0
+S0029,3,M007,Matematika,Bangun Datar,Video,55,2,25,0.73,82,27,1
+S0029,3,M008,Matematika,Bangun Datar,Ringkasan,40,1,18,0.8,61,21,1
+S0029,3,M009,Matematika,Bangun Datar,Latihan,44,5,25,0.46,62,18,0
+S0029,3,M013,Bahasa Indonesia,Kosakata,Video,70,2,15,0.9,85,15,1
+S0029,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,73,1,34,0.7,92,19,1
+S0029,3,M015,Bahasa Indonesia,Kosakata,Latihan,54,4,35,0.77,84,30,1
+S0029,3,M022,IPAS,Lingkungan,Video,78,5,28,0.86,100,22,1
+S0029,3,M023,IPAS,Lingkungan,Ringkasan,77,1,5,0.57,89,12,0
+S0029,3,M024,IPAS,Lingkungan,Latihan,86,4,23,0.76,97,11,1
+S0030,5,M004,Matematika,Pecahan,Video,36,4,13,0.98,66,30,1
+S0030,5,M005,Matematika,Pecahan,Ringkasan,0,5,18,0.47,11,11,0
+S0030,5,M006,Matematika,Pecahan,Latihan,25,3,33,0.6,42,17,0
+S0030,5,M007,Matematika,Bangun Datar,Video,38,1,27,0.57,53,15,0
+S0030,5,M008,Matematika,Bangun Datar,Ringkasan,33,5,10,0.81,66,33,1
+S0030,5,M009,Matematika,Bangun Datar,Latihan,45,1,14,0.82,83,38,1
+S0030,5,M010,Bahasa Indonesia,Ide Pokok,Video,51,2,28,0.98,85,34,1
+S0030,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,70,5,8,0.64,88,18,0
+S0030,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,94,1,35,0.91,100,6,0
+S0030,5,M013,Bahasa Indonesia,Kosakata,Video,56,4,16,0.94,88,32,1
+S0030,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,53,1,27,0.79,73,20,1
+S0030,5,M015,Bahasa Indonesia,Kosakata,Latihan,56,3,16,0.7,93,37,1
+S0030,5,M016,IPA,Tata Surya,Video,93,1,26,1.0,100,7,0
+S0030,5,M017,IPA,Tata Surya,Ringkasan,59,2,7,0.46,61,2,0
+S0030,5,M018,IPA,Tata Surya,Latihan,59,3,11,0.65,80,21,0
+S0030,5,M019,IPA,Rantai Makanan,Video,69,3,12,0.58,92,23,0
+S0030,5,M020,IPA,Rantai Makanan,Ringkasan,69,2,19,0.63,76,7,0
+S0030,5,M021,IPA,Rantai Makanan,Latihan,52,3,16,0.83,82,30,1
+S0030,5,M022,IPAS,Lingkungan,Video,22,3,16,0.76,45,23,1
+S0030,5,M023,IPAS,Lingkungan,Ringkasan,11,2,25,0.85,28,17,1
+S0030,5,M024,IPAS,Lingkungan,Latihan,41,2,35,0.54,70,29,0
+S0031,4,M004,Matematika,Pecahan,Video,44,5,16,0.46,59,15,0
+S0031,4,M005,Matematika,Pecahan,Ringkasan,47,4,7,0.87,73,26,1
+S0031,4,M006,Matematika,Pecahan,Latihan,66,5,20,0.95,98,32,1
+S0031,4,M007,Matematika,Bangun Datar,Video,39,1,28,0.85,62,23,1
+S0031,4,M008,Matematika,Bangun Datar,Ringkasan,46,4,9,0.9,73,27,1
+S0031,4,M009,Matematika,Bangun Datar,Latihan,49,4,29,0.74,83,34,1
+S0031,4,M010,Bahasa Indonesia,Ide Pokok,Video,83,1,31,0.5,95,12,0
+S0031,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,68,5,8,0.89,87,19,1
+S0031,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,88,2,7,0.86,100,12,1
+S0031,4,M013,Bahasa Indonesia,Kosakata,Video,76,3,31,0.71,97,21,1
+S0031,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,44,3,13,0.57,58,14,0
+S0031,4,M015,Bahasa Indonesia,Kosakata,Latihan,51,2,27,0.63,65,14,0
+S0031,4,M019,IPA,Rantai Makanan,Video,46,1,34,0.94,79,33,1
+S0031,4,M020,IPA,Rantai Makanan,Ringkasan,76,5,11,0.7,100,24,1
+S0031,4,M021,IPA,Rantai Makanan,Latihan,67,4,22,0.57,88,21,0
+S0031,4,M022,IPAS,Lingkungan,Video,57,2,29,0.6,80,23,0
+S0031,4,M023,IPAS,Lingkungan,Ringkasan,51,4,32,0.77,69,18,1
+S0031,4,M024,IPAS,Lingkungan,Latihan,27,5,18,0.69,68,41,0
+S0032,1,M001,Matematika,Penjumlahan,Video,58,2,17,0.57,73,15,0
+S0032,1,M002,Matematika,Penjumlahan,Ringkasan,64,5,7,0.76,87,23,1
+S0032,1,M003,Matematika,Penjumlahan,Latihan,62,5,27,0.56,93,31,0
+S0032,1,M013,Bahasa Indonesia,Kosakata,Video,37,4,15,0.69,60,23,0
+S0032,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,45,3,29,0.82,61,16,1
+S0032,1,M015,Bahasa Indonesia,Kosakata,Latihan,46,5,19,0.99,76,30,1
+S0033,3,M007,Matematika,Bangun Datar,Video,15,4,8,0.57,41,26,0
+S0033,3,M008,Matematika,Bangun Datar,Ringkasan,31,3,17,0.49,54,23,0
+S0033,3,M009,Matematika,Bangun Datar,Latihan,39,3,23,0.79,55,16,1
+S0033,3,M013,Bahasa Indonesia,Kosakata,Video,53,1,11,0.55,63,10,0
+S0033,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,69,5,33,0.98,88,19,1
+S0033,3,M015,Bahasa Indonesia,Kosakata,Latihan,55,1,32,0.46,78,23,0
+S0033,3,M022,IPAS,Lingkungan,Video,18,5,9,0.75,27,9,1
+S0033,3,M023,IPAS,Lingkungan,Ringkasan,31,2,14,0.76,60,29,1
+S0033,3,M024,IPAS,Lingkungan,Latihan,33,3,21,0.67,54,21,0
+S0034,1,M001,Matematika,Penjumlahan,Video,52,3,21,0.86,68,16,1
+S0034,1,M002,Matematika,Penjumlahan,Ringkasan,21,1,15,0.71,32,11,1
+S0034,1,M003,Matematika,Penjumlahan,Latihan,41,1,16,0.52,48,7,0
+S0034,1,M013,Bahasa Indonesia,Kosakata,Video,45,2,10,0.69,55,10,0
+S0034,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,28,4,30,0.91,51,23,1
+S0034,1,M015,Bahasa Indonesia,Kosakata,Latihan,58,5,24,0.85,85,27,1
+S0035,1,M001,Matematika,Penjumlahan,Video,28,4,20,0.6,42,14,0
+S0035,1,M002,Matematika,Penjumlahan,Ringkasan,58,4,17,0.62,90,32,0
+S0035,1,M003,Matematika,Penjumlahan,Latihan,29,3,31,0.85,58,29,1
+S0035,1,M013,Bahasa Indonesia,Kosakata,Video,85,5,12,0.8,98,13,1
+S0035,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,60,1,24,0.87,80,20,1
+S0035,1,M015,Bahasa Indonesia,Kosakata,Latihan,76,3,9,0.56,98,22,0
+S0036,1,M001,Matematika,Penjumlahan,Video,32,1,22,0.73,60,28,1
+S0036,1,M002,Matematika,Penjumlahan,Ringkasan,39,5,12,0.63,50,11,0
+S0036,1,M003,Matematika,Penjumlahan,Latihan,39,3,23,1.0,80,41,1
+S0036,1,M013,Bahasa Indonesia,Kosakata,Video,56,4,31,0.52,62,6,0
+S0036,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,63,2,18,0.69,79,16,0
+S0036,1,M015,Bahasa Indonesia,Kosakata,Latihan,40,1,11,0.81,56,16,1
+S0037,1,M001,Matematika,Penjumlahan,Video,71,2,13,0.76,88,17,1
+S0037,1,M002,Matematika,Penjumlahan,Ringkasan,100,5,26,0.93,100,0,0
+S0037,1,M003,Matematika,Penjumlahan,Latihan,91,3,28,0.67,100,9,0
+S0037,1,M013,Bahasa Indonesia,Kosakata,Video,37,3,13,0.95,57,20,1
+S0037,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,47,2,20,0.93,73,26,1
+S0037,1,M015,Bahasa Indonesia,Kosakata,Latihan,60,3,14,0.9,82,22,1
+S0038,5,M004,Matematika,Pecahan,Video,43,5,9,0.97,58,15,1
+S0038,5,M005,Matematika,Pecahan,Ringkasan,71,4,30,0.66,91,20,0
+S0038,5,M006,Matematika,Pecahan,Latihan,48,4,28,0.78,79,31,1
+S0038,5,M007,Matematika,Bangun Datar,Video,63,3,21,0.89,84,21,1
+S0038,5,M008,Matematika,Bangun Datar,Ringkasan,64,1,6,0.73,79,15,1
+S0038,5,M009,Matematika,Bangun Datar,Latihan,65,4,10,0.67,94,29,0
+S0038,5,M010,Bahasa Indonesia,Ide Pokok,Video,72,3,9,0.54,85,13,0
+S0038,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,97,3,7,0.48,99,2,0
+S0038,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,81,1,26,0.97,99,18,1
+S0038,5,M013,Bahasa Indonesia,Kosakata,Video,15,2,26,0.46,45,30,0
+S0038,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,23,3,12,0.53,36,13,0
+S0038,5,M015,Bahasa Indonesia,Kosakata,Latihan,28,3,28,0.55,41,13,0
+S0038,5,M016,IPA,Tata Surya,Video,30,1,34,0.63,61,31,0
+S0038,5,M017,IPA,Tata Surya,Ringkasan,47,4,11,0.52,66,19,0
+S0038,5,M018,IPA,Tata Surya,Latihan,48,5,22,0.81,63,15,1
+S0038,5,M019,IPA,Rantai Makanan,Video,63,3,23,0.53,80,17,0
+S0038,5,M020,IPA,Rantai Makanan,Ringkasan,62,2,24,0.95,76,14,1
+S0038,5,M021,IPA,Rantai Makanan,Latihan,61,2,14,0.77,86,25,1
+S0038,5,M022,IPAS,Lingkungan,Video,43,1,17,0.72,49,6,0
+S0038,5,M023,IPAS,Lingkungan,Ringkasan,70,5,5,0.61,85,15,0
+S0038,5,M024,IPAS,Lingkungan,Latihan,26,1,30,0.74,49,23,1
+S0039,1,M001,Matematika,Penjumlahan,Video,48,3,29,0.74,69,21,1
+S0039,1,M002,Matematika,Penjumlahan,Ringkasan,15,2,19,0.62,33,18,0
+S0039,1,M003,Matematika,Penjumlahan,Latihan,34,4,31,0.81,63,29,1
+S0039,1,M013,Bahasa Indonesia,Kosakata,Video,93,5,21,0.52,100,7,0
+S0039,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,90,3,27,0.55,98,8,0
+S0039,1,M015,Bahasa Indonesia,Kosakata,Latihan,70,3,6,0.57,81,11,0
+S0040,1,M001,Matematika,Penjumlahan,Video,62,5,9,0.72,86,24,1
+S0040,1,M002,Matematika,Penjumlahan,Ringkasan,36,5,9,0.49,38,2,0
+S0040,1,M003,Matematika,Penjumlahan,Latihan,45,2,10,0.69,62,17,0
+S0040,1,M013,Bahasa Indonesia,Kosakata,Video,61,1,14,0.82,80,19,1
+S0040,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,69,5,6,0.74,88,19,1
+S0040,1,M015,Bahasa Indonesia,Kosakata,Latihan,38,3,16,0.78,76,38,1
+S0041,3,M007,Matematika,Bangun Datar,Video,43,3,22,0.84,60,17,1
+S0041,3,M008,Matematika,Bangun Datar,Ringkasan,51,2,8,0.79,64,13,1
+S0041,3,M009,Matematika,Bangun Datar,Latihan,34,2,18,0.85,63,29,1
+S0041,3,M013,Bahasa Indonesia,Kosakata,Video,59,3,33,0.79,82,23,1
+S0041,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,61,1,23,0.59,64,3,0
+S0041,3,M015,Bahasa Indonesia,Kosakata,Latihan,60,2,19,0.88,84,24,1
+S0041,3,M022,IPAS,Lingkungan,Video,61,1,13,0.78,80,19,1
+S0041,3,M023,IPAS,Lingkungan,Ringkasan,44,4,16,0.96,67,23,1
+S0041,3,M024,IPAS,Lingkungan,Latihan,41,1,22,0.93,71,30,1
+S0042,1,M001,Matematika,Penjumlahan,Video,78,4,19,0.7,89,11,1
+S0042,1,M002,Matematika,Penjumlahan,Ringkasan,76,3,5,0.69,98,22,0
+S0042,1,M003,Matematika,Penjumlahan,Latihan,82,2,34,0.51,100,18,0
+S0042,1,M013,Bahasa Indonesia,Kosakata,Video,53,1,6,0.66,67,14,0
+S0042,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,60,4,35,0.66,93,33,0
+S0042,1,M015,Bahasa Indonesia,Kosakata,Latihan,49,4,5,0.77,70,21,1
+S0043,3,M007,Matematika,Bangun Datar,Video,78,1,15,0.86,100,22,1
+S0043,3,M008,Matematika,Bangun Datar,Ringkasan,76,3,27,0.63,88,12,0
+S0043,3,M009,Matematika,Bangun Datar,Latihan,63,4,19,0.59,85,22,0
+S0043,3,M013,Bahasa Indonesia,Kosakata,Video,40,3,14,0.52,56,16,0
+S0043,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,40,1,31,0.66,64,24,0
+S0043,3,M015,Bahasa Indonesia,Kosakata,Latihan,24,1,17,0.73,52,28,1
+S0043,3,M022,IPAS,Lingkungan,Video,53,3,26,0.88,84,31,1
+S0043,3,M023,IPAS,Lingkungan,Ringkasan,53,2,24,0.45,62,9,0
+S0043,3,M024,IPAS,Lingkungan,Latihan,48,1,35,0.57,68,20,0
+S0044,5,M004,Matematika,Pecahan,Video,40,3,26,0.51,59,19,0
+S0044,5,M005,Matematika,Pecahan,Ringkasan,16,1,12,0.93,40,24,1
+S0044,5,M006,Matematika,Pecahan,Latihan,49,2,27,0.88,75,26,1
+S0044,5,M007,Matematika,Bangun Datar,Video,85,3,7,0.65,100,15,0
+S0044,5,M008,Matematika,Bangun Datar,Ringkasan,65,5,19,0.63,71,6,0
+S0044,5,M009,Matematika,Bangun Datar,Latihan,59,5,12,0.56,85,26,0
+S0044,5,M010,Bahasa Indonesia,Ide Pokok,Video,46,1,20,0.49,61,15,0
+S0044,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,24,1,11,0.61,45,21,0
+S0044,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,44,1,27,0.46,55,11,0
+S0044,5,M013,Bahasa Indonesia,Kosakata,Video,48,1,33,0.92,65,17,1
+S0044,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,69,4,35,0.84,91,22,1
+S0044,5,M015,Bahasa Indonesia,Kosakata,Latihan,55,2,21,0.7,69,14,1
+S0044,5,M016,IPA,Tata Surya,Video,80,5,28,0.53,100,20,0
+S0044,5,M017,IPA,Tata Surya,Ringkasan,62,1,15,0.85,98,36,1
+S0044,5,M018,IPA,Tata Surya,Latihan,67,1,28,0.61,80,13,0
+S0044,5,M019,IPA,Rantai Makanan,Video,75,4,21,0.9,100,25,1
+S0044,5,M020,IPA,Rantai Makanan,Ringkasan,65,3,17,0.93,93,28,1
+S0044,5,M021,IPA,Rantai Makanan,Latihan,74,2,10,0.53,77,3,0
+S0044,5,M022,IPAS,Lingkungan,Video,69,4,30,0.46,87,18,0
+S0044,5,M023,IPAS,Lingkungan,Ringkasan,44,3,30,0.8,76,32,1
+S0044,5,M024,IPAS,Lingkungan,Latihan,80,4,7,0.45,90,10,0
+S0045,4,M004,Matematika,Pecahan,Video,17,2,17,0.64,37,20,0
+S0045,4,M005,Matematika,Pecahan,Ringkasan,32,3,8,0.78,54,22,1
+S0045,4,M006,Matematika,Pecahan,Latihan,25,3,27,0.99,49,24,1
+S0045,4,M007,Matematika,Bangun Datar,Video,49,1,21,0.89,78,29,1
+S0045,4,M008,Matematika,Bangun Datar,Ringkasan,75,3,10,0.86,95,20,1
+S0045,4,M009,Matematika,Bangun Datar,Latihan,97,4,19,0.76,100,3,0
+S0045,4,M010,Bahasa Indonesia,Ide Pokok,Video,16,1,10,0.48,39,23,0
+S0045,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,61,2,14,0.59,73,12,0
+S0045,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,51,2,15,0.75,74,23,1
+S0045,4,M013,Bahasa Indonesia,Kosakata,Video,91,4,13,0.66,100,9,0
+S0045,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,100,5,30,0.76,100,0,0
+S0045,4,M015,Bahasa Indonesia,Kosakata,Latihan,78,1,27,0.75,89,11,1
+S0045,4,M019,IPA,Rantai Makanan,Video,55,5,29,0.51,81,26,0
+S0045,4,M020,IPA,Rantai Makanan,Ringkasan,82,1,33,0.92,98,16,1
+S0045,4,M021,IPA,Rantai Makanan,Latihan,69,4,9,0.84,90,21,1
+S0045,4,M022,IPAS,Lingkungan,Video,70,1,11,0.69,76,6,0
+S0045,4,M023,IPAS,Lingkungan,Ringkasan,82,5,32,0.97,100,18,1
+S0045,4,M024,IPAS,Lingkungan,Latihan,53,2,16,0.68,65,12,0
+S0046,5,M004,Matematika,Pecahan,Video,69,3,7,0.79,81,12,1
+S0046,5,M005,Matematika,Pecahan,Ringkasan,56,3,14,0.91,78,22,1
+S0046,5,M006,Matematika,Pecahan,Latihan,43,2,32,0.92,81,38,1
+S0046,5,M007,Matematika,Bangun Datar,Video,54,2,28,0.84,82,28,1
+S0046,5,M008,Matematika,Bangun Datar,Ringkasan,48,2,12,0.55,70,22,0
+S0046,5,M009,Matematika,Bangun Datar,Latihan,42,5,14,0.76,67,25,1
+S0046,5,M010,Bahasa Indonesia,Ide Pokok,Video,77,1,30,0.91,83,6,0
+S0046,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,91,4,21,0.83,100,9,1
+S0046,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,79,4,13,0.88,97,18,1
+S0046,5,M013,Bahasa Indonesia,Kosakata,Video,38,2,25,0.95,80,42,1
+S0046,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,49,2,31,0.77,74,25,1
+S0046,5,M015,Bahasa Indonesia,Kosakata,Latihan,36,2,22,0.51,54,18,0
+S0046,5,M016,IPA,Tata Surya,Video,56,3,9,0.85,85,29,1
+S0046,5,M017,IPA,Tata Surya,Ringkasan,70,5,28,0.46,90,20,0
+S0046,5,M018,IPA,Tata Surya,Latihan,63,5,9,0.83,90,27,1
+S0046,5,M019,IPA,Rantai Makanan,Video,77,4,25,0.85,100,23,1
+S0046,5,M020,IPA,Rantai Makanan,Ringkasan,53,3,17,0.95,60,7,0
+S0046,5,M021,IPA,Rantai Makanan,Latihan,0,2,11,0.8,30,30,1
+S0046,5,M022,IPAS,Lingkungan,Video,51,3,6,0.7,58,7,0
+S0046,5,M023,IPAS,Lingkungan,Ringkasan,42,1,9,0.54,46,4,0
+S0046,5,M024,IPAS,Lingkungan,Latihan,56,2,5,0.87,83,27,1
+S0047,5,M004,Matematika,Pecahan,Video,27,2,33,0.51,41,14,0
+S0047,5,M005,Matematika,Pecahan,Ringkasan,33,4,12,0.73,65,32,1
+S0047,5,M006,Matematika,Pecahan,Latihan,18,2,32,0.5,41,23,0
+S0047,5,M007,Matematika,Bangun Datar,Video,39,5,26,0.99,68,29,1
+S0047,5,M008,Matematika,Bangun Datar,Ringkasan,29,4,12,0.78,54,25,1
+S0047,5,M009,Matematika,Bangun Datar,Latihan,47,4,25,0.59,53,6,0
+S0047,5,M010,Bahasa Indonesia,Ide Pokok,Video,93,1,30,0.68,100,7,0
+S0047,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,71,1,28,0.66,96,25,0
+S0047,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,69,1,28,0.96,90,21,1
+S0047,5,M013,Bahasa Indonesia,Kosakata,Video,47,1,10,0.93,47,0,0
+S0047,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,63,4,10,0.84,89,26,1
+S0047,5,M015,Bahasa Indonesia,Kosakata,Latihan,50,4,9,0.96,82,32,1
+S0047,5,M016,IPA,Tata Surya,Video,43,1,8,0.69,66,23,0
+S0047,5,M017,IPA,Tata Surya,Ringkasan,45,2,32,0.88,65,20,1
+S0047,5,M018,IPA,Tata Surya,Latihan,41,5,11,0.97,83,42,1
+S0047,5,M019,IPA,Rantai Makanan,Video,44,5,34,0.64,68,24,0
+S0047,5,M020,IPA,Rantai Makanan,Ringkasan,51,4,9,0.53,72,21,0
+S0047,5,M021,IPA,Rantai Makanan,Latihan,38,4,25,0.93,74,36,1
+S0047,5,M022,IPAS,Lingkungan,Video,59,2,15,0.53,84,25,0
+S0047,5,M023,IPAS,Lingkungan,Ringkasan,55,5,31,0.63,73,18,0
+S0047,5,M024,IPAS,Lingkungan,Latihan,44,3,24,0.87,77,33,1
+S0048,5,M004,Matematika,Pecahan,Video,62,5,16,0.75,96,34,1
+S0048,5,M005,Matematika,Pecahan,Ringkasan,71,4,10,0.64,84,13,0
+S0048,5,M006,Matematika,Pecahan,Latihan,59,1,28,0.71,86,27,1
+S0048,5,M007,Matematika,Bangun Datar,Video,79,5,6,0.86,94,15,1
+S0048,5,M008,Matematika,Bangun Datar,Ringkasan,63,3,5,0.72,77,14,1
+S0048,5,M009,Matematika,Bangun Datar,Latihan,77,3,29,0.69,100,23,0
+S0048,5,M010,Bahasa Indonesia,Ide Pokok,Video,55,1,29,0.64,79,24,0
+S0048,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,48,5,15,0.77,66,18,1
+S0048,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,41,2,16,0.87,64,23,1
+S0048,5,M013,Bahasa Indonesia,Kosakata,Video,51,5,21,0.64,57,6,0
+S0048,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,70,5,14,0.45,97,27,0
+S0048,5,M015,Bahasa Indonesia,Kosakata,Latihan,67,1,10,0.9,98,31,1
+S0048,5,M016,IPA,Tata Surya,Video,29,4,7,0.55,40,11,0
+S0048,5,M017,IPA,Tata Surya,Ringkasan,17,5,17,0.97,49,32,1
+S0048,5,M018,IPA,Tata Surya,Latihan,36,3,12,0.94,59,23,1
+S0048,5,M019,IPA,Rantai Makanan,Video,39,1,30,0.84,70,31,1
+S0048,5,M020,IPA,Rantai Makanan,Ringkasan,52,3,27,0.96,79,27,1
+S0048,5,M021,IPA,Rantai Makanan,Latihan,64,4,28,0.48,77,13,0
+S0048,5,M022,IPAS,Lingkungan,Video,95,4,18,0.87,100,5,0
+S0048,5,M023,IPAS,Lingkungan,Ringkasan,84,1,13,0.77,96,12,1
+S0048,5,M024,IPAS,Lingkungan,Latihan,84,4,9,0.77,97,13,1
+S0049,4,M004,Matematika,Pecahan,Video,28,2,16,0.58,48,20,0
+S0049,4,M005,Matematika,Pecahan,Ringkasan,29,1,30,0.98,52,23,1
+S0049,4,M006,Matematika,Pecahan,Latihan,54,4,15,0.85,81,27,1
+S0049,4,M007,Matematika,Bangun Datar,Video,33,4,15,0.47,47,14,0
+S0049,4,M008,Matematika,Bangun Datar,Ringkasan,36,5,7,0.61,51,15,0
+S0049,4,M009,Matematika,Bangun Datar,Latihan,24,1,23,0.58,48,24,0
+S0049,4,M010,Bahasa Indonesia,Ide Pokok,Video,28,3,10,0.72,48,20,1
+S0049,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,9,2,5,0.69,31,22,0
+S0049,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,0,1,17,0.95,24,24,1
+S0049,4,M013,Bahasa Indonesia,Kosakata,Video,53,5,14,0.77,77,24,1
+S0049,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,44,4,19,0.71,65,21,1
+S0049,4,M015,Bahasa Indonesia,Kosakata,Latihan,69,3,7,0.49,86,17,0
+S0049,4,M019,IPA,Rantai Makanan,Video,86,2,35,0.91,100,14,1
+S0049,4,M020,IPA,Rantai Makanan,Ringkasan,54,4,31,0.99,82,28,1
+S0049,4,M021,IPA,Rantai Makanan,Latihan,37,5,24,0.91,73,36,1
+S0049,4,M022,IPAS,Lingkungan,Video,56,4,31,0.55,76,20,0
+S0049,4,M023,IPAS,Lingkungan,Ringkasan,42,3,8,0.47,65,23,0
+S0049,4,M024,IPAS,Lingkungan,Latihan,39,3,32,0.59,67,28,0
+S0050,4,M004,Matematika,Pecahan,Video,76,3,29,0.77,88,12,1
+S0050,4,M005,Matematika,Pecahan,Ringkasan,67,3,19,0.81,95,28,1
+S0050,4,M006,Matematika,Pecahan,Latihan,66,1,10,0.51,76,10,0
+S0050,4,M007,Matematika,Bangun Datar,Video,59,1,7,0.88,87,28,1
+S0050,4,M008,Matematika,Bangun Datar,Ringkasan,54,1,31,0.95,68,14,1
+S0050,4,M009,Matematika,Bangun Datar,Latihan,22,2,19,0.63,56,34,0
+S0050,4,M010,Bahasa Indonesia,Ide Pokok,Video,95,5,19,0.78,100,5,0
+S0050,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,80,1,19,0.85,91,11,1
+S0050,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,76,2,34,0.79,96,20,1
+S0050,4,M013,Bahasa Indonesia,Kosakata,Video,69,5,9,0.5,90,21,0
+S0050,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,44,2,13,0.77,66,22,1
+S0050,4,M015,Bahasa Indonesia,Kosakata,Latihan,61,2,31,0.54,83,22,0
+S0050,4,M019,IPA,Rantai Makanan,Video,86,4,21,0.72,100,14,1
+S0050,4,M020,IPA,Rantai Makanan,Ringkasan,67,3,5,0.7,81,14,1
+S0050,4,M021,IPA,Rantai Makanan,Latihan,96,4,18,0.5,100,4,0
+S0050,4,M022,IPAS,Lingkungan,Video,40,1,7,0.96,64,24,1
+S0050,4,M023,IPAS,Lingkungan,Ringkasan,77,1,30,0.86,96,19,1
+S0050,4,M024,IPAS,Lingkungan,Latihan,72,1,15,0.98,100,28,1
+S0051,3,M007,Matematika,Bangun Datar,Video,94,4,25,0.46,100,6,0
+S0051,3,M008,Matematika,Bangun Datar,Ringkasan,75,2,16,0.74,81,6,0
+S0051,3,M009,Matematika,Bangun Datar,Latihan,51,3,31,0.97,97,46,1
+S0051,3,M013,Bahasa Indonesia,Kosakata,Video,39,2,5,0.7,59,20,1
+S0051,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,65,1,12,0.68,74,9,0
+S0051,3,M015,Bahasa Indonesia,Kosakata,Latihan,68,1,20,0.48,70,2,0
+S0051,3,M022,IPAS,Lingkungan,Video,67,1,18,0.99,81,14,1
+S0051,3,M023,IPAS,Lingkungan,Ringkasan,69,4,13,0.54,81,12,0
+S0051,3,M024,IPAS,Lingkungan,Latihan,71,1,29,0.97,92,21,1
+S0052,2,M001,Matematika,Penjumlahan,Video,85,5,22,0.45,100,15,0
+S0052,2,M002,Matematika,Penjumlahan,Ringkasan,84,3,31,0.49,98,14,0
+S0052,2,M003,Matematika,Penjumlahan,Latihan,89,3,23,0.73,100,11,1
+S0052,2,M013,Bahasa Indonesia,Kosakata,Video,67,3,5,0.51,94,27,0
+S0052,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,63,3,6,0.74,91,28,1
+S0052,2,M015,Bahasa Indonesia,Kosakata,Latihan,61,5,7,0.57,81,20,0
+S0053,3,M007,Matematika,Bangun Datar,Video,73,5,5,0.79,100,27,1
+S0053,3,M008,Matematika,Bangun Datar,Ringkasan,80,2,15,0.76,93,13,1
+S0053,3,M009,Matematika,Bangun Datar,Latihan,67,3,5,1.0,98,31,1
+S0053,3,M013,Bahasa Indonesia,Kosakata,Video,53,4,29,0.53,78,25,0
+S0053,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,79,3,35,0.77,92,13,1
+S0053,3,M015,Bahasa Indonesia,Kosakata,Latihan,62,3,24,0.56,85,23,0
+S0053,3,M022,IPAS,Lingkungan,Video,77,4,21,0.82,87,10,1
+S0053,3,M023,IPAS,Lingkungan,Ringkasan,77,3,18,0.77,97,20,1
+S0053,3,M024,IPAS,Lingkungan,Latihan,55,2,28,0.95,91,36,1
+S0054,4,M004,Matematika,Pecahan,Video,71,5,22,0.7,92,21,1
+S0054,4,M005,Matematika,Pecahan,Ringkasan,79,5,7,0.94,100,21,1
+S0054,4,M006,Matematika,Pecahan,Latihan,83,2,15,0.57,90,7,0
+S0054,4,M007,Matematika,Bangun Datar,Video,56,3,29,0.99,82,26,1
+S0054,4,M008,Matematika,Bangun Datar,Ringkasan,58,2,23,0.5,78,20,0
+S0054,4,M009,Matematika,Bangun Datar,Latihan,69,3,27,0.68,96,27,0
+S0054,4,M010,Bahasa Indonesia,Ide Pokok,Video,40,2,10,0.71,46,6,0
+S0054,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,52,5,34,0.9,74,22,1
+S0054,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,58,5,8,0.5,67,9,0
+S0054,4,M013,Bahasa Indonesia,Kosakata,Video,63,3,20,0.65,95,32,0
+S0054,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,65,4,24,0.57,82,17,0
+S0054,4,M015,Bahasa Indonesia,Kosakata,Latihan,82,3,5,0.88,100,18,1
+S0054,4,M019,IPA,Rantai Makanan,Video,17,1,9,0.81,49,32,1
+S0054,4,M020,IPA,Rantai Makanan,Ringkasan,23,3,9,0.86,52,29,1
+S0054,4,M021,IPA,Rantai Makanan,Latihan,47,2,21,0.78,58,11,1
+S0054,4,M022,IPAS,Lingkungan,Video,91,2,34,0.64,100,9,0
+S0054,4,M023,IPAS,Lingkungan,Ringkasan,85,5,25,0.47,91,6,0
+S0054,4,M024,IPAS,Lingkungan,Latihan,71,4,14,0.62,91,20,0
+S0055,2,M001,Matematika,Penjumlahan,Video,72,3,13,0.82,87,15,1
+S0055,2,M002,Matematika,Penjumlahan,Ringkasan,71,4,35,0.88,95,24,1
+S0055,2,M003,Matematika,Penjumlahan,Latihan,53,1,5,0.46,61,8,0
+S0055,2,M013,Bahasa Indonesia,Kosakata,Video,61,1,8,0.55,59,-2,0
+S0055,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,62,1,32,0.88,88,26,1
+S0055,2,M015,Bahasa Indonesia,Kosakata,Latihan,71,4,31,0.94,100,29,1
+S0056,5,M004,Matematika,Pecahan,Video,44,1,32,0.72,67,23,1
+S0056,5,M005,Matematika,Pecahan,Ringkasan,18,4,10,0.81,33,15,1
+S0056,5,M006,Matematika,Pecahan,Latihan,9,5,18,0.66,44,35,0
+S0056,5,M007,Matematika,Bangun Datar,Video,69,1,11,0.94,79,10,1
+S0056,5,M008,Matematika,Bangun Datar,Ringkasan,80,5,33,0.56,95,15,0
+S0056,5,M009,Matematika,Bangun Datar,Latihan,90,5,12,0.76,97,7,0
+S0056,5,M010,Bahasa Indonesia,Ide Pokok,Video,58,3,17,0.76,84,26,1
+S0056,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,50,1,22,0.72,70,20,1
+S0056,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,39,4,13,0.89,70,31,1
+S0056,5,M013,Bahasa Indonesia,Kosakata,Video,66,1,13,0.97,95,29,1
+S0056,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,73,1,7,0.87,98,25,1
+S0056,5,M015,Bahasa Indonesia,Kosakata,Latihan,85,2,5,0.52,98,13,0
+S0056,5,M016,IPA,Tata Surya,Video,26,3,18,0.68,63,37,0
+S0056,5,M017,IPA,Tata Surya,Ringkasan,41,3,23,0.99,52,11,1
+S0056,5,M018,IPA,Tata Surya,Latihan,10,3,7,0.79,44,34,1
+S0056,5,M019,IPA,Rantai Makanan,Video,67,2,11,0.74,89,22,1
+S0056,5,M020,IPA,Rantai Makanan,Ringkasan,78,5,27,0.86,98,20,1
+S0056,5,M021,IPA,Rantai Makanan,Latihan,65,3,15,0.63,83,18,0
+S0056,5,M022,IPAS,Lingkungan,Video,47,3,32,0.9,73,26,1
+S0056,5,M023,IPAS,Lingkungan,Ringkasan,27,5,18,0.57,44,17,0
+S0056,5,M024,IPAS,Lingkungan,Latihan,48,4,21,0.73,78,30,1
+S0057,3,M007,Matematika,Bangun Datar,Video,47,2,30,0.88,74,27,1
+S0057,3,M008,Matematika,Bangun Datar,Ringkasan,42,5,9,0.95,67,25,1
+S0057,3,M009,Matematika,Bangun Datar,Latihan,55,1,23,0.51,75,20,0
+S0057,3,M013,Bahasa Indonesia,Kosakata,Video,51,1,34,0.9,86,35,1
+S0057,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,63,4,28,1.0,85,22,1
+S0057,3,M015,Bahasa Indonesia,Kosakata,Latihan,45,3,21,0.61,63,18,0
+S0057,3,M022,IPAS,Lingkungan,Video,54,2,22,0.48,73,19,0
+S0057,3,M023,IPAS,Lingkungan,Ringkasan,30,3,26,0.48,51,21,0
+S0057,3,M024,IPAS,Lingkungan,Latihan,47,2,12,0.55,65,18,0
+S0058,2,M001,Matematika,Penjumlahan,Video,33,1,7,0.66,57,24,0
+S0058,2,M002,Matematika,Penjumlahan,Ringkasan,34,3,28,0.77,52,18,1
+S0058,2,M003,Matematika,Penjumlahan,Latihan,33,3,14,0.49,50,17,0
+S0058,2,M013,Bahasa Indonesia,Kosakata,Video,48,5,9,0.48,66,18,0
+S0058,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,30,5,35,0.45,49,19,0
+S0058,2,M015,Bahasa Indonesia,Kosakata,Latihan,47,4,28,0.63,66,19,0
+S0059,2,M001,Matematika,Penjumlahan,Video,70,5,20,0.82,88,18,1
+S0059,2,M002,Matematika,Penjumlahan,Ringkasan,66,4,11,0.68,74,8,0
+S0059,2,M003,Matematika,Penjumlahan,Latihan,74,1,16,0.8,95,21,1
+S0059,2,M013,Bahasa Indonesia,Kosakata,Video,76,3,27,0.79,97,21,1
+S0059,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,68,4,33,0.92,94,26,1
+S0059,2,M015,Bahasa Indonesia,Kosakata,Latihan,67,1,27,0.73,72,5,0
+S0060,2,M001,Matematika,Penjumlahan,Video,32,1,15,0.98,54,22,1
+S0060,2,M002,Matematika,Penjumlahan,Ringkasan,40,2,26,0.75,69,29,1
+S0060,2,M003,Matematika,Penjumlahan,Latihan,35,4,14,0.78,53,18,1
+S0060,2,M013,Bahasa Indonesia,Kosakata,Video,53,3,14,0.92,80,27,1
+S0060,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,17,4,8,0.97,52,35,1
+S0060,2,M015,Bahasa Indonesia,Kosakata,Latihan,23,3,35,0.61,49,26,0
+S0061,3,M007,Matematika,Bangun Datar,Video,38,5,20,0.8,64,26,1
+S0061,3,M008,Matematika,Bangun Datar,Ringkasan,16,2,20,0.99,49,33,1
+S0061,3,M009,Matematika,Bangun Datar,Latihan,40,2,19,0.77,56,16,1
+S0061,3,M013,Bahasa Indonesia,Kosakata,Video,76,4,28,0.46,89,13,0
+S0061,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,53,1,26,0.96,86,33,1
+S0061,3,M015,Bahasa Indonesia,Kosakata,Latihan,67,1,12,0.47,82,15,0
+S0061,3,M022,IPAS,Lingkungan,Video,90,4,9,0.9,100,10,1
+S0061,3,M023,IPAS,Lingkungan,Ringkasan,79,2,14,0.57,83,4,0
+S0061,3,M024,IPAS,Lingkungan,Latihan,95,4,5,0.91,100,5,0
+S0062,5,M004,Matematika,Pecahan,Video,35,1,33,0.56,58,23,0
+S0062,5,M005,Matematika,Pecahan,Ringkasan,36,5,11,0.96,58,22,1
+S0062,5,M006,Matematika,Pecahan,Latihan,47,5,22,0.61,73,26,0
+S0062,5,M007,Matematika,Bangun Datar,Video,35,3,21,0.91,47,12,1
+S0062,5,M008,Matematika,Bangun Datar,Ringkasan,31,5,8,0.69,48,17,0
+S0062,5,M009,Matematika,Bangun Datar,Latihan,44,4,24,0.48,61,17,0
+S0062,5,M010,Bahasa Indonesia,Ide Pokok,Video,78,5,7,0.77,99,21,1
+S0062,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,90,1,7,0.86,97,7,0
+S0062,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,70,1,5,0.54,91,21,0
+S0062,5,M013,Bahasa Indonesia,Kosakata,Video,68,1,27,0.58,83,15,0
+S0062,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,88,4,13,0.56,93,5,0
+S0062,5,M015,Bahasa Indonesia,Kosakata,Latihan,71,3,17,0.67,100,29,0
+S0062,5,M016,IPA,Tata Surya,Video,98,4,24,0.96,100,2,0
+S0062,5,M017,IPA,Tata Surya,Ringkasan,77,1,5,0.63,97,20,0
+S0062,5,M018,IPA,Tata Surya,Latihan,86,4,23,0.78,100,14,1
+S0062,5,M019,IPA,Rantai Makanan,Video,53,5,33,0.49,76,23,0
+S0062,5,M020,IPA,Rantai Makanan,Ringkasan,39,5,20,0.53,61,22,0
+S0062,5,M021,IPA,Rantai Makanan,Latihan,68,5,17,0.96,87,19,1
+S0062,5,M022,IPAS,Lingkungan,Video,48,5,21,0.54,62,14,0
+S0062,5,M023,IPAS,Lingkungan,Ringkasan,71,1,23,0.79,92,21,1
+S0062,5,M024,IPAS,Lingkungan,Latihan,64,1,32,0.67,86,22,0
+S0063,6,M004,Matematika,Pecahan,Video,79,1,5,0.99,93,14,1
+S0063,6,M005,Matematika,Pecahan,Ringkasan,99,3,26,0.54,100,1,0
+S0063,6,M006,Matematika,Pecahan,Latihan,53,4,22,0.45,67,14,0
+S0063,6,M010,Bahasa Indonesia,Ide Pokok,Video,46,1,7,0.89,77,31,1
+S0063,6,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,53,1,28,0.83,65,12,1
+S0063,6,M012,Bahasa Indonesia,Ide Pokok,Latihan,48,1,15,0.75,75,27,1
+S0063,6,M013,Bahasa Indonesia,Kosakata,Video,58,5,13,0.79,75,17,1
+S0063,6,M014,Bahasa Indonesia,Kosakata,Ringkasan,79,1,21,0.98,85,6,0
+S0063,6,M015,Bahasa Indonesia,Kosakata,Latihan,48,3,33,0.86,73,25,1
+S0063,6,M016,IPA,Tata Surya,Video,58,2,28,0.54,75,17,0
+S0063,6,M017,IPA,Tata Surya,Ringkasan,59,5,11,0.81,73,14,1
+S0063,6,M018,IPA,Tata Surya,Latihan,38,3,8,0.7,74,36,1
+S0063,6,M019,IPA,Rantai Makanan,Video,58,2,31,0.97,86,28,1
+S0063,6,M020,IPA,Rantai Makanan,Ringkasan,61,3,10,0.47,93,32,0
+S0063,6,M021,IPA,Rantai Makanan,Latihan,60,2,19,0.88,76,16,1
+S0063,6,M022,IPAS,Lingkungan,Video,89,2,6,0.73,100,11,1
+S0063,6,M023,IPAS,Lingkungan,Ringkasan,71,1,19,0.69,81,10,0
+S0063,6,M024,IPAS,Lingkungan,Latihan,69,5,10,0.96,92,23,1
+S0064,2,M001,Matematika,Penjumlahan,Video,57,2,25,0.75,86,29,1
+S0064,2,M002,Matematika,Penjumlahan,Ringkasan,55,1,13,0.73,61,6,0
+S0064,2,M003,Matematika,Penjumlahan,Latihan,72,1,21,0.61,90,18,0
+S0064,2,M013,Bahasa Indonesia,Kosakata,Video,71,3,27,1.0,79,8,1
+S0064,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,46,1,11,0.67,54,8,0
+S0064,2,M015,Bahasa Indonesia,Kosakata,Latihan,67,2,7,0.59,78,11,0
+S0065,6,M004,Matematika,Pecahan,Video,88,1,12,0.48,99,11,0
+S0065,6,M005,Matematika,Pecahan,Ringkasan,72,4,23,0.84,87,15,1
+S0065,6,M006,Matematika,Pecahan,Latihan,57,2,23,0.99,87,30,1
+S0065,6,M010,Bahasa Indonesia,Ide Pokok,Video,59,1,5,0.92,78,19,1
+S0065,6,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,64,1,5,0.79,80,16,1
+S0065,6,M012,Bahasa Indonesia,Ide Pokok,Latihan,33,2,9,0.54,56,23,0
+S0065,6,M013,Bahasa Indonesia,Kosakata,Video,71,4,25,0.69,100,29,0
+S0065,6,M014,Bahasa Indonesia,Kosakata,Ringkasan,73,3,29,0.82,82,9,1
+S0065,6,M015,Bahasa Indonesia,Kosakata,Latihan,54,5,21,0.61,77,23,0
+S0065,6,M016,IPA,Tata Surya,Video,66,2,27,0.96,100,34,1
+S0065,6,M017,IPA,Tata Surya,Ringkasan,69,2,10,0.53,86,17,0
+S0065,6,M018,IPA,Tata Surya,Latihan,77,2,33,0.93,100,23,1
+S0065,6,M019,IPA,Rantai Makanan,Video,38,1,17,0.5,57,19,0
+S0065,6,M020,IPA,Rantai Makanan,Ringkasan,42,4,34,0.72,70,28,1
+S0065,6,M021,IPA,Rantai Makanan,Latihan,49,4,15,0.65,67,18,0
+S0065,6,M022,IPAS,Lingkungan,Video,20,3,15,0.75,47,27,1
+S0065,6,M023,IPAS,Lingkungan,Ringkasan,28,3,7,0.61,51,23,0
+S0065,6,M024,IPAS,Lingkungan,Latihan,38,2,26,0.82,63,25,1
+S0066,3,M007,Matematika,Bangun Datar,Video,65,1,6,0.63,71,6,0
+S0066,3,M008,Matematika,Bangun Datar,Ringkasan,84,4,15,0.95,100,16,1
+S0066,3,M009,Matematika,Bangun Datar,Latihan,71,2,7,0.66,82,11,0
+S0066,3,M013,Bahasa Indonesia,Kosakata,Video,67,3,18,0.59,68,1,0
+S0066,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,69,5,26,0.99,100,31,1
+S0066,3,M015,Bahasa Indonesia,Kosakata,Latihan,63,5,29,0.79,88,25,1
+S0066,3,M022,IPAS,Lingkungan,Video,91,4,14,1.0,100,9,1
+S0066,3,M023,IPAS,Lingkungan,Ringkasan,91,3,18,0.63,94,3,0
+S0066,3,M024,IPAS,Lingkungan,Latihan,59,3,27,0.75,74,15,1
+S0067,2,M001,Matematika,Penjumlahan,Video,85,5,21,0.78,100,15,1
+S0067,2,M002,Matematika,Penjumlahan,Ringkasan,90,2,33,0.78,100,10,1
+S0067,2,M003,Matematika,Penjumlahan,Latihan,68,3,20,0.68,84,16,0
+S0067,2,M013,Bahasa Indonesia,Kosakata,Video,49,3,27,0.52,72,23,0
+S0067,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,35,2,29,0.98,57,22,1
+S0067,2,M015,Bahasa Indonesia,Kosakata,Latihan,67,1,32,0.73,90,23,1
+S0068,6,M004,Matematika,Pecahan,Video,39,3,21,0.87,77,38,1
+S0068,6,M005,Matematika,Pecahan,Ringkasan,45,2,10,0.62,64,19,0
+S0068,6,M006,Matematika,Pecahan,Latihan,47,1,34,0.94,83,36,1
+S0068,6,M010,Bahasa Indonesia,Ide Pokok,Video,69,1,19,0.99,74,5,0
+S0068,6,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,68,1,20,0.9,86,18,1
+S0068,6,M012,Bahasa Indonesia,Ide Pokok,Latihan,59,3,29,1.0,85,26,1
+S0068,6,M013,Bahasa Indonesia,Kosakata,Video,74,3,11,0.98,88,14,1
+S0068,6,M014,Bahasa Indonesia,Kosakata,Ringkasan,95,5,6,0.61,100,5,0
+S0068,6,M015,Bahasa Indonesia,Kosakata,Latihan,85,4,33,0.59,100,15,0
+S0068,6,M016,IPA,Tata Surya,Video,34,1,7,0.69,43,9,0
+S0068,6,M017,IPA,Tata Surya,Ringkasan,53,4,29,0.82,70,17,1
+S0068,6,M018,IPA,Tata Surya,Latihan,27,3,34,0.52,55,28,0
+S0068,6,M019,IPA,Rantai Makanan,Video,87,3,28,0.56,88,1,0
+S0068,6,M020,IPA,Rantai Makanan,Ringkasan,70,2,8,0.45,88,18,0
+S0068,6,M021,IPA,Rantai Makanan,Latihan,69,2,9,0.87,100,31,1
+S0068,6,M022,IPAS,Lingkungan,Video,61,4,8,0.86,79,18,1
+S0068,6,M023,IPAS,Lingkungan,Ringkasan,58,4,13,0.84,73,15,1
+S0068,6,M024,IPAS,Lingkungan,Latihan,35,2,33,0.87,72,37,1
+S0069,5,M004,Matematika,Pecahan,Video,32,2,35,0.48,43,11,0
+S0069,5,M005,Matematika,Pecahan,Ringkasan,63,2,17,0.92,84,21,1
+S0069,5,M006,Matematika,Pecahan,Latihan,31,4,23,0.76,56,25,1
+S0069,5,M007,Matematika,Bangun Datar,Video,53,1,28,0.9,67,14,1
+S0069,5,M008,Matematika,Bangun Datar,Ringkasan,19,5,14,0.54,41,22,0
+S0069,5,M009,Matematika,Bangun Datar,Latihan,9,1,14,0.63,40,31,0
+S0069,5,M010,Bahasa Indonesia,Ide Pokok,Video,46,5,12,0.51,61,15,0
+S0069,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,69,2,7,0.97,91,22,1
+S0069,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,66,2,14,0.66,85,19,0
+S0069,5,M013,Bahasa Indonesia,Kosakata,Video,53,5,9,0.49,81,28,0
+S0069,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,62,4,9,0.68,85,23,0
+S0069,5,M015,Bahasa Indonesia,Kosakata,Latihan,40,3,32,0.84,69,29,1
+S0069,5,M016,IPA,Tata Surya,Video,83,3,28,0.79,97,14,1
+S0069,5,M017,IPA,Tata Surya,Ringkasan,76,1,34,0.69,93,17,0
+S0069,5,M018,IPA,Tata Surya,Latihan,76,5,28,0.57,86,10,0
+S0069,5,M019,IPA,Rantai Makanan,Video,80,4,14,0.73,100,20,1
+S0069,5,M020,IPA,Rantai Makanan,Ringkasan,70,5,18,0.55,81,11,0
+S0069,5,M021,IPA,Rantai Makanan,Latihan,67,3,8,0.95,88,21,1
+S0069,5,M022,IPAS,Lingkungan,Video,62,2,23,0.69,88,26,0
+S0069,5,M023,IPAS,Lingkungan,Ringkasan,66,2,23,0.92,88,22,1
+S0069,5,M024,IPAS,Lingkungan,Latihan,63,4,13,0.89,99,36,1
+S0070,5,M004,Matematika,Pecahan,Video,51,3,14,0.51,67,16,0
+S0070,5,M005,Matematika,Pecahan,Ringkasan,23,2,32,0.98,50,27,1
+S0070,5,M006,Matematika,Pecahan,Latihan,39,1,30,0.68,60,21,0
+S0070,5,M007,Matematika,Bangun Datar,Video,69,5,6,0.94,97,28,1
+S0070,5,M008,Matematika,Bangun Datar,Ringkasan,71,5,7,0.48,72,1,0
+S0070,5,M009,Matematika,Bangun Datar,Latihan,72,5,33,0.92,100,28,1
+S0070,5,M010,Bahasa Indonesia,Ide Pokok,Video,48,3,28,0.51,48,0,0
+S0070,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,67,5,24,0.54,89,22,0
+S0070,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,45,1,27,0.66,67,22,0
+S0070,5,M013,Bahasa Indonesia,Kosakata,Video,73,4,14,0.5,96,23,0
+S0070,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,55,3,10,0.83,71,16,1
+S0070,5,M015,Bahasa Indonesia,Kosakata,Latihan,50,4,17,0.53,79,29,0
+S0070,5,M016,IPA,Tata Surya,Video,39,5,14,0.8,67,28,1
+S0070,5,M017,IPA,Tata Surya,Ringkasan,24,2,24,0.59,48,24,0
+S0070,5,M018,IPA,Tata Surya,Latihan,23,4,20,0.89,68,45,1
+S0070,5,M019,IPA,Rantai Makanan,Video,42,2,27,0.47,64,22,0
+S0070,5,M020,IPA,Rantai Makanan,Ringkasan,36,4,19,0.87,53,17,1
+S0070,5,M021,IPA,Rantai Makanan,Latihan,48,3,8,0.73,74,26,1
+S0070,5,M022,IPAS,Lingkungan,Video,28,2,14,0.69,46,18,0
+S0070,5,M023,IPAS,Lingkungan,Ringkasan,38,3,29,0.64,57,19,0
+S0070,5,M024,IPAS,Lingkungan,Latihan,25,3,32,0.97,51,26,1
+S0071,6,M004,Matematika,Pecahan,Video,48,4,24,0.75,73,25,1
+S0071,6,M005,Matematika,Pecahan,Ringkasan,60,1,7,0.91,80,20,1
+S0071,6,M006,Matematika,Pecahan,Latihan,41,5,17,0.73,70,29,1
+S0071,6,M010,Bahasa Indonesia,Ide Pokok,Video,57,5,8,0.52,80,23,0
+S0071,6,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,53,1,17,0.93,78,25,1
+S0071,6,M012,Bahasa Indonesia,Ide Pokok,Latihan,59,4,30,0.78,84,25,1
+S0071,6,M013,Bahasa Indonesia,Kosakata,Video,64,4,5,0.46,85,21,0
+S0071,6,M014,Bahasa Indonesia,Kosakata,Ringkasan,64,1,35,0.61,83,19,0
+S0071,6,M015,Bahasa Indonesia,Kosakata,Latihan,42,1,23,0.67,76,34,0
+S0071,6,M016,IPA,Tata Surya,Video,69,4,9,0.95,82,13,1
+S0071,6,M017,IPA,Tata Surya,Ringkasan,72,4,28,0.69,87,15,0
+S0071,6,M018,IPA,Tata Surya,Latihan,66,5,34,0.46,86,20,0
+S0071,6,M019,IPA,Rantai Makanan,Video,15,5,23,0.96,51,36,1
+S0071,6,M020,IPA,Rantai Makanan,Ringkasan,41,3,21,0.65,55,14,0
+S0071,6,M021,IPA,Rantai Makanan,Latihan,60,5,12,0.58,82,22,0
+S0071,6,M022,IPAS,Lingkungan,Video,87,3,7,0.96,100,13,1
+S0071,6,M023,IPAS,Lingkungan,Ringkasan,100,2,6,0.7,100,0,0
+S0071,6,M024,IPAS,Lingkungan,Latihan,91,4,29,0.94,100,9,1
+S0072,3,M007,Matematika,Bangun Datar,Video,76,3,23,0.48,97,21,0
+S0072,3,M008,Matematika,Bangun Datar,Ringkasan,79,2,32,0.59,97,18,0
+S0072,3,M009,Matematika,Bangun Datar,Latihan,84,5,33,0.79,100,16,1
+S0072,3,M013,Bahasa Indonesia,Kosakata,Video,100,5,27,0.67,100,0,0
+S0072,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,84,2,27,0.89,96,12,1
+S0072,3,M015,Bahasa Indonesia,Kosakata,Latihan,100,2,33,0.95,100,0,0
+S0072,3,M022,IPAS,Lingkungan,Video,25,5,8,0.48,50,25,0
+S0072,3,M023,IPAS,Lingkungan,Ringkasan,62,1,26,0.75,72,10,1
+S0072,3,M024,IPAS,Lingkungan,Latihan,55,1,22,0.75,79,24,1
+S0073,6,M004,Matematika,Pecahan,Video,68,2,14,0.88,81,13,1
+S0073,6,M005,Matematika,Pecahan,Ringkasan,69,5,6,0.75,97,28,1
+S0073,6,M006,Matematika,Pecahan,Latihan,59,4,20,0.8,77,18,1
+S0073,6,M010,Bahasa Indonesia,Ide Pokok,Video,76,2,15,0.9,99,23,1
+S0073,6,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,66,3,28,0.61,84,18,0
+S0073,6,M012,Bahasa Indonesia,Ide Pokok,Latihan,93,1,11,0.5,98,5,0
+S0073,6,M013,Bahasa Indonesia,Kosakata,Video,54,1,21,0.5,66,12,0
+S0073,6,M014,Bahasa Indonesia,Kosakata,Ringkasan,36,2,9,0.6,43,7,0
+S0073,6,M015,Bahasa Indonesia,Kosakata,Latihan,43,5,10,0.95,72,29,1
+S0073,6,M016,IPA,Tata Surya,Video,18,3,8,0.83,47,29,1
+S0073,6,M017,IPA,Tata Surya,Ringkasan,26,3,19,0.95,57,31,1
+S0073,6,M018,IPA,Tata Surya,Latihan,23,2,22,0.63,49,26,0
+S0073,6,M019,IPA,Rantai Makanan,Video,29,3,30,0.97,62,33,1
+S0073,6,M020,IPA,Rantai Makanan,Ringkasan,38,1,19,0.75,60,22,1
+S0073,6,M021,IPA,Rantai Makanan,Latihan,15,2,29,0.64,44,29,0
+S0073,6,M022,IPAS,Lingkungan,Video,63,4,19,0.53,80,17,0
+S0073,6,M023,IPAS,Lingkungan,Ringkasan,66,3,29,0.59,74,8,0
+S0073,6,M024,IPAS,Lingkungan,Latihan,92,1,13,0.77,100,8,1
+S0074,4,M004,Matematika,Pecahan,Video,71,1,17,0.81,83,12,1
+S0074,4,M005,Matematika,Pecahan,Ringkasan,62,5,30,0.8,100,38,1
+S0074,4,M006,Matematika,Pecahan,Latihan,68,3,10,0.84,94,26,1
+S0074,4,M007,Matematika,Bangun Datar,Video,60,1,34,0.59,77,17,0
+S0074,4,M008,Matematika,Bangun Datar,Ringkasan,54,3,28,0.85,72,18,1
+S0074,4,M009,Matematika,Bangun Datar,Latihan,56,5,25,0.61,70,14,0
+S0074,4,M010,Bahasa Indonesia,Ide Pokok,Video,49,5,31,0.83,79,30,1
+S0074,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,60,2,17,0.59,83,23,0
+S0074,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,44,3,12,0.65,65,21,0
+S0074,4,M013,Bahasa Indonesia,Kosakata,Video,61,5,21,0.84,82,21,1
+S0074,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,46,1,24,0.71,51,5,0
+S0074,4,M015,Bahasa Indonesia,Kosakata,Latihan,48,4,6,0.8,75,27,1
+S0074,4,M019,IPA,Rantai Makanan,Video,47,3,13,0.9,71,24,1
+S0074,4,M020,IPA,Rantai Makanan,Ringkasan,72,5,25,0.66,87,15,0
+S0074,4,M021,IPA,Rantai Makanan,Latihan,50,5,33,0.51,76,26,0
+S0074,4,M022,IPAS,Lingkungan,Video,49,5,17,0.56,73,24,0
+S0074,4,M023,IPAS,Lingkungan,Ringkasan,72,3,8,0.92,95,23,1
+S0074,4,M024,IPAS,Lingkungan,Latihan,94,2,29,0.81,100,6,0
+S0075,1,M001,Matematika,Penjumlahan,Video,80,5,29,0.69,93,13,0
+S0075,1,M002,Matematika,Penjumlahan,Ringkasan,78,5,14,0.49,86,8,0
+S0075,1,M003,Matematika,Penjumlahan,Latihan,61,3,23,0.65,82,21,0
+S0075,1,M013,Bahasa Indonesia,Kosakata,Video,63,3,25,0.83,91,28,1
+S0075,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,59,3,8,0.69,89,30,0
+S0075,1,M015,Bahasa Indonesia,Kosakata,Latihan,55,4,28,0.79,88,33,1
+S0076,2,M001,Matematika,Penjumlahan,Video,65,4,11,0.74,85,20,1
+S0076,2,M002,Matematika,Penjumlahan,Ringkasan,73,2,28,0.86,94,21,1
+S0076,2,M003,Matematika,Penjumlahan,Latihan,80,5,27,0.78,100,20,1
+S0076,2,M013,Bahasa Indonesia,Kosakata,Video,51,2,35,0.57,65,14,0
+S0076,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,47,3,34,0.76,84,37,1
+S0076,2,M015,Bahasa Indonesia,Kosakata,Latihan,61,1,19,0.85,77,16,1
+S0077,5,M004,Matematika,Pecahan,Video,43,4,5,0.46,54,11,0
+S0077,5,M005,Matematika,Pecahan,Ringkasan,15,2,35,0.85,42,27,1
+S0077,5,M006,Matematika,Pecahan,Latihan,29,3,16,0.64,50,21,0
+S0077,5,M007,Matematika,Bangun Datar,Video,98,5,19,0.66,100,2,0
+S0077,5,M008,Matematika,Bangun Datar,Ringkasan,85,3,22,0.63,98,13,0
+S0077,5,M009,Matematika,Bangun Datar,Latihan,58,3,19,0.76,90,32,1
+S0077,5,M010,Bahasa Indonesia,Ide Pokok,Video,68,4,21,0.63,82,14,0
+S0077,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,48,5,29,0.61,80,32,0
+S0077,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,62,5,31,0.83,91,29,1
+S0077,5,M013,Bahasa Indonesia,Kosakata,Video,16,5,31,0.61,29,13,0
+S0077,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,0,3,9,0.77,26,26,1
+S0077,5,M015,Bahasa Indonesia,Kosakata,Latihan,0,5,18,0.84,29,29,1
+S0077,5,M016,IPA,Tata Surya,Video,78,1,26,0.59,100,22,0
+S0077,5,M017,IPA,Tata Surya,Ringkasan,98,2,32,0.93,100,2,0
+S0077,5,M018,IPA,Tata Surya,Latihan,74,1,26,0.9,99,25,1
+S0077,5,M019,IPA,Rantai Makanan,Video,36,1,17,0.57,47,11,0
+S0077,5,M020,IPA,Rantai Makanan,Ringkasan,35,3,30,0.53,40,5,0
+S0077,5,M021,IPA,Rantai Makanan,Latihan,36,4,12,0.6,58,22,0
+S0077,5,M022,IPAS,Lingkungan,Video,64,2,21,0.97,80,16,1
+S0077,5,M023,IPAS,Lingkungan,Ringkasan,61,2,33,0.46,91,30,0
+S0077,5,M024,IPAS,Lingkungan,Latihan,53,1,29,0.55,64,11,0
+S0078,3,M007,Matematika,Bangun Datar,Video,78,5,22,0.69,99,21,0
+S0078,3,M008,Matematika,Bangun Datar,Ringkasan,61,3,31,0.73,82,21,1
+S0078,3,M009,Matematika,Bangun Datar,Latihan,60,5,10,0.67,93,33,0
+S0078,3,M013,Bahasa Indonesia,Kosakata,Video,48,5,6,0.63,66,18,0
+S0078,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,56,2,29,0.59,59,3,0
+S0078,3,M015,Bahasa Indonesia,Kosakata,Latihan,48,5,17,0.78,88,40,1
+S0078,3,M022,IPAS,Lingkungan,Video,72,4,14,0.63,91,19,0
+S0078,3,M023,IPAS,Lingkungan,Ringkasan,79,5,6,0.58,90,11,0
+S0078,3,M024,IPAS,Lingkungan,Latihan,50,3,5,0.84,73,23,1
+S0079,5,M004,Matematika,Pecahan,Video,78,4,5,0.89,100,22,1
+S0079,5,M005,Matematika,Pecahan,Ringkasan,53,1,5,0.94,75,22,1
+S0079,5,M006,Matematika,Pecahan,Latihan,65,4,6,0.58,78,13,0
+S0079,5,M007,Matematika,Bangun Datar,Video,46,1,29,0.64,80,34,0
+S0079,5,M008,Matematika,Bangun Datar,Ringkasan,62,2,24,0.82,92,30,1
+S0079,5,M009,Matematika,Bangun Datar,Latihan,35,5,25,0.63,59,24,0
+S0079,5,M010,Bahasa Indonesia,Ide Pokok,Video,60,4,19,0.53,82,22,0
+S0079,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,58,2,9,0.86,78,20,1
+S0079,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,83,2,14,0.96,100,17,1
+S0079,5,M013,Bahasa Indonesia,Kosakata,Video,69,5,9,0.45,74,5,0
+S0079,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,76,4,10,0.83,96,20,1
+S0079,5,M015,Bahasa Indonesia,Kosakata,Latihan,78,4,17,0.86,100,22,1
+S0079,5,M016,IPA,Tata Surya,Video,46,3,7,0.49,62,16,0
+S0079,5,M017,IPA,Tata Surya,Ringkasan,72,5,29,0.89,81,9,1
+S0079,5,M018,IPA,Tata Surya,Latihan,81,3,29,0.5,93,12,0
+S0079,5,M019,IPA,Rantai Makanan,Video,67,1,17,0.61,91,24,0
+S0079,5,M020,IPA,Rantai Makanan,Ringkasan,82,4,11,0.65,100,18,0
+S0079,5,M021,IPA,Rantai Makanan,Latihan,64,4,16,0.59,94,30,0
+S0079,5,M022,IPAS,Lingkungan,Video,61,4,28,0.72,91,30,1
+S0079,5,M023,IPAS,Lingkungan,Ringkasan,64,3,16,0.71,78,14,1
+S0079,5,M024,IPAS,Lingkungan,Latihan,45,2,31,0.94,61,16,1
+S0080,3,M007,Matematika,Bangun Datar,Video,81,3,24,1.0,100,19,1
+S0080,3,M008,Matematika,Bangun Datar,Ringkasan,61,1,14,0.79,79,18,1
+S0080,3,M009,Matematika,Bangun Datar,Latihan,68,2,22,0.47,85,17,0
+S0080,3,M013,Bahasa Indonesia,Kosakata,Video,67,5,31,0.86,100,33,1
+S0080,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,60,3,28,0.8,85,25,1
+S0080,3,M015,Bahasa Indonesia,Kosakata,Latihan,82,4,22,0.85,100,18,1
+S0080,3,M022,IPAS,Lingkungan,Video,86,4,7,0.96,100,14,1
+S0080,3,M023,IPAS,Lingkungan,Ringkasan,74,2,35,0.81,84,10,1
+S0080,3,M024,IPAS,Lingkungan,Latihan,72,5,23,0.5,85,13,0
+S0081,5,M004,Matematika,Pecahan,Video,49,5,17,0.51,91,42,0
+S0081,5,M005,Matematika,Pecahan,Ringkasan,56,4,22,0.62,80,24,0
+S0081,5,M006,Matematika,Pecahan,Latihan,67,1,30,0.99,96,29,1
+S0081,5,M007,Matematika,Bangun Datar,Video,57,2,19,0.7,72,15,1
+S0081,5,M008,Matematika,Bangun Datar,Ringkasan,58,2,21,0.55,72,14,0
+S0081,5,M009,Matematika,Bangun Datar,Latihan,21,4,12,0.87,48,27,1
+S0081,5,M010,Bahasa Indonesia,Ide Pokok,Video,47,5,19,0.89,64,17,1
+S0081,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,44,2,26,0.52,57,13,0
+S0081,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,43,5,33,0.79,72,29,1
+S0081,5,M013,Bahasa Indonesia,Kosakata,Video,47,3,21,0.65,58,11,0
+S0081,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,45,3,5,0.63,60,15,0
+S0081,5,M015,Bahasa Indonesia,Kosakata,Latihan,64,3,12,0.76,90,26,1
+S0081,5,M016,IPA,Tata Surya,Video,47,2,10,0.46,54,7,0
+S0081,5,M017,IPA,Tata Surya,Ringkasan,55,3,8,0.93,92,37,1
+S0081,5,M018,IPA,Tata Surya,Latihan,38,2,21,0.97,65,27,1
+S0081,5,M019,IPA,Rantai Makanan,Video,84,4,33,0.54,94,10,0
+S0081,5,M020,IPA,Rantai Makanan,Ringkasan,58,3,19,0.92,79,21,1
+S0081,5,M021,IPA,Rantai Makanan,Latihan,64,1,31,1.0,91,27,1
+S0081,5,M022,IPAS,Lingkungan,Video,68,3,5,0.76,95,27,1
+S0081,5,M023,IPAS,Lingkungan,Ringkasan,77,4,35,0.84,100,23,1
+S0081,5,M024,IPAS,Lingkungan,Latihan,88,3,21,0.95,100,12,1
+S0082,3,M007,Matematika,Bangun Datar,Video,62,3,32,0.86,90,28,1
+S0082,3,M008,Matematika,Bangun Datar,Ringkasan,56,1,11,0.81,72,16,1
+S0082,3,M009,Matematika,Bangun Datar,Latihan,53,5,18,0.85,82,29,1
+S0082,3,M013,Bahasa Indonesia,Kosakata,Video,55,4,8,0.67,67,12,0
+S0082,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,47,3,24,0.85,77,30,1
+S0082,3,M015,Bahasa Indonesia,Kosakata,Latihan,47,3,7,0.87,83,36,1
+S0082,3,M022,IPAS,Lingkungan,Video,70,4,5,0.96,86,16,1
+S0082,3,M023,IPAS,Lingkungan,Ringkasan,60,5,6,0.57,77,17,0
+S0082,3,M024,IPAS,Lingkungan,Latihan,81,1,10,0.7,98,17,1
+S0083,4,M004,Matematika,Pecahan,Video,90,2,18,0.99,100,10,1
+S0083,4,M005,Matematika,Pecahan,Ringkasan,84,5,5,0.59,98,14,0
+S0083,4,M006,Matematika,Pecahan,Latihan,92,5,5,0.94,100,8,1
+S0083,4,M007,Matematika,Bangun Datar,Video,16,3,6,0.71,41,25,1
+S0083,4,M008,Matematika,Bangun Datar,Ringkasan,27,2,31,0.5,45,18,0
+S0083,4,M009,Matematika,Bangun Datar,Latihan,37,1,17,0.92,73,36,1
+S0083,4,M010,Bahasa Indonesia,Ide Pokok,Video,79,1,9,0.53,84,5,0
+S0083,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,56,5,18,0.6,79,23,0
+S0083,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,42,2,30,0.95,65,23,1
+S0083,4,M013,Bahasa Indonesia,Kosakata,Video,72,3,14,0.49,81,9,0
+S0083,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,85,4,34,0.55,100,15,0
+S0083,4,M015,Bahasa Indonesia,Kosakata,Latihan,66,4,8,0.6,90,24,0
+S0083,4,M019,IPA,Rantai Makanan,Video,62,1,30,0.89,80,18,1
+S0083,4,M020,IPA,Rantai Makanan,Ringkasan,37,4,29,0.59,63,26,0
+S0083,4,M021,IPA,Rantai Makanan,Latihan,56,5,9,0.72,84,28,1
+S0083,4,M022,IPAS,Lingkungan,Video,64,4,32,0.76,83,19,1
+S0083,4,M023,IPAS,Lingkungan,Ringkasan,51,2,31,0.71,74,23,1
+S0083,4,M024,IPAS,Lingkungan,Latihan,37,1,25,0.48,51,14,0
+S0084,1,M001,Matematika,Penjumlahan,Video,62,3,30,0.78,97,35,1
+S0084,1,M002,Matematika,Penjumlahan,Ringkasan,47,3,15,0.57,60,13,0
+S0084,1,M003,Matematika,Penjumlahan,Latihan,48,5,5,0.85,66,18,1
+S0084,1,M013,Bahasa Indonesia,Kosakata,Video,91,2,18,0.53,100,9,0
+S0084,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,94,5,32,0.99,100,6,0
+S0084,1,M015,Bahasa Indonesia,Kosakata,Latihan,79,5,25,0.93,100,21,1
+S0085,4,M004,Matematika,Pecahan,Video,50,1,6,0.45,63,13,0
+S0085,4,M005,Matematika,Pecahan,Ringkasan,61,1,5,0.83,67,6,0
+S0085,4,M006,Matematika,Pecahan,Latihan,44,2,19,0.82,67,23,1
+S0085,4,M007,Matematika,Bangun Datar,Video,71,2,29,0.52,86,15,0
+S0085,4,M008,Matematika,Bangun Datar,Ringkasan,38,4,12,0.69,64,26,0
+S0085,4,M009,Matematika,Bangun Datar,Latihan,81,4,32,0.92,100,19,1
+S0085,4,M010,Bahasa Indonesia,Ide Pokok,Video,54,4,21,0.48,69,15,0
+S0085,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,74,1,5,0.54,76,2,0
+S0085,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,34,2,13,0.69,53,19,0
+S0085,4,M013,Bahasa Indonesia,Kosakata,Video,62,4,19,0.83,100,38,1
+S0085,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,56,4,27,0.9,67,11,1
+S0085,4,M015,Bahasa Indonesia,Kosakata,Latihan,64,1,10,0.91,88,24,1
+S0085,4,M019,IPA,Rantai Makanan,Video,60,4,7,0.96,70,10,1
+S0085,4,M020,IPA,Rantai Makanan,Ringkasan,45,5,17,0.97,72,27,1
+S0085,4,M021,IPA,Rantai Makanan,Latihan,53,4,12,0.54,75,22,0
+S0085,4,M022,IPAS,Lingkungan,Video,34,5,21,0.64,62,28,0
+S0085,4,M023,IPAS,Lingkungan,Ringkasan,9,2,26,0.98,42,33,1
+S0085,4,M024,IPAS,Lingkungan,Latihan,39,3,27,0.59,61,22,0
+S0086,6,M004,Matematika,Pecahan,Video,68,2,23,0.76,82,14,1
+S0086,6,M005,Matematika,Pecahan,Ringkasan,44,5,33,0.69,57,13,0
+S0086,6,M006,Matematika,Pecahan,Latihan,64,4,8,0.99,96,32,1
+S0086,6,M010,Bahasa Indonesia,Ide Pokok,Video,72,4,5,0.53,91,19,0
+S0086,6,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,57,3,24,0.51,62,5,0
+S0086,6,M012,Bahasa Indonesia,Ide Pokok,Latihan,64,4,6,0.68,100,36,0
+S0086,6,M013,Bahasa Indonesia,Kosakata,Video,29,1,31,0.99,61,32,1
+S0086,6,M014,Bahasa Indonesia,Kosakata,Ringkasan,40,1,23,0.55,59,19,0
+S0086,6,M015,Bahasa Indonesia,Kosakata,Latihan,67,5,17,0.83,93,26,1
+S0086,6,M016,IPA,Tata Surya,Video,61,4,20,0.96,82,21,1
+S0086,6,M017,IPA,Tata Surya,Ringkasan,50,3,11,0.62,73,23,0
+S0086,6,M018,IPA,Tata Surya,Latihan,17,1,23,0.79,33,16,1
+S0086,6,M019,IPA,Rantai Makanan,Video,28,5,10,0.86,50,22,1
+S0086,6,M020,IPA,Rantai Makanan,Ringkasan,41,4,34,0.72,57,16,1
+S0086,6,M021,IPA,Rantai Makanan,Latihan,45,2,28,0.73,74,29,1
+S0086,6,M022,IPAS,Lingkungan,Video,67,1,15,0.72,84,17,1
+S0086,6,M023,IPAS,Lingkungan,Ringkasan,73,2,26,0.66,91,18,0
+S0086,6,M024,IPAS,Lingkungan,Latihan,61,1,13,0.97,79,18,1
+S0087,4,M004,Matematika,Pecahan,Video,48,2,34,0.71,67,19,1
+S0087,4,M005,Matematika,Pecahan,Ringkasan,39,4,16,0.49,53,14,0
+S0087,4,M006,Matematika,Pecahan,Latihan,75,5,15,0.78,93,18,1
+S0087,4,M007,Matematika,Bangun Datar,Video,37,3,12,0.76,60,23,1
+S0087,4,M008,Matematika,Bangun Datar,Ringkasan,48,4,28,0.58,66,18,0
+S0087,4,M009,Matematika,Bangun Datar,Latihan,50,4,17,0.5,67,17,0
+S0087,4,M010,Bahasa Indonesia,Ide Pokok,Video,38,1,34,0.72,52,14,1
+S0087,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,48,1,18,1.0,76,28,1
+S0087,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,51,5,9,0.62,70,19,0
+S0087,4,M013,Bahasa Indonesia,Kosakata,Video,47,4,7,0.55,64,17,0
+S0087,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,54,3,13,0.48,66,12,0
+S0087,4,M015,Bahasa Indonesia,Kosakata,Latihan,48,5,28,0.77,73,25,1
+S0087,4,M019,IPA,Rantai Makanan,Video,36,2,14,0.91,60,24,1
+S0087,4,M020,IPA,Rantai Makanan,Ringkasan,21,1,17,0.48,41,20,0
+S0087,4,M021,IPA,Rantai Makanan,Latihan,25,1,9,0.98,58,33,1
+S0087,4,M022,IPAS,Lingkungan,Video,61,1,33,0.68,74,13,0
+S0087,4,M023,IPAS,Lingkungan,Ringkasan,5,4,34,0.67,35,30,0
+S0087,4,M024,IPAS,Lingkungan,Latihan,51,1,21,0.95,78,27,1
+S0088,5,M004,Matematika,Pecahan,Video,12,4,35,0.94,46,34,1
+S0088,5,M005,Matematika,Pecahan,Ringkasan,29,2,22,0.51,53,24,0
+S0088,5,M006,Matematika,Pecahan,Latihan,28,5,9,0.62,54,26,0
+S0088,5,M007,Matematika,Bangun Datar,Video,89,5,8,0.85,100,11,1
+S0088,5,M008,Matematika,Bangun Datar,Ringkasan,66,5,31,0.78,92,26,1
+S0088,5,M009,Matematika,Bangun Datar,Latihan,80,1,20,0.46,88,8,0
+S0088,5,M010,Bahasa Indonesia,Ide Pokok,Video,69,4,27,0.63,95,26,0
+S0088,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,68,5,24,0.54,82,14,0
+S0088,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,79,3,28,0.49,92,13,0
+S0088,5,M013,Bahasa Indonesia,Kosakata,Video,71,2,27,0.48,87,16,0
+S0088,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,67,2,13,0.98,92,25,1
+S0088,5,M015,Bahasa Indonesia,Kosakata,Latihan,53,1,5,0.96,64,11,1
+S0088,5,M016,IPA,Tata Surya,Video,35,5,29,0.47,52,17,0
+S0088,5,M017,IPA,Tata Surya,Ringkasan,43,4,25,0.87,74,31,1
+S0088,5,M018,IPA,Tata Surya,Latihan,36,3,16,0.94,69,33,1
+S0088,5,M019,IPA,Rantai Makanan,Video,44,3,35,0.62,75,31,0
+S0088,5,M020,IPA,Rantai Makanan,Ringkasan,56,4,10,0.76,74,18,1
+S0088,5,M021,IPA,Rantai Makanan,Latihan,62,4,10,0.74,74,12,1
+S0088,5,M022,IPAS,Lingkungan,Video,37,4,26,0.69,54,17,0
+S0088,5,M023,IPAS,Lingkungan,Ringkasan,30,2,23,0.93,66,36,1
+S0088,5,M024,IPAS,Lingkungan,Latihan,36,3,25,0.78,56,20,1
+S0089,3,M007,Matematika,Bangun Datar,Video,72,2,32,0.55,85,13,0
+S0089,3,M008,Matematika,Bangun Datar,Ringkasan,52,4,25,0.69,66,14,0
+S0089,3,M009,Matematika,Bangun Datar,Latihan,48,1,22,0.47,60,12,0
+S0089,3,M013,Bahasa Indonesia,Kosakata,Video,46,5,27,0.8,60,14,1
+S0089,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,21,5,27,0.5,42,21,0
+S0089,3,M015,Bahasa Indonesia,Kosakata,Latihan,34,5,13,0.72,56,22,1
+S0089,3,M022,IPAS,Lingkungan,Video,32,1,13,0.63,51,19,0
+S0089,3,M023,IPAS,Lingkungan,Ringkasan,74,1,26,0.96,89,15,1
+S0089,3,M024,IPAS,Lingkungan,Latihan,62,2,19,0.88,73,11,1
+S0090,6,M004,Matematika,Pecahan,Video,39,3,26,0.95,73,34,1
+S0090,6,M005,Matematika,Pecahan,Ringkasan,40,1,29,0.6,53,13,0
+S0090,6,M006,Matematika,Pecahan,Latihan,49,1,28,0.6,68,19,0
+S0090,6,M010,Bahasa Indonesia,Ide Pokok,Video,74,5,34,0.54,100,26,0
+S0090,6,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,73,3,16,0.87,89,16,1
+S0090,6,M012,Bahasa Indonesia,Ide Pokok,Latihan,65,3,30,0.47,81,16,0
+S0090,6,M013,Bahasa Indonesia,Kosakata,Video,66,1,33,0.55,74,8,0
+S0090,6,M014,Bahasa Indonesia,Kosakata,Ringkasan,77,3,17,0.9,100,23,1
+S0090,6,M015,Bahasa Indonesia,Kosakata,Latihan,83,4,21,0.53,97,14,0
+S0090,6,M016,IPA,Tata Surya,Video,59,5,33,0.5,82,23,0
+S0090,6,M017,IPA,Tata Surya,Ringkasan,60,3,13,0.67,84,24,0
+S0090,6,M018,IPA,Tata Surya,Latihan,45,4,14,0.73,69,24,1
+S0090,6,M019,IPA,Rantai Makanan,Video,23,5,13,0.97,54,31,1
+S0090,6,M020,IPA,Rantai Makanan,Ringkasan,56,1,8,0.65,64,8,0
+S0090,6,M021,IPA,Rantai Makanan,Latihan,35,3,6,0.73,63,28,1
+S0090,6,M022,IPAS,Lingkungan,Video,73,4,27,0.5,86,13,0
+S0090,6,M023,IPAS,Lingkungan,Ringkasan,54,1,19,0.59,66,12,0
+S0090,6,M024,IPAS,Lingkungan,Latihan,63,2,30,0.91,90,27,1
+S0091,5,M004,Matematika,Pecahan,Video,80,2,32,0.99,100,20,1
+S0091,5,M005,Matematika,Pecahan,Ringkasan,81,1,23,0.6,89,8,0
+S0091,5,M006,Matematika,Pecahan,Latihan,79,3,22,0.58,96,17,0
+S0091,5,M007,Matematika,Bangun Datar,Video,35,1,19,0.57,46,11,0
+S0091,5,M008,Matematika,Bangun Datar,Ringkasan,56,2,17,0.59,75,19,0
+S0091,5,M009,Matematika,Bangun Datar,Latihan,40,3,32,0.71,67,27,1
+S0091,5,M010,Bahasa Indonesia,Ide Pokok,Video,71,5,17,0.83,100,29,1
+S0091,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,70,2,23,0.83,88,18,1
+S0091,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,63,4,16,0.75,79,16,1
+S0091,5,M013,Bahasa Indonesia,Kosakata,Video,81,1,31,0.6,91,10,0
+S0091,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,84,3,27,0.72,99,15,1
+S0091,5,M015,Bahasa Indonesia,Kosakata,Latihan,76,5,26,1.0,94,18,1
+S0091,5,M016,IPA,Tata Surya,Video,6,4,7,0.72,35,29,1
+S0091,5,M017,IPA,Tata Surya,Ringkasan,16,5,33,0.57,46,30,0
+S0091,5,M018,IPA,Tata Surya,Latihan,41,5,26,0.76,85,44,1
+S0091,5,M019,IPA,Rantai Makanan,Video,30,3,14,0.84,66,36,1
+S0091,5,M020,IPA,Rantai Makanan,Ringkasan,18,2,34,0.66,40,22,0
+S0091,5,M021,IPA,Rantai Makanan,Latihan,38,3,19,0.8,64,26,1
+S0091,5,M022,IPAS,Lingkungan,Video,69,5,27,0.93,94,25,1
+S0091,5,M023,IPAS,Lingkungan,Ringkasan,41,5,13,0.99,78,37,1
+S0091,5,M024,IPAS,Lingkungan,Latihan,73,3,29,0.63,92,19,0
+S0092,1,M001,Matematika,Penjumlahan,Video,84,5,13,0.5,89,5,0
+S0092,1,M002,Matematika,Penjumlahan,Ringkasan,72,5,27,0.59,98,26,0
+S0092,1,M003,Matematika,Penjumlahan,Latihan,71,5,12,0.58,90,19,0
+S0092,1,M013,Bahasa Indonesia,Kosakata,Video,100,1,24,0.69,100,0,0
+S0092,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,82,4,9,0.9,98,16,1
+S0092,1,M015,Bahasa Indonesia,Kosakata,Latihan,83,2,10,0.53,88,5,0
+S0093,1,M001,Matematika,Penjumlahan,Video,66,3,9,0.54,80,14,0
+S0093,1,M002,Matematika,Penjumlahan,Ringkasan,39,1,25,0.69,58,19,0
+S0093,1,M003,Matematika,Penjumlahan,Latihan,58,4,12,0.46,75,17,0
+S0093,1,M013,Bahasa Indonesia,Kosakata,Video,78,2,7,0.75,78,0,0
+S0093,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,76,2,31,0.73,83,7,0
+S0093,1,M015,Bahasa Indonesia,Kosakata,Latihan,69,1,27,0.98,100,31,1
+S0094,1,M001,Matematika,Penjumlahan,Video,87,2,35,0.99,100,13,1
+S0094,1,M002,Matematika,Penjumlahan,Ringkasan,63,3,22,0.73,77,14,1
+S0094,1,M003,Matematika,Penjumlahan,Latihan,97,2,5,0.46,100,3,0
+S0094,1,M013,Bahasa Indonesia,Kosakata,Video,77,4,14,0.72,91,14,1
+S0094,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,67,5,33,0.55,85,18,0
+S0094,1,M015,Bahasa Indonesia,Kosakata,Latihan,81,1,9,0.62,94,13,0
+S0095,3,M007,Matematika,Bangun Datar,Video,47,3,16,0.9,78,31,1
+S0095,3,M008,Matematika,Bangun Datar,Ringkasan,69,5,7,0.52,83,14,0
+S0095,3,M009,Matematika,Bangun Datar,Latihan,62,5,18,0.98,81,19,1
+S0095,3,M013,Bahasa Indonesia,Kosakata,Video,76,5,23,0.5,88,12,0
+S0095,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,63,1,24,0.82,87,24,1
+S0095,3,M015,Bahasa Indonesia,Kosakata,Latihan,88,5,33,0.84,100,12,1
+S0095,3,M022,IPAS,Lingkungan,Video,78,5,6,0.74,99,21,1
+S0095,3,M023,IPAS,Lingkungan,Ringkasan,80,4,9,0.82,93,13,1
+S0095,3,M024,IPAS,Lingkungan,Latihan,97,3,35,0.87,100,3,0
+S0096,1,M001,Matematika,Penjumlahan,Video,13,3,11,0.6,31,18,0
+S0096,1,M002,Matematika,Penjumlahan,Ringkasan,42,2,9,0.83,46,4,0
+S0096,1,M003,Matematika,Penjumlahan,Latihan,28,2,34,0.73,52,24,1
+S0096,1,M013,Bahasa Indonesia,Kosakata,Video,54,4,7,0.9,74,20,1
+S0096,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,53,5,25,0.78,75,22,1
+S0096,1,M015,Bahasa Indonesia,Kosakata,Latihan,56,3,29,0.46,76,20,0
+S0097,5,M004,Matematika,Pecahan,Video,54,1,22,0.57,68,14,0
+S0097,5,M005,Matematika,Pecahan,Ringkasan,54,4,20,0.79,87,33,1
+S0097,5,M006,Matematika,Pecahan,Latihan,39,1,11,0.75,70,31,1
+S0097,5,M007,Matematika,Bangun Datar,Video,14,1,25,0.69,42,28,0
+S0097,5,M008,Matematika,Bangun Datar,Ringkasan,16,1,19,0.99,45,29,1
+S0097,5,M009,Matematika,Bangun Datar,Latihan,18,4,33,0.59,49,31,0
+S0097,5,M010,Bahasa Indonesia,Ide Pokok,Video,84,3,22,0.83,94,10,1
+S0097,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,68,4,26,0.53,90,22,0
+S0097,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,67,5,8,0.49,84,17,0
+S0097,5,M013,Bahasa Indonesia,Kosakata,Video,62,1,14,0.57,99,37,0
+S0097,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,43,4,28,0.69,63,20,0
+S0097,5,M015,Bahasa Indonesia,Kosakata,Latihan,45,2,16,0.61,63,18,0
+S0097,5,M016,IPA,Tata Surya,Video,79,3,34,0.83,100,21,1
+S0097,5,M017,IPA,Tata Surya,Ringkasan,85,5,17,0.98,90,5,0
+S0097,5,M018,IPA,Tata Surya,Latihan,84,3,26,0.66,100,16,0
+S0097,5,M019,IPA,Rantai Makanan,Video,37,3,17,0.95,56,19,1
+S0097,5,M020,IPA,Rantai Makanan,Ringkasan,32,2,31,0.63,37,5,0
+S0097,5,M021,IPA,Rantai Makanan,Latihan,23,4,16,0.7,51,28,1
+S0097,5,M022,IPAS,Lingkungan,Video,52,4,11,0.93,75,23,1
+S0097,5,M023,IPAS,Lingkungan,Ringkasan,60,5,28,0.74,84,24,1
+S0097,5,M024,IPAS,Lingkungan,Latihan,42,1,9,0.64,72,30,0
+S0098,2,M001,Matematika,Penjumlahan,Video,86,2,27,0.67,96,10,0
+S0098,2,M002,Matematika,Penjumlahan,Ringkasan,61,4,18,0.8,70,9,1
+S0098,2,M003,Matematika,Penjumlahan,Latihan,69,1,16,0.96,96,27,1
+S0098,2,M013,Bahasa Indonesia,Kosakata,Video,54,3,5,0.57,69,15,0
+S0098,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,62,2,7,0.62,67,5,0
+S0098,2,M015,Bahasa Indonesia,Kosakata,Latihan,48,1,34,0.82,81,33,1
+S0099,3,M007,Matematika,Bangun Datar,Video,60,5,19,0.99,87,27,1
+S0099,3,M008,Matematika,Bangun Datar,Ringkasan,63,4,28,0.69,87,24,0
+S0099,3,M009,Matematika,Bangun Datar,Latihan,96,4,33,0.59,100,4,0
+S0099,3,M013,Bahasa Indonesia,Kosakata,Video,66,3,33,0.74,98,32,1
+S0099,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,51,1,14,0.69,72,21,0
+S0099,3,M015,Bahasa Indonesia,Kosakata,Latihan,48,3,22,0.76,68,20,1
+S0099,3,M022,IPAS,Lingkungan,Video,48,2,6,0.71,69,21,1
+S0099,3,M023,IPAS,Lingkungan,Ringkasan,34,2,10,0.48,48,14,0
+S0099,3,M024,IPAS,Lingkungan,Latihan,35,2,16,0.65,51,16,0
+S0100,4,M004,Matematika,Pecahan,Video,76,3,20,0.61,88,12,0
+S0100,4,M005,Matematika,Pecahan,Ringkasan,84,5,32,0.94,100,16,1
+S0100,4,M006,Matematika,Pecahan,Latihan,86,4,22,0.59,100,14,0
+S0100,4,M007,Matematika,Bangun Datar,Video,42,5,12,0.65,53,11,0
+S0100,4,M008,Matematika,Bangun Datar,Ringkasan,34,2,19,0.65,51,17,0
+S0100,4,M009,Matematika,Bangun Datar,Latihan,56,1,26,0.67,75,19,0
+S0100,4,M010,Bahasa Indonesia,Ide Pokok,Video,86,4,35,0.71,100,14,1
+S0100,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,78,4,22,0.77,100,22,1
+S0100,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,93,3,9,0.99,100,7,0
+S0100,4,M013,Bahasa Indonesia,Kosakata,Video,49,3,6,0.59,72,23,0
+S0100,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,46,2,27,0.73,72,26,1
+S0100,4,M015,Bahasa Indonesia,Kosakata,Latihan,53,2,21,0.92,72,19,1
+S0100,4,M019,IPA,Rantai Makanan,Video,56,4,34,0.5,83,27,0
+S0100,4,M020,IPA,Rantai Makanan,Ringkasan,53,1,12,0.84,73,20,1
+S0100,4,M021,IPA,Rantai Makanan,Latihan,49,1,26,0.98,69,20,1
+S0100,4,M022,IPAS,Lingkungan,Video,48,5,23,0.64,50,2,0
+S0100,4,M023,IPAS,Lingkungan,Ringkasan,43,5,19,0.51,71,28,0
+S0100,4,M024,IPAS,Lingkungan,Latihan,27,5,25,0.83,65,38,1
+S0101,6,M004,Matematika,Pecahan,Video,26,4,10,0.47,48,22,0
+S0101,6,M005,Matematika,Pecahan,Ringkasan,55,5,19,0.97,70,15,1
+S0101,6,M006,Matematika,Pecahan,Latihan,31,5,11,0.65,44,13,0
+S0101,6,M010,Bahasa Indonesia,Ide Pokok,Video,33,3,13,0.66,50,17,0
+S0101,6,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,65,1,18,0.79,79,14,1
+S0101,6,M012,Bahasa Indonesia,Ide Pokok,Latihan,67,2,32,0.76,84,17,1
+S0101,6,M013,Bahasa Indonesia,Kosakata,Video,35,4,13,0.63,68,33,0
+S0101,6,M014,Bahasa Indonesia,Kosakata,Ringkasan,24,1,20,0.51,43,19,0
+S0101,6,M015,Bahasa Indonesia,Kosakata,Latihan,48,1,10,0.49,62,14,0
+S0101,6,M016,IPA,Tata Surya,Video,65,4,5,0.83,74,9,1
+S0101,6,M017,IPA,Tata Surya,Ringkasan,57,1,10,0.51,77,20,0
+S0101,6,M018,IPA,Tata Surya,Latihan,63,5,31,0.76,100,37,1
+S0101,6,M019,IPA,Rantai Makanan,Video,16,5,28,0.97,45,29,1
+S0101,6,M020,IPA,Rantai Makanan,Ringkasan,20,5,17,0.83,53,33,1
+S0101,6,M021,IPA,Rantai Makanan,Latihan,18,3,30,0.75,50,32,1
+S0101,6,M022,IPAS,Lingkungan,Video,28,5,31,0.74,46,18,1
+S0101,6,M023,IPAS,Lingkungan,Ringkasan,15,2,20,0.69,16,1,0
+S0101,6,M024,IPAS,Lingkungan,Latihan,52,3,13,0.48,56,4,0
+S0102,5,M004,Matematika,Pecahan,Video,42,1,20,0.87,58,16,1
+S0102,5,M005,Matematika,Pecahan,Ringkasan,37,5,13,0.6,56,19,0
+S0102,5,M006,Matematika,Pecahan,Latihan,38,5,8,0.46,51,13,0
+S0102,5,M007,Matematika,Bangun Datar,Video,46,3,5,0.86,69,23,1
+S0102,5,M008,Matematika,Bangun Datar,Ringkasan,17,1,16,0.74,16,-1,0
+S0102,5,M009,Matematika,Bangun Datar,Latihan,26,5,10,0.95,51,25,1
+S0102,5,M010,Bahasa Indonesia,Ide Pokok,Video,81,5,17,0.49,95,14,0
+S0102,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,77,5,28,0.74,91,14,1
+S0102,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,68,4,16,0.76,99,31,1
+S0102,5,M013,Bahasa Indonesia,Kosakata,Video,51,1,7,0.9,73,22,1
+S0102,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,76,4,31,0.57,100,24,0
+S0102,5,M015,Bahasa Indonesia,Kosakata,Latihan,76,5,23,0.65,94,18,0
+S0102,5,M016,IPA,Tata Surya,Video,57,4,29,0.55,86,29,0
+S0102,5,M017,IPA,Tata Surya,Ringkasan,55,4,13,0.71,53,-2,0
+S0102,5,M018,IPA,Tata Surya,Latihan,74,3,19,0.86,100,26,1
+S0102,5,M019,IPA,Rantai Makanan,Video,34,1,11,0.75,53,19,1
+S0102,5,M020,IPA,Rantai Makanan,Ringkasan,52,5,24,0.85,71,19,1
+S0102,5,M021,IPA,Rantai Makanan,Latihan,35,5,11,0.48,52,17,0
+S0102,5,M022,IPAS,Lingkungan,Video,79,5,30,0.81,100,21,1
+S0102,5,M023,IPAS,Lingkungan,Ringkasan,68,5,14,0.55,73,5,0
+S0102,5,M024,IPAS,Lingkungan,Latihan,73,3,11,0.84,96,23,1
+S0103,6,M004,Matematika,Pecahan,Video,30,2,9,0.45,62,32,0
+S0103,6,M005,Matematika,Pecahan,Ringkasan,27,4,23,0.95,65,38,1
+S0103,6,M006,Matematika,Pecahan,Latihan,36,3,29,0.49,57,21,0
+S0103,6,M010,Bahasa Indonesia,Ide Pokok,Video,82,4,25,0.53,92,10,0
+S0103,6,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,51,5,30,0.76,74,23,1
+S0103,6,M012,Bahasa Indonesia,Ide Pokok,Latihan,60,2,8,0.87,87,27,1
+S0103,6,M013,Bahasa Indonesia,Kosakata,Video,63,4,8,0.66,84,21,0
+S0103,6,M014,Bahasa Indonesia,Kosakata,Ringkasan,39,5,33,0.73,54,15,1
+S0103,6,M015,Bahasa Indonesia,Kosakata,Latihan,62,3,12,1.0,87,25,1
+S0103,6,M016,IPA,Tata Surya,Video,82,2,15,0.77,100,18,1
+S0103,6,M017,IPA,Tata Surya,Ringkasan,100,2,20,0.53,100,0,0
+S0103,6,M018,IPA,Tata Surya,Latihan,71,2,33,0.87,98,27,1
+S0103,6,M019,IPA,Rantai Makanan,Video,56,1,6,0.63,59,3,0
+S0103,6,M020,IPA,Rantai Makanan,Ringkasan,95,3,30,0.9,100,5,0
+S0103,6,M021,IPA,Rantai Makanan,Latihan,77,2,25,0.62,100,23,0
+S0103,6,M022,IPAS,Lingkungan,Video,58,4,20,0.49,80,22,0
+S0103,6,M023,IPAS,Lingkungan,Ringkasan,87,3,27,0.66,93,6,0
+S0103,6,M024,IPAS,Lingkungan,Latihan,86,5,17,0.86,100,14,1
+S0104,3,M007,Matematika,Bangun Datar,Video,26,4,28,0.91,51,25,1
+S0104,3,M008,Matematika,Bangun Datar,Ringkasan,30,1,35,0.62,60,30,0
+S0104,3,M009,Matematika,Bangun Datar,Latihan,35,5,34,0.91,63,28,1
+S0104,3,M013,Bahasa Indonesia,Kosakata,Video,73,4,21,0.91,98,25,1
+S0104,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,30,4,30,0.79,55,25,1
+S0104,3,M015,Bahasa Indonesia,Kosakata,Latihan,47,5,31,0.65,70,23,0
+S0104,3,M022,IPAS,Lingkungan,Video,75,3,35,0.89,94,19,1
+S0104,3,M023,IPAS,Lingkungan,Ringkasan,71,3,31,0.67,79,8,0
+S0104,3,M024,IPAS,Lingkungan,Latihan,74,5,12,0.5,90,16,0
+S0105,1,M001,Matematika,Penjumlahan,Video,74,1,12,0.6,93,19,0
+S0105,1,M002,Matematika,Penjumlahan,Ringkasan,71,4,28,0.92,96,25,1
+S0105,1,M003,Matematika,Penjumlahan,Latihan,74,4,20,0.87,100,26,1
+S0105,1,M013,Bahasa Indonesia,Kosakata,Video,64,1,34,0.84,87,23,1
+S0105,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,71,5,13,0.93,81,10,1
+S0105,1,M015,Bahasa Indonesia,Kosakata,Latihan,60,3,7,0.84,92,32,1
+S0106,2,M001,Matematika,Penjumlahan,Video,28,3,33,0.65,53,25,0
+S0106,2,M002,Matematika,Penjumlahan,Ringkasan,53,4,9,0.47,64,11,0
+S0106,2,M003,Matematika,Penjumlahan,Latihan,43,5,20,0.75,73,30,1
+S0106,2,M013,Bahasa Indonesia,Kosakata,Video,72,5,8,0.46,75,3,0
+S0106,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,72,2,18,0.51,89,17,0
+S0106,2,M015,Bahasa Indonesia,Kosakata,Latihan,47,1,24,0.93,65,18,1
+S0107,1,M001,Matematika,Penjumlahan,Video,26,5,27,0.74,41,15,1
+S0107,1,M002,Matematika,Penjumlahan,Ringkasan,30,2,14,0.94,48,18,1
+S0107,1,M003,Matematika,Penjumlahan,Latihan,38,3,23,0.61,65,27,0
+S0107,1,M013,Bahasa Indonesia,Kosakata,Video,68,3,23,0.52,86,18,0
+S0107,1,M014,Bahasa Indonesia,Kosakata,Ringkasan,65,1,22,0.86,77,12,1
+S0107,1,M015,Bahasa Indonesia,Kosakata,Latihan,69,3,29,0.78,82,13,1
+S0108,3,M007,Matematika,Bangun Datar,Video,71,4,34,0.81,98,27,1
+S0108,3,M008,Matematika,Bangun Datar,Ringkasan,42,4,23,0.52,55,13,0
+S0108,3,M009,Matematika,Bangun Datar,Latihan,21,5,26,0.52,61,40,0
+S0108,3,M013,Bahasa Indonesia,Kosakata,Video,96,3,8,0.86,100,4,0
+S0108,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,60,5,17,0.45,66,6,0
+S0108,3,M015,Bahasa Indonesia,Kosakata,Latihan,83,2,17,0.69,87,4,0
+S0108,3,M022,IPAS,Lingkungan,Video,37,2,23,0.95,53,16,1
+S0108,3,M023,IPAS,Lingkungan,Ringkasan,65,4,20,0.6,75,10,0
+S0108,3,M024,IPAS,Lingkungan,Latihan,42,5,7,0.79,55,13,1
+S0109,2,M001,Matematika,Penjumlahan,Video,31,2,15,0.93,59,28,1
+S0109,2,M002,Matematika,Penjumlahan,Ringkasan,18,1,33,0.94,46,28,1
+S0109,2,M003,Matematika,Penjumlahan,Latihan,26,5,12,0.64,45,19,0
+S0109,2,M013,Bahasa Indonesia,Kosakata,Video,84,1,19,0.63,100,16,0
+S0109,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,88,4,9,0.96,100,12,1
+S0109,2,M015,Bahasa Indonesia,Kosakata,Latihan,86,2,12,0.85,100,14,1
+S0110,3,M007,Matematika,Bangun Datar,Video,49,2,10,0.87,67,18,1
+S0110,3,M008,Matematika,Bangun Datar,Ringkasan,54,4,10,0.45,65,11,0
+S0110,3,M009,Matematika,Bangun Datar,Latihan,54,5,18,0.59,83,29,0
+S0110,3,M013,Bahasa Indonesia,Kosakata,Video,87,3,5,0.51,97,10,0
+S0110,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,89,4,13,0.96,100,11,1
+S0110,3,M015,Bahasa Indonesia,Kosakata,Latihan,85,4,35,0.56,100,15,0
+S0110,3,M022,IPAS,Lingkungan,Video,76,4,13,0.97,100,24,1
+S0110,3,M023,IPAS,Lingkungan,Ringkasan,94,1,20,0.66,100,6,0
+S0110,3,M024,IPAS,Lingkungan,Latihan,65,2,15,0.74,83,18,1
+S0111,4,M004,Matematika,Pecahan,Video,33,3,33,0.8,63,30,1
+S0111,4,M005,Matematika,Pecahan,Ringkasan,52,2,19,0.76,76,24,1
+S0111,4,M006,Matematika,Pecahan,Latihan,37,2,10,0.95,57,20,1
+S0111,4,M007,Matematika,Bangun Datar,Video,54,2,29,0.95,67,13,1
+S0111,4,M008,Matematika,Bangun Datar,Ringkasan,76,5,19,0.99,94,18,1
+S0111,4,M009,Matematika,Bangun Datar,Latihan,47,5,7,0.89,68,21,1
+S0111,4,M010,Bahasa Indonesia,Ide Pokok,Video,21,5,26,0.72,33,12,1
+S0111,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,30,4,24,0.46,42,12,0
+S0111,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,7,4,20,0.6,37,30,0
+S0111,4,M013,Bahasa Indonesia,Kosakata,Video,9,2,9,0.96,43,34,1
+S0111,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,18,5,5,0.98,46,28,1
+S0111,4,M015,Bahasa Indonesia,Kosakata,Latihan,32,2,7,0.9,55,23,1
+S0111,4,M019,IPA,Rantai Makanan,Video,77,1,16,0.67,91,14,0
+S0111,4,M020,IPA,Rantai Makanan,Ringkasan,94,2,21,0.93,100,6,0
+S0111,4,M021,IPA,Rantai Makanan,Latihan,80,2,21,0.88,100,20,1
+S0111,4,M022,IPAS,Lingkungan,Video,42,3,13,0.59,53,11,0
+S0111,4,M023,IPAS,Lingkungan,Ringkasan,25,1,34,0.74,60,35,1
+S0111,4,M024,IPAS,Lingkungan,Latihan,63,2,5,0.6,87,24,0
+S0112,6,M004,Matematika,Pecahan,Video,54,1,16,0.9,65,11,1
+S0112,6,M005,Matematika,Pecahan,Ringkasan,60,2,7,0.84,73,13,1
+S0112,6,M006,Matematika,Pecahan,Latihan,64,2,34,0.73,93,29,1
+S0112,6,M010,Bahasa Indonesia,Ide Pokok,Video,49,3,32,0.5,52,3,0
+S0112,6,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,39,1,33,0.93,62,23,1
+S0112,6,M012,Bahasa Indonesia,Ide Pokok,Latihan,47,4,10,0.57,71,24,0
+S0112,6,M013,Bahasa Indonesia,Kosakata,Video,73,2,23,0.63,84,11,0
+S0112,6,M014,Bahasa Indonesia,Kosakata,Ringkasan,67,1,28,0.66,65,-2,0
+S0112,6,M015,Bahasa Indonesia,Kosakata,Latihan,100,2,19,0.97,100,0,0
+S0112,6,M016,IPA,Tata Surya,Video,86,5,27,0.79,100,14,1
+S0112,6,M017,IPA,Tata Surya,Ringkasan,88,5,10,0.5,100,12,0
+S0112,6,M018,IPA,Tata Surya,Latihan,49,4,5,0.91,77,28,1
+S0112,6,M019,IPA,Rantai Makanan,Video,92,2,20,0.55,100,8,0
+S0112,6,M020,IPA,Rantai Makanan,Ringkasan,71,4,18,0.68,89,18,0
+S0112,6,M021,IPA,Rantai Makanan,Latihan,84,3,21,0.9,100,16,1
+S0112,6,M022,IPAS,Lingkungan,Video,34,3,28,0.88,64,30,1
+S0112,6,M023,IPAS,Lingkungan,Ringkasan,34,2,17,0.61,38,4,0
+S0112,6,M024,IPAS,Lingkungan,Latihan,15,2,31,0.54,41,26,0
+S0113,6,M004,Matematika,Pecahan,Video,52,1,16,0.59,81,29,0
+S0113,6,M005,Matematika,Pecahan,Ringkasan,61,1,12,0.72,78,17,1
+S0113,6,M006,Matematika,Pecahan,Latihan,74,4,20,0.85,100,26,1
+S0113,6,M010,Bahasa Indonesia,Ide Pokok,Video,46,3,19,0.95,64,18,1
+S0113,6,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,53,3,22,0.88,65,12,1
+S0113,6,M012,Bahasa Indonesia,Ide Pokok,Latihan,54,1,31,0.87,69,15,1
+S0113,6,M013,Bahasa Indonesia,Kosakata,Video,63,1,32,0.56,87,24,0
+S0113,6,M014,Bahasa Indonesia,Kosakata,Ringkasan,60,1,15,0.75,79,19,1
+S0113,6,M015,Bahasa Indonesia,Kosakata,Latihan,57,5,9,0.59,73,16,0
+S0113,6,M016,IPA,Tata Surya,Video,36,5,7,0.92,70,34,1
+S0113,6,M017,IPA,Tata Surya,Ringkasan,25,1,8,0.72,45,20,1
+S0113,6,M018,IPA,Tata Surya,Latihan,21,2,22,0.76,52,31,1
+S0113,6,M019,IPA,Rantai Makanan,Video,72,3,21,0.66,93,21,0
+S0113,6,M020,IPA,Rantai Makanan,Ringkasan,77,1,19,0.69,88,11,0
+S0113,6,M021,IPA,Rantai Makanan,Latihan,90,1,27,0.56,96,6,0
+S0113,6,M022,IPAS,Lingkungan,Video,47,2,8,0.96,70,23,1
+S0113,6,M023,IPAS,Lingkungan,Ringkasan,49,3,35,0.9,64,15,1
+S0113,6,M024,IPAS,Lingkungan,Latihan,56,4,19,0.71,66,10,1
+S0114,5,M004,Matematika,Pecahan,Video,53,2,19,0.87,72,19,1
+S0114,5,M005,Matematika,Pecahan,Ringkasan,38,2,31,0.51,57,19,0
+S0114,5,M006,Matematika,Pecahan,Latihan,48,5,28,0.81,77,29,1
+S0114,5,M007,Matematika,Bangun Datar,Video,81,3,17,0.8,86,5,0
+S0114,5,M008,Matematika,Bangun Datar,Ringkasan,72,3,12,0.84,96,24,1
+S0114,5,M009,Matematika,Bangun Datar,Latihan,83,4,24,0.65,100,17,0
+S0114,5,M010,Bahasa Indonesia,Ide Pokok,Video,78,5,31,0.51,96,18,0
+S0114,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,77,4,17,0.86,93,16,1
+S0114,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,86,4,22,0.86,100,14,1
+S0114,5,M013,Bahasa Indonesia,Kosakata,Video,85,4,10,0.52,96,11,0
+S0114,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,48,4,33,0.48,65,17,0
+S0114,5,M015,Bahasa Indonesia,Kosakata,Latihan,59,2,27,0.76,83,24,1
+S0114,5,M016,IPA,Tata Surya,Video,45,3,19,0.59,59,14,0
+S0114,5,M017,IPA,Tata Surya,Ringkasan,61,4,20,0.89,96,35,1
+S0114,5,M018,IPA,Tata Surya,Latihan,37,5,35,0.8,62,25,1
+S0114,5,M019,IPA,Rantai Makanan,Video,48,2,32,0.82,70,22,1
+S0114,5,M020,IPA,Rantai Makanan,Ringkasan,19,2,12,0.92,49,30,1
+S0114,5,M021,IPA,Rantai Makanan,Latihan,24,5,17,0.65,52,28,0
+S0114,5,M022,IPAS,Lingkungan,Video,74,5,31,0.8,98,24,1
+S0114,5,M023,IPAS,Lingkungan,Ringkasan,76,4,17,0.6,99,23,0
+S0114,5,M024,IPAS,Lingkungan,Latihan,75,2,26,0.69,98,23,0
+S0115,3,M007,Matematika,Bangun Datar,Video,11,2,10,0.79,34,23,1
+S0115,3,M008,Matematika,Bangun Datar,Ringkasan,0,1,26,0.84,24,24,1
+S0115,3,M009,Matematika,Bangun Datar,Latihan,47,4,9,0.56,85,38,0
+S0115,3,M013,Bahasa Indonesia,Kosakata,Video,57,5,24,0.83,88,31,1
+S0115,3,M014,Bahasa Indonesia,Kosakata,Ringkasan,54,4,28,0.7,69,15,1
+S0115,3,M015,Bahasa Indonesia,Kosakata,Latihan,56,4,9,0.74,72,16,1
+S0115,3,M022,IPAS,Lingkungan,Video,78,1,12,0.84,87,9,1
+S0115,3,M023,IPAS,Lingkungan,Ringkasan,69,2,23,0.53,77,8,0
+S0115,3,M024,IPAS,Lingkungan,Latihan,83,3,20,0.8,100,17,1
+S0116,4,M004,Matematika,Pecahan,Video,29,2,22,0.5,33,4,0
+S0116,4,M005,Matematika,Pecahan,Ringkasan,7,4,34,0.55,24,17,0
+S0116,4,M006,Matematika,Pecahan,Latihan,12,5,19,0.95,43,31,1
+S0116,4,M007,Matematika,Bangun Datar,Video,81,5,18,0.85,100,19,1
+S0116,4,M008,Matematika,Bangun Datar,Ringkasan,78,3,14,0.49,100,22,0
+S0116,4,M009,Matematika,Bangun Datar,Latihan,79,5,26,0.51,93,14,0
+S0116,4,M010,Bahasa Indonesia,Ide Pokok,Video,39,3,10,0.54,54,15,0
+S0116,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,58,1,9,0.84,66,8,1
+S0116,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,75,1,21,0.8,87,12,1
+S0116,4,M013,Bahasa Indonesia,Kosakata,Video,56,2,24,0.57,63,7,0
+S0116,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,46,1,19,0.51,53,7,0
+S0116,4,M015,Bahasa Indonesia,Kosakata,Latihan,68,2,24,0.65,91,23,0
+S0116,4,M019,IPA,Rantai Makanan,Video,72,4,9,0.9,94,22,1
+S0116,4,M020,IPA,Rantai Makanan,Ringkasan,50,3,29,0.56,67,17,0
+S0116,4,M021,IPA,Rantai Makanan,Latihan,93,1,33,0.72,100,7,0
+S0116,4,M022,IPAS,Lingkungan,Video,56,1,14,0.64,59,3,0
+S0116,4,M023,IPAS,Lingkungan,Ringkasan,24,5,22,0.69,40,16,0
+S0116,4,M024,IPAS,Lingkungan,Latihan,53,2,8,0.5,72,19,0
+S0117,2,M001,Matematika,Penjumlahan,Video,41,2,15,0.5,56,15,0
+S0117,2,M002,Matematika,Penjumlahan,Ringkasan,46,4,27,0.55,59,13,0
+S0117,2,M003,Matematika,Penjumlahan,Latihan,36,3,21,0.62,63,27,0
+S0117,2,M013,Bahasa Indonesia,Kosakata,Video,65,2,7,0.79,86,21,1
+S0117,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,100,5,6,0.56,100,0,0
+S0117,2,M015,Bahasa Indonesia,Kosakata,Latihan,81,5,8,0.66,100,19,0
+S0118,2,M001,Matematika,Penjumlahan,Video,44,2,13,0.82,76,32,1
+S0118,2,M002,Matematika,Penjumlahan,Ringkasan,58,5,19,0.51,81,23,0
+S0118,2,M003,Matematika,Penjumlahan,Latihan,47,1,10,0.52,68,21,0
+S0118,2,M013,Bahasa Indonesia,Kosakata,Video,41,2,30,0.54,64,23,0
+S0118,2,M014,Bahasa Indonesia,Kosakata,Ringkasan,36,3,7,0.86,63,27,1
+S0118,2,M015,Bahasa Indonesia,Kosakata,Latihan,53,2,21,0.51,69,16,0
+S0119,4,M004,Matematika,Pecahan,Video,14,1,31,0.88,47,33,1
+S0119,4,M005,Matematika,Pecahan,Ringkasan,35,3,21,0.96,74,39,1
+S0119,4,M006,Matematika,Pecahan,Latihan,71,2,10,0.58,88,17,0
+S0119,4,M007,Matematika,Bangun Datar,Video,28,4,17,0.91,55,27,1
+S0119,4,M008,Matematika,Bangun Datar,Ringkasan,11,2,29,0.85,30,19,1
+S0119,4,M009,Matematika,Bangun Datar,Latihan,20,3,8,0.81,59,39,1
+S0119,4,M010,Bahasa Indonesia,Ide Pokok,Video,15,2,28,0.64,48,33,0
+S0119,4,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,21,5,14,0.68,52,31,0
+S0119,4,M012,Bahasa Indonesia,Ide Pokok,Latihan,20,4,27,0.93,41,21,1
+S0119,4,M013,Bahasa Indonesia,Kosakata,Video,58,1,30,0.83,70,12,1
+S0119,4,M014,Bahasa Indonesia,Kosakata,Ringkasan,74,3,31,0.52,92,18,0
+S0119,4,M015,Bahasa Indonesia,Kosakata,Latihan,84,3,26,0.58,100,16,0
+S0119,4,M019,IPA,Rantai Makanan,Video,88,5,6,0.47,95,7,0
+S0119,4,M020,IPA,Rantai Makanan,Ringkasan,90,2,21,0.62,90,0,0
+S0119,4,M021,IPA,Rantai Makanan,Latihan,93,2,5,0.84,97,4,0
+S0119,4,M022,IPAS,Lingkungan,Video,32,5,25,0.83,61,29,1
+S0119,4,M023,IPAS,Lingkungan,Ringkasan,25,4,29,0.97,51,26,1
+S0119,4,M024,IPAS,Lingkungan,Latihan,24,1,11,0.76,43,19,1
+S0120,5,M004,Matematika,Pecahan,Video,53,1,12,0.69,85,32,0
+S0120,5,M005,Matematika,Pecahan,Ringkasan,50,3,11,0.57,63,13,0
+S0120,5,M006,Matematika,Pecahan,Latihan,37,5,20,0.66,75,38,0
+S0120,5,M007,Matematika,Bangun Datar,Video,25,5,8,0.65,52,27,0
+S0120,5,M008,Matematika,Bangun Datar,Ringkasan,27,5,35,0.91,53,26,1
+S0120,5,M009,Matematika,Bangun Datar,Latihan,45,1,9,0.79,62,17,1
+S0120,5,M010,Bahasa Indonesia,Ide Pokok,Video,62,1,22,0.79,91,29,1
+S0120,5,M011,Bahasa Indonesia,Ide Pokok,Ringkasan,43,4,12,0.97,71,28,1
+S0120,5,M012,Bahasa Indonesia,Ide Pokok,Latihan,46,5,27,0.9,79,33,1
+S0120,5,M013,Bahasa Indonesia,Kosakata,Video,27,3,21,0.96,55,28,1
+S0120,5,M014,Bahasa Indonesia,Kosakata,Ringkasan,33,5,18,0.55,38,5,0
+S0120,5,M015,Bahasa Indonesia,Kosakata,Latihan,45,3,22,0.72,67,22,1
+S0120,5,M016,IPA,Tata Surya,Video,23,3,32,0.68,65,42,0
+S0120,5,M017,IPA,Tata Surya,Ringkasan,37,2,25,0.92,68,31,1
+S0120,5,M018,IPA,Tata Surya,Latihan,35,2,23,0.67,53,18,0
+S0120,5,M019,IPA,Rantai Makanan,Video,93,3,25,0.67,100,7,0
+S0120,5,M020,IPA,Rantai Makanan,Ringkasan,63,2,25,0.57,80,17,0
+S0120,5,M021,IPA,Rantai Makanan,Latihan,73,2,19,0.99,97,24,1
+S0120,5,M022,IPAS,Lingkungan,Video,27,4,23,0.79,52,25,1
+S0120,5,M023,IPAS,Lingkungan,Ringkasan,44,3,16,0.96,72,28,1
+S0120,5,M024,IPAS,Lingkungan,Latihan,48,3,32,0.67,69,21,0

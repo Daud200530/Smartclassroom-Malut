@@ -1,0 +1,4 @@
+LEARNLY DEEPFM - BASELINE
+Precision@5: 0.6846
+Recall@5: 0.9633
+NDCG@5: 0.8222
