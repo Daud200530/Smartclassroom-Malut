@@ -1,17 +1,19 @@
 # Python
 __pycache__/
 *.py[cod]
-backend/venv/
-backend/.venv/
+**/venv/
+**/.venv/
 
 # Database dan data wajah (JANGAN upload ke GitHub)
-backend/database/*.db
-backend/dataset/
-backend/models/*.json
+absensi-wajah/database/*.db
+absensi-wajah/dataset/
+absensi-wajah/models/*.json
 
 # Environment dan rahasia
-backend/.env
 .env
+.env.*
+!.env.example
+absensi-wajah/.env
 
 # Node.js / Next.js
 smart-classroom/node_modules/
