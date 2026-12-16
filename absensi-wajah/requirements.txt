@@ -1,0 +1,9 @@
+# Library untuk modul absensi wajah
+# Pasang dengan:  pip install -r requirements.txt
+# Disarankan Python 3.11 atau 3.12 (TensorFlow untuk DeepFace sering belum mendukung versi Python terbaru)
+ultralytics
+deepface
+tf-keras
+opencv-python
+numpy
+flask
