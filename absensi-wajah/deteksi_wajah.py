@@ -1,16 +1,14 @@
 
 import cv2
+from kamera import buka_kamera
 from ultralytics import YOLO
 
 # Memuat model YOLO11 khusus wajah
-model = YOLO("yolov11n-face.pt")
+import os
+model = YOLO(os.path.join(os.path.dirname(os.path.abspath(__file__)), "yolov11n-face.pt"))
 
 # Membuka kamera laptop
-kamera = cv2.VideoCapture(0)
-
-if not kamera.isOpened():
-    print("Kamera tidak dapat dibuka.")
-    raise SystemExit
+kamera = buka_kamera()
 
 print("YOLO11 Face berhasil dimuat!")
 print("Deteksi wajah aktif. Tekan Q untuk keluar.")

@@ -2,6 +2,7 @@
 import os
 import json
 import cv2
+from kamera import buka_kamera
 import numpy as np
 
 from ultralytics import YOLO
@@ -194,11 +195,7 @@ print("Model YOLO berhasil dimuat!")
 # MEMBUKA KAMERA
 # =========================================
 
-kamera = cv2.VideoCapture(0)
-
-if not kamera.isOpened():
-    print("Kamera tidak dapat dibuka!")
-    raise SystemExit
+kamera = buka_kamera()
 
 print("\n===================================")
 print(" SMART CLASSROOM - FACE RECOGNITION")

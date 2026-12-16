@@ -1,5 +1,6 @@
 
 import cv2
+from kamera import buka_kamera
 import os
 from ultralytics import YOLO
 from database import koneksi_database
@@ -92,10 +93,9 @@ def registrasi_mahasiswa():
     # AKTIFKAN KAMERA
     # =================================
 
-    kamera = cv2.VideoCapture(0)
-
-    if not kamera.isOpened():
-        print("Kamera tidak dapat dibuka!")
+    try:
+        kamera = buka_kamera()
+    except SystemExit:
         return
 
     print("\nKAMERA AKTIF!")
