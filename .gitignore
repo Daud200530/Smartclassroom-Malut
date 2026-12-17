@@ -1,0 +1,8 @@
+backend/venv/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ultralytics/
+data/users.db
+.DS_Store
