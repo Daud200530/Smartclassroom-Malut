@@ -37,10 +37,12 @@ tab_kamera, tab_unggah = st.tabs(["Ambil dari kamera", "Unggah foto"])
 
 with tab_kamera:
     snap = st.camera_input("Ambil foto", key=f"rw_cam_{st.session_state.rw_cam}")
-    if snap is not None and st.button("Simpan foto ini", type="primary", key="rw_simpan"):
-        st.session_state.rw_foto.append(snap.getvalue())
-        st.session_state.rw_cam += 1
-        st.rerun()
+    if snap is not None:
+        st.info("Foto ini belum tersimpan. Klik **Simpan foto ini** supaya ikut dihitung.")
+        if st.button("Simpan foto ini", type="primary", key="rw_simpan"):
+            st.session_state.rw_foto.append(snap.getvalue())
+            st.session_state.rw_cam += 1
+            st.rerun()
 
 with tab_unggah:
     unggahan = st.file_uploader(
