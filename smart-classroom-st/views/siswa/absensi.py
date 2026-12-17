@@ -66,6 +66,11 @@ if status == "dikenali":
                     hide_index=True, width="stretch",
                 )
 elif status == "tidak_dikenali":
-    st.warning(hasil.get("pesan", "Wajah tidak dikenali.") + " Coba ambil foto lagi dari posisi lebih terang.")
+    pesan = str(hasil.get("pesan", "Wajah tidak dikenali")).rstrip(". ")
+    st.warning(f"{pesan}. Coba ambil foto lagi dari posisi lebih terang, wajah menghadap lurus ke kamera.")
+    jarak = hasil.get("distance")
+    if isinstance(jarak, (int, float)):
+        st.caption(f"Jarak ke wajah terdekat: {jarak:.3f} (dikenali jika 0.300 atau lebih kecil).")
 else:
     st.error(hasil.get("pesan", "Terjadi kesalahan saat memproses foto."))
+    st.button("Kirim ulang foto ini", on_click=lambda: st.session_state.pop("absen_kunci", None))
