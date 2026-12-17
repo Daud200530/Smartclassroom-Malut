@@ -1,12 +1,14 @@
 import { PageHeader } from "@/components/ui";
-import RecommendationList from "@/components/RecommendationList";
-import { studentRecs } from "@/lib/student-data";
+import DeepFMRecommendations from "@/components/DeepFMRecommendations";
 
 export default function Rekomendasi() {
   return (
     <>
-      <PageHeader title="Rekomendasi" description="Materi dan latihan tambahan yang disarankan AI berdasarkan hasil kuis dan umpan balikmu." />
-      <RecommendationList items={studentRecs} doneLabel="Tandai selesai" />
+      <PageHeader
+        title="Rekomendasi"
+        description="Materi pembelajaran yang direkomendasikan AI berdasarkan profil dan riwayat belajar siswa."
+      />
+      <DeepFMRecommendations />
     </>
   );
 }

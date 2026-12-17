@@ -3,8 +3,9 @@ import { CheckCircle2, ChevronRight, ClipboardList, TrendingUp, Clock } from "lu
 import { Card, ProgressBar, StatCard } from "@/components/ui";
 import LineChart from "@/components/guru/LineChart";
 import MaterialIcon from "@/components/guru/MaterialIcon";
+import DeepFMRecommendationPreview from "@/components/DeepFMRecommendationPreview";
 import { className, fmtDate, materials, weekLabels } from "@/lib/data";
-import { me, myAverage, myClassIds, myClassProgress, myWeeks, overallProgress, quizzes, studentRecs, upcoming } from "@/lib/student-data";
+import { me, myAverage, myClassIds, myClassProgress, myWeeks, overallProgress, quizzes, upcoming } from "@/lib/student-data";
 
 const ViewAll = ({ href }: { href: string }) => <Link href={href} className="link">Lihat semua <ChevronRight size={16} /></Link>;
 
@@ -39,14 +40,7 @@ export default function SiswaDashboard() {
         </Card>
 
         <Card title="Rekomendasi untuk kamu" action={<ViewAll href="/siswa/rekomendasi" />}>
-          <ul className="space-y-2">
-            {studentRecs.slice(0, 3).map((r) => (
-              <li key={r.id} className="rounded-lg bg-canvas px-3.5 py-3">
-                <p className="text-sm font-medium">{r.title}</p>
-                <p className="text-xs text-muted">{r.reason}</p>
-              </li>
-            ))}
-          </ul>
+          <DeepFMRecommendationPreview />
         </Card>
 
         <Card title="Materi terbaru" action={<ViewAll href="/siswa/belajar" />}>
