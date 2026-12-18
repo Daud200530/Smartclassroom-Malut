@@ -1,15 +1,16 @@
 import streamlit as st
 from components.ui import header, html, card, item, badge
 from services.kuis import (topic_scores, rekomendasi_rule, ai_rekomendasi,
-                           ai_tersedia, summarize_materi)
-from services.db import MATERIALS
+                           summarize_materi)
+from services.db import MATERIALS, find_material_for_topic, get_material_text
 
 def tampil(sid, nama, untuk):
     sub = ("Saran belajar dari hasil kuis kamu" if untuk == "siswa"
            else f"Saran mendampingi {nama} berdasarkan hasil kuis")
     header("Rekomendasi", sub)
 
-    if not topic_scores(sid):
+    scores = topic_scores(sid)
+    if not scores:
         st.info("Belum ada hasil kuis. Rekomendasi muncul setelah kuis dikerjakan.")
         return
 
@@ -27,19 +28,33 @@ def tampil(sid, nama, untuk):
 
     st.divider()
     st.subheader("Ringkasan Materi oleh AI")
+
+    topik_terlemah, skor_terlemah = min(scores.items(), key=lambda x: x[1])
+    materi_disarankan = find_material_for_topic(topik_terlemah)
+    opsi_materi = [f"{m['title']} ({m['course']})" for m in MATERIALS]
+    default_idx = 0
+    if materi_disarankan:
+        label_saran = f"{materi_disarankan['title']} ({materi_disarankan['course']})"
+        if label_saran in opsi_materi:
+            default_idx = opsi_materi.index(label_saran)
+        st.info(
+            f"Karena skor topik **{topik_terlemah}** masih **{skor_terlemah}%**, "
+            f"materi yang disarankan untuk dipelajari ulang adalah **{materi_disarankan['title']}** ({materi_disarankan['meta']})."
+        )
+
     pilihan = st.selectbox(
         "Pilih materi yang ingin diringkas AI",
-        [f"{m['title']} ({m['course']})" for m in MATERIALS],
+        opsi_materi,
+        index=default_idx,
         key=f"sum_pilih_{untuk}_{sid}",
     )
     m_obj = next((m for m in MATERIALS if f"{m['title']} ({m['course']})" == pilihan), None)
-    teks_materi = ""
-    if m_obj:
-        teks_materi = (
-            f"Materi {m_obj['title']} untuk mata pelajaran {m_obj['course']} ({m_obj['meta']}). "
-            f"Tipe materi: {m_obj['type']}. Topik ini membahas konsep inti, contoh penerapan, "
-            f"dan latihan soal untuk memperkuat pemahaman siswa pada {m_obj['course']}."
-        )
+    teks_materi = get_material_text(m_obj) if m_obj else ""
+
+    if teks_materi:
+        with st.expander("Lihat isi materi lengkap", expanded=False):
+            st.text(teks_materi)
+
     kunci_sum = f"sum_hasil_{untuk}_{sid}"
     if st.button("Ringkas dengan AI", type="primary", key=f"sum_btn_{untuk}_{sid}"):
         with st.spinner("AI sedang meringkas materi..."):

@@ -148,9 +148,9 @@ def ai_rekomendasi(sid, nama, untuk):
 
 
 def summarize_materi(judul, teks):
-    """Ringkas materi belajar menjadi poin-poin penting (gratis, dengan opsional Claude API)."""
-    teks_bersih = " ".join(teks.split())
-    if not teks_bersih:
+    """Ringkas materi belajar multi-halaman menjadi poin-poin penting (opsional Claude API)."""
+    teks_rapi = "\n".join(line.strip() for line in teks.splitlines() if line.strip())
+    if not teks_rapi:
         return "Masukkan atau pilih materi terlebih dahulu untuk diringkas."
 
     if os.getenv("ANTHROPIC_API_KEY"):
@@ -158,19 +158,31 @@ def summarize_materi(judul, teks):
             import anthropic
             client = anthropic.Anthropic()
             msg = client.messages.create(
-                model="claude-3-5-haiku-latest", max_tokens=500,
+                model="claude-3-5-haiku-latest", max_tokens=800,
                 messages=[{"role": "user", "content": (
-                    f"Ringkas materi berjudul '{judul}' berikut menjadi 3-5 poin inti "
-                    f"dalam bahasa Indonesia yang jelas dan mudah dipahami siswa:\n\n{teks_bersih[:4000]}"
+                    f"Ringkas seluruh isi materi berjudul '{judul}' berikut menjadi 5-7 poin inti "
+                    f"dalam bahasa Indonesia yang jelas dan mudah dipahami siswa untuk belajar ulang:\n\n{teks_rapi[:12000]}"
                 )}],
             )
             return msg.content[0].text
         except Exception:
             pass
 
+    baris = [b.strip() for b in teks_rapi.splitlines() if len(b.strip()) > 15]
+    if len(baris) >= 4:
+        # Ambil sampel merata dari awal hingga akhir halaman agar seluruh materi terwakili
+        step = max(1, len(baris) // 6)
+        pilihan = baris[::step][:6]
+        hasil = "\n".join(f"- {p}" for p in pilihan)
+        return (
+            f"**Ringkasan {judul} ({len(baris)} bagian/halaman):**\n\n{hasil}\n\n"
+            "*Kesimpulan: Pelajari poin inti di atas secara berurutan sebelum mengerjakan ulang kuis.*"
+        )
+
+    teks_bersih = " ".join(teks_rapi.split())
     kalimat = [k.strip() for k in teks_bersih.replace("?", ".").replace("!", ".").split(".") if len(k.strip()) > 15]
     if not kalimat:
         return f"**Ringkasan {judul}:**\n\n- {teks_bersih}"
-    poin = kalimat[:4]
+    poin = kalimat[:5]
     hasil = "\n".join(f"- {p}." for p in poin)
     return f"**Ringkasan {judul}:**\n\n{hasil}\n\n*Kesimpulan: Fokus pada {len(poin)} konsep utama di atas sebelum mengerjakan kuis.*"
