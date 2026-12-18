@@ -1,16 +1,27 @@
+from datetime import datetime
+from html import escape
+import streamlit as st
 from components.ui import (header, html, grid, stat_card, card, item, badge,
                            prog_row, line_chart_svg, tanggal_id)
 from services.db import (CLASSES, STUDENTS, MATERIALS, WEEK_LABELS, RISK_ORDER,
                          RISK_LABEL, class_name, get_analytics, fmt_date)
 
-header("Halo, Pak Rudy!", tanggal_id())
+nama = escape(str((st.session_state.get("user") or {}).get("nama", "Guru")))
+header(f"Halo, {nama}!", tanggal_id())
+
+classes = st.session_state.get("classes", CLASSES)
+_HARI = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"]
+hari_ini_nama = _HARI[datetime.now().weekday()]
 
 weeks, topics = get_analytics("all")
-hari_ini = sum(1 for c in CLASSES if c["next"].startswith("Hari ini"))
+hari_ini = sum(
+    1 for c in classes
+    if c["next"].startswith("Hari ini") or c["next"].startswith(hari_ini_nama)
+)
 
 html(grid(3,
-    stat_card("Jumlah siswa", sum(c["students"] for c in CLASSES), "Dari semua kelas aktif", "users"),
-    stat_card("Total kelas", len(CLASSES), f"{hari_ini} kelas mengajar hari ini", "cap"),
+    stat_card("Jumlah siswa", sum(c["students"] for c in classes), "Dari semua kelas aktif", "users"),
+    stat_card("Total kelas", len(classes), f"{hari_ini} kelas mengajar hari ini", "cap"),
     stat_card("Rata-rata nilai siswa", f"{weeks[-1]}%", "+4% dari minggu lalu", "trend"),
 ))
 

@@ -17,7 +17,7 @@ tab_buat, tab_hasil = st.tabs(["Buat kuis", "Daftar & hasil"])
 with tab_buat:
     n = st.number_input("Jumlah soal", 1, 10, 3, key="n_soal")
     with st.form("form_kuis"):
-        judul = st.text_input("Judul kuis", placeholder="Contoh: Kuis Genetic Transcription")
+        judul = st.text_input("Judul kuis", placeholder="Contoh: Kuis Pecahan & Desimal")
         tenggat = st.date_input("Tenggat", date.today() + timedelta(days=7))
         soal = []
         for i in range(int(n)):
@@ -25,7 +25,7 @@ with tab_buat:
                 st.markdown(f"**Soal {i + 1}**")
                 q = st.text_area("Pertanyaan", key=f"q{i}")
                 topik = st.text_input("Topik", key=f"t{i}",
-                                      placeholder="Contoh: Punnett Square Probability")
+                                      placeholder="Contoh: Pecahan & Desimal")
                 a, b = st.columns(2)
                 opsi = [a.text_input("A", key=f"a{i}"), b.text_input("B", key=f"b{i}"),
                         a.text_input("C", key=f"c{i}"), b.text_input("D", key=f"d{i}")]

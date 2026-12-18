@@ -211,106 +211,6 @@
   ],
   "results": [
     {
-      "quiz_id": "4c32131e",
-      "student_id": "s3",
-      "answers": [
-        1,
-        1,
-        1
-      ],
-      "score": 67,
-      "topics": {
-        "Genetic Transcription": [
-          1,
-          1
-        ],
-        "Punnett Square Probability": [
-          1,
-          1
-        ],
-        "Genetic Translation": [
-          0,
-          1
-        ]
-      },
-      "time": "2026-12-17T19:15:45"
-    },
-    {
-      "quiz_id": "4c32131e",
-      "student_id": "junior",
-      "answers": [
-        1,
-        0,
-        1
-      ],
-      "score": 33,
-      "topics": {
-        "Genetic Transcription": [
-          1,
-          1
-        ],
-        "Punnett Square Probability": [
-          0,
-          1
-        ],
-        "Genetic Translation": [
-          0,
-          1
-        ]
-      },
-      "time": "2026-12-17T19:27:05"
-    },
-    {
-      "quiz_id": "4c32131e",
-      "student_id": "akbar",
-      "answers": [
-        1,
-        0,
-        1
-      ],
-      "score": 33,
-      "topics": {
-        "Genetic Transcription": [
-          1,
-          1
-        ],
-        "Punnett Square Probability": [
-          0,
-          1
-        ],
-        "Genetic Translation": [
-          0,
-          1
-        ]
-      },
-      "time": "2026-12-17T19:29:41"
-    },
-    {
-      "quiz_id": "4c32131e",
-      "student_id": "daud",
-      "answers": [
-        0,
-        1,
-        2
-      ],
-      "score": 67,
-      "topics": {
-        "Genetic Transcription": [
-          0,
-          1
-        ],
-        "Punnett Square Probability": [
-          1,
-          1
-        ],
-        "Genetic Translation": [
-          1,
-          1
-        ]
-      },
-      "time": "2026-12-17T19:43:24"
-    },
-    {
       "quiz_id": "q_ipa_1",
       "student_id": "akbar",
       "answers": [
@@ -414,6 +314,96 @@
         ]
       },
       "time": "2026-12-17T20:31:51"
+    },
+    {
+      "quiz_id": "q_mtk_1",
+      "student_id": "daud",
+      "answers": [
+        1,
+        2,
+        0
+      ],
+      "score": 67,
+      "topics": {
+        "Pecahan & Desimal": [
+          1,
+          1
+        ],
+        "Bangun Ruang": [
+          1,
+          1
+        ],
+        "Kecepatan & Debit": [
+          0,
+          1
+        ]
+      },
+      "time": "2026-12-16T10:15:00"
+    },
+    {
+      "quiz_id": "q_ipa_1",
+      "student_id": "daud",
+      "answers": [
+        1,
+        1,
+        0
+      ],
+      "score": 67,
+      "topics": {
+        "Organ Pernapasan": [
+          1,
+          1
+        ],
+        "Ekosistem": [
+          1,
+          1
+        ],
+        "Perpindahan Kalor": [
+          0,
+          1
+        ]
+      },
+      "time": "2026-12-16T14:20:00"
+    },
+    {
+      "quiz_id": "q_bindo_1",
+      "student_id": "daud",
+      "answers": [
+        1,
+        1
+      ],
+      "score": 100,
+      "topics": {
+        "Ide Pokok Paragraf": [
+          1,
+          1
+        ],
+        "Teks Eksplanasi": [
+          1,
+          1
+        ]
+      },
+      "time": "2026-12-17T09:10:00"
+    },
+    {
+      "quiz_id": "q_ips_1",
+      "student_id": "daud",
+      "answers": [
+        1,
+        0
+      ],
+      "score": 50,
+      "topics": {
+        "Keragaman Budaya": [
+          1,
+          1
+        ],
+        "Kegiatan Ekonomi": [
+          0,
+          1
+        ]
+      },
+      "time": "2026-12-17T15:45:00"
     }
   ]
 }

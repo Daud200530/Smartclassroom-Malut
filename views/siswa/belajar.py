@@ -1,18 +1,17 @@
 import streamlit as st
 from components.ui import header
-from services.db import get_materi
+from services.db import MATERIALS, fmt_date
 
 header("Belajar", "Pilih materi yang ingin dipelajari")
 
-materi = get_materi()
-pilihan = st.selectbox("Materi", materi["Judul"])
-baris = materi[materi["Judul"] == pilihan].iloc[0]
+materi = [m for m in MATERIALS if m.get("shared", True)]
+pilihan = st.selectbox("Materi", [m["title"] for m in materi])
+baris = next(m for m in materi if m["title"] == pilihan)
 
 with st.container(border=True):
-    st.subheader(baris["Judul"])
-    st.caption(f"{baris['Mapel']} | Kelas {baris['Kelas']} | {baris['Tanggal']}")
+    st.subheader(baris["title"])
+    st.caption(f"{baris['course']} | {baris['type']} | {baris['meta']} | {fmt_date(baris['updated'])}")
     st.write("Isi materi akan ditampilkan di sini (teks, video, atau PDF).")
 
 if st.button("Tandai Selesai"):
-    # TODO: simpan progres ke database
     st.success("Materi ditandai selesai.")
