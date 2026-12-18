@@ -1,6 +1,9 @@
+import streamlit as st
+from html import escape
 from components.ui import header, html, grid, stat_card, card, item, prog_row
 
-header("Halo, Emily!", "Lanjutkan belajarmu hari ini.")
+nama = escape(str((st.session_state.get("user") or {}).get("nama", "Siswa")))
+header(f"Halo, {nama}!", "Lanjutkan belajarmu hari ini.")
 
 html(grid(3,
     stat_card("Rata-rata nilai", "73%", "+2% dari minggu lalu", "trend"),

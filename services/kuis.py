@@ -98,23 +98,79 @@ def rekomendasi_rule(sid):
 def ai_tersedia():
     return bool(os.getenv("ANTHROPIC_API_KEY"))
 
+def _fallback_rekomendasi(nama, untuk, scores):
+    urut = sorted(scores.items(), key=lambda x: x[1])
+    lemah = [(t, s) for t, s in urut if s < 60]
+    sedang = [(t, s) for t, s in urut if 60 <= s < 80]
+    kuat = [(t, s) for t, s in urut if s >= 80]
+
+    lines = []
+    if untuk == "siswa":
+        lines.append(f"Halo **{nama}**, berikut rencana belajar yang disusun dari hasil kuis kamu:")
+    else:
+        lines.append(f"Berikut panduan pendampingan belajar untuk **{nama}** berdasarkan hasil kuis:")
+
+    if lemah:
+        topik_lemah = ", ".join(f"**{t}** ({s}%)" for t, s in lemah)
+        lines.append(f"1. **Prioritas utama:** Fokus dulu pada topik {topik_lemah}. Baca ulang ringkasan materi di *Pusat Belajar*, lalu kerjakan 5–10 soal latihan dasar.")
+    if sedang:
+        topik_sedang = ", ".join(f"**{t}** ({s}%)" for t, s in sedang)
+        lines.append(f"2. **Penguatan konsep:** Untuk topik {topik_sedang}, catat poin yang masih sering keliru dan diskusikan dengan guru atau teman.")
+    if kuat:
+        topik_kuat = ", ".join(f"**{t}** ({s}%)" for t, s in kuat)
+        lines.append(f"3. **Pertahankan:** Penguasaan kamu di {topik_kuat} sudah sangat baik—cukup tinjau singkat 10 menit sebelum ujian.")
+    lines.append("4. **Jadwal singkat:** Luangkan 20–30 menit per hari untuk satu topik agar progres tetap konsisten.")
+    return "\n\n".join(lines)
+
+
 def ai_rekomendasi(sid, nama, untuk):
     scores = topic_scores(sid)
-    ringkas = "\n".join(f"- {t}: {s}%" for t, s in scores.items())
-    sasaran = "siswa itu sendiri" if untuk == "siswa" else "orang tuanya"
-    prompt = (
-        f"Kamu asisten belajar sekolah. Berikut skor kuis {nama} per topik:\n{ringkas}\n\n"
-        f"Tulis saran belajar singkat dalam bahasa Indonesia yang ditujukan untuk {sasaran}. "
-        "Mulai dari topik terlemah. Beri 3-5 langkah konkret dan realistis, nada hangat dan "
-        "menyemangati. Jangan mengarang data yang tidak ada di atas."
-    )
-    try:
-        import anthropic
-        client = anthropic.Anthropic()
-        msg = client.messages.create(
-            model="claude-sonnet-5-5", max_tokens=700,
-            messages=[{"role": "user", "content": prompt}],
+    if os.getenv("ANTHROPIC_API_KEY"):
+        ringkas = "\n".join(f"- {t}: {s}%" for t, s in scores.items())
+        sasaran = "siswa itu sendiri" if untuk == "siswa" else "orang tuanya"
+        prompt = (
+            f"Kamu asisten belajar sekolah. Berikut skor kuis {nama} per topik:\n{ringkas}\n\n"
+            f"Tulis saran belajar singkat dalam bahasa Indonesia yang ditujukan untuk {sasaran}. "
+            "Mulai dari topik terlemah. Beri 3-5 langkah konkret dan realistis, nada hangat dan "
+            "menyemangati. Jangan mengarang data yang tidak ada di atas."
         )
-        return msg.content[0].text
-    except Exception as e:
-        return f"Saran AI belum bisa dibuat: {e}"
+        try:
+            import anthropic
+            client = anthropic.Anthropic()
+            msg = client.messages.create(
+                model="claude-3-5-haiku-latest", max_tokens=700,
+                messages=[{"role": "user", "content": prompt}],
+            )
+            return msg.content[0].text
+        except Exception:
+            pass
+    return _fallback_rekomendasi(nama, untuk, scores)
+
+
+def summarize_materi(judul, teks):
+    """Ringkas materi belajar menjadi poin-poin penting (gratis, dengan opsional Claude API)."""
+    teks_bersih = " ".join(teks.split())
+    if not teks_bersih:
+        return "Masukkan atau pilih materi terlebih dahulu untuk diringkas."
+
+    if os.getenv("ANTHROPIC_API_KEY"):
+        try:
+            import anthropic
+            client = anthropic.Anthropic()
+            msg = client.messages.create(
+                model="claude-3-5-haiku-latest", max_tokens=500,
+                messages=[{"role": "user", "content": (
+                    f"Ringkas materi berjudul '{judul}' berikut menjadi 3-5 poin inti "
+                    f"dalam bahasa Indonesia yang jelas dan mudah dipahami siswa:\n\n{teks_bersih[:4000]}"
+                )}],
+            )
+            return msg.content[0].text
+        except Exception:
+            pass
+
+    kalimat = [k.strip() for k in teks_bersih.replace("?", ".").replace("!", ".").split(".") if len(k.strip()) > 15]
+    if not kalimat:
+        return f"**Ringkasan {judul}:**\n\n- {teks_bersih}"
+    poin = kalimat[:4]
+    hasil = "\n".join(f"- {p}." for p in poin)
+    return f"**Ringkasan {judul}:**\n\n{hasil}\n\n*Kesimpulan: Fokus pada {len(poin)} konsep utama di atas sebelum mengerjakan kuis.*"

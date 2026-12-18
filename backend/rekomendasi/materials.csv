@@ -1,0 +1,25 @@
+material_id,subject,topic,grade_range,material_type,difficulty
+M001,Matematika,Penjumlahan,Kelas 1-2,Video,Mudah
+M002,Matematika,Penjumlahan,Kelas 1-2,Ringkasan,Mudah
+M003,Matematika,Penjumlahan,Kelas 1-2,Latihan,Mudah
+M004,Matematika,Pecahan,Kelas 4-6,Video,Sedang
+M005,Matematika,Pecahan,Kelas 4-6,Ringkasan,Sedang
+M006,Matematika,Pecahan,Kelas 4-6,Latihan,Sedang
+M007,Matematika,Bangun Datar,Kelas 3-5,Video,Sedang
+M008,Matematika,Bangun Datar,Kelas 3-5,Ringkasan,Sedang
+M009,Matematika,Bangun Datar,Kelas 3-5,Latihan,Sedang
+M010,Bahasa Indonesia,Ide Pokok,Kelas 4-6,Video,Sedang
+M011,Bahasa Indonesia,Ide Pokok,Kelas 4-6,Ringkasan,Sedang
+M012,Bahasa Indonesia,Ide Pokok,Kelas 4-6,Latihan,Sedang
+M013,Bahasa Indonesia,Kosakata,Kelas 1-6,Video,Mudah
+M014,Bahasa Indonesia,Kosakata,Kelas 1-6,Ringkasan,Mudah
+M015,Bahasa Indonesia,Kosakata,Kelas 1-6,Latihan,Mudah
+M016,IPA,Tata Surya,Kelas 5-6,Video,Sulit
+M017,IPA,Tata Surya,Kelas 5-6,Ringkasan,Sulit
+M018,IPA,Tata Surya,Kelas 5-6,Latihan,Sulit
+M019,IPA,Rantai Makanan,Kelas 4-6,Video,Sedang
+M020,IPA,Rantai Makanan,Kelas 4-6,Ringkasan,Sedang
+M021,IPA,Rantai Makanan,Kelas 4-6,Latihan,Sedang
+M022,IPAS,Lingkungan,Kelas 3-6,Video,Mudah
+M023,IPAS,Lingkungan,Kelas 3-6,Ringkasan,Mudah
+M024,IPAS,Lingkungan,Kelas 3-6,Latihan,Mudah

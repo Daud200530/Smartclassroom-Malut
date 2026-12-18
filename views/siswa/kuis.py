@@ -1,20 +1,28 @@
 import streamlit as st
 from datetime import date
 from components.ui import header, html, card, item, badge
-from services.db import class_name
-from services.kuis import STUDENT_ID, list_quizzes, get_result, submit
+from services.db import CLASSES, class_name
+from services.kuis import STUDENT_ID as _DEFAULT_SID, list_quizzes, get_result, submit
+
+STUDENT_ID = (st.session_state.get("user") or {}).get("username") or _DEFAULT_SID
 
 header("Kuis", "Kerjakan kuis dari gurumu.")
-KELAS = "bio"  # kelas siswa (AP Biology)
+kelas_pilihan = st.selectbox(
+    "Pilih Mata Pelajaran",
+    CLASSES,
+    format_func=lambda c: c["name"],
+    key="siswa_kuis_kelas",
+)
+KELAS = kelas_pilihan["id"]
 
 kuis = list_quizzes(KELAS)
 if not kuis:
-    st.info("Belum ada kuis dari guru.")
+    st.info(f"Belum ada kuis untuk {kelas_pilihan['name']}.")
     st.stop()
 
 def label(q):
     r = get_result(q["id"], STUDENT_ID)
-    return f"{q['title']} · " + (f"selesai ({r['score']})" if r else f"tenggat {q['due']}")
+    return f"{q['title']} · " + (f"selesai ({r['score']})" if r else f"tenggat {q.get('due', '-')}")
 
 q = st.selectbox("Pilih kuis", kuis, format_func=label)
 hasil = get_result(q["id"], STUDENT_ID)
@@ -31,7 +39,7 @@ if hasil:
             html(badge("Benar" if benar else "Salah", "success" if benar else "danger", dot=True))
     st.info("Lihat saran belajar di menu Rekomendasi.")
 else:
-    if date.fromisoformat(q["due"]) < date.today():
+    if q.get("due") and date.fromisoformat(q["due"]) < date.today():
         st.warning("Tenggat kuis ini sudah lewat, tapi kamu masih bisa mengerjakannya.")
     with st.form(f"kuis_{q['id']}"):
         jawab = []

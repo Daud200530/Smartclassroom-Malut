@@ -1,24 +1,24 @@
 import pandas as pd
 
 # ===== Data dari data.ts =====
-SUBJECTS = ["Sains", "Matematika", "Ilmu Sosial", "Bahasa"]
+SUBJECTS = ["Matematika", "IPA", "Bahasa Indonesia", "IPS", "PPKn", "Bahasa Inggris"]
 
 CLASSES = [
-    {"id": "bio", "name": "AP Biology", "grade": 11, "code": "AP-BIOL", "subject": "Sains", "students": 28, "next": "Besok, 09.00", "progress": 68, "lastActive": 0},
-    {"id": "calc", "name": "Calculus II", "grade": 12, "code": "MATH-CALC", "subject": "Matematika", "students": 24, "next": "Hari ini, 13.30", "progress": 45, "lastActive": 1},
-    {"id": "hist", "name": "World History", "grade": 10, "code": "HIST-WLD", "subject": "Ilmu Sosial", "students": 31, "next": "Kamis, 10.00", "progress": 80, "lastActive": 3},
-    {"id": "lit", "name": "English Literature", "grade": 11, "code": "ENGL-LIT", "subject": "Bahasa", "students": 25, "next": "Jumat, 11.00", "progress": 55, "lastActive": 4},
-    {"id": "chem", "name": "Chemistry 101", "grade": 10, "code": "CHEM-FND", "subject": "Sains", "students": 20, "next": "Rabu, 11.30", "progress": 40, "lastActive": 2},
-    {"id": "phys", "name": "Physics", "grade": 12, "code": "PHYS-ADV", "subject": "Sains", "students": 18, "next": "Hari ini, 14.00", "progress": 92, "lastActive": 5},
+    {"id": "mtk", "name": "Matematika SD", "grade": 5, "code": "SD5-MTK", "subject": "Matematika", "students": 28, "next": "Senin, 08.00", "progress": 82, "lastActive": 0},
+    {"id": "ipa", "name": "IPA SD", "grade": 5, "code": "SD5-IPA", "subject": "IPA", "students": 28, "next": "Selasa, 09.30", "progress": 76, "lastActive": 1},
+    {"id": "bindo", "name": "Bahasa Indonesia SD", "grade": 5, "code": "SD5-IND", "subject": "Bahasa Indonesia", "students": 28, "next": "Rabu, 08.00", "progress": 88, "lastActive": 2},
+    {"id": "ips", "name": "IPS SD", "grade": 5, "code": "SD5-IPS", "subject": "IPS", "students": 28, "next": "Kamis, 10.00", "progress": 74, "lastActive": 3},
+    {"id": "ppkn", "name": "PPKn SD", "grade": 5, "code": "SD5-PKN", "subject": "PPKn", "students": 28, "next": "Jumat, 08.00", "progress": 90, "lastActive": 4},
+    {"id": "bing", "name": "Bahasa Inggris SD", "grade": 5, "code": "SD5-ING", "subject": "Bahasa Inggris", "students": 28, "next": "Jumat, 10.00", "progress": 79, "lastActive": 5},
 ]
 
 ANALYTICS = {
-    "bio": {"weeks": [62, 78, 70, 84], "topics": [("Cell Division (Mitosis)", 92), ("Mendelian Crossing", 74), ("Genetic Transcription", 45)]},
-    "calc": {"weeks": [70, 72, 76, 79], "topics": [("Integration by Parts", 81), ("Series Convergence", 58)]},
-    "hist": {"weeks": [75, 77, 80, 83], "topics": [("Cold War Origins", 88), ("Industrial Revolution", 69)]},
-    "lit": {"weeks": [68, 71, 73, 74], "topics": [("Poetry Analysis", 77), ("Narrative Voice", 64)]},
-    "chem": {"weeks": [60, 66, 69, 72], "topics": [("Periodic Trends", 83), ("Stoichiometry", 52)]},
-    "phys": {"weeks": [80, 84, 87, 90], "topics": [("Kinematics", 94), ("Rotational Motion", 78)]},
+    "mtk": {"weeks": [68, 74, 79, 84], "topics": [("Pecahan & Desimal", 88), ("Bangun Ruang", 76), ("Kecepatan & Debit", 62)]},
+    "ipa": {"weeks": [70, 72, 77, 81], "topics": [("Organ Pernapasan", 85), ("Ekosistem", 79), ("Perpindahan Kalor", 64)]},
+    "bindo": {"weeks": [75, 80, 84, 88], "topics": [("Ide Pokok Paragraf", 91), ("Teks Eksplanasi", 82), ("Kalimat Efektif", 74)]},
+    "ips": {"weeks": [66, 71, 75, 78], "topics": [("Keragaman Budaya", 84), ("Kegiatan Ekonomi", 72), ("Sejarah Kemerdekaan", 65)]},
+    "ppkn": {"weeks": [80, 83, 87, 91], "topics": [("Nilai Pancasila", 93), ("Hak & Kewajiban", 86), ("Musyawarah", 84)]},
+    "bing": {"weeks": [69, 73, 77, 80], "topics": [("Daily Activities", 85), ("Simple Present Tense", 74), ("Vocabulary", 78)]},
 }
 WEEK_LABELS = ["Minggu 1", "Minggu 2", "Minggu 3", "Minggu 4"]
 
@@ -32,12 +32,12 @@ def get_analytics(class_id):
     return weeks, topics
 
 STUDENTS = [
-    {"id": "s1", "name": "John Davis", "classId": "bio", "gap": "Meiosis Phase II Steps", "risk": "high"},
-    {"id": "s2", "name": "Maya Putri", "classId": "chem", "gap": "Stoichiometry", "risk": "high"},
-    {"id": "s3", "name": "Emily Stone", "classId": "bio", "gap": "Punnett Square Probability", "risk": "medium"},
-    {"id": "s4", "name": "Rafi Pratama", "classId": "calc", "gap": "Series Convergence", "risk": "medium"},
-    {"id": "s5", "name": "Carlos Vance", "classId": "bio", "gap": "Transcription Enzymes", "risk": "low"},
-    {"id": "s6", "name": "Nadia Salsabila", "classId": "lit", "gap": "Narrative Voice", "risk": "low"},
+    {"id": "s1", "name": "John Davis", "classId": "mtk", "gap": "Kecepatan & Debit", "risk": "high"},
+    {"id": "s2", "name": "Maya Putri", "classId": "ipa", "gap": "Perpindahan Kalor", "risk": "high"},
+    {"id": "s3", "name": "Emily Stone", "classId": "mtk", "gap": "Bangun Ruang", "risk": "medium"},
+    {"id": "s4", "name": "Rafi Pratama", "classId": "ips", "gap": "Sejarah Kemerdekaan", "risk": "medium"},
+    {"id": "s5", "name": "Carlos Vance", "classId": "bindo", "gap": "Kalimat Efektif", "risk": "low"},
+    {"id": "s6", "name": "Nadia Salsabila", "classId": "bing", "gap": "Simple Present Tense", "risk": "low"},
 ]
 RISK_ORDER = {"high": 0, "medium": 1, "low": 2}
 RISK_LABEL = {"high": "Tinggi", "medium": "Sedang", "low": "Rendah"}
@@ -54,19 +54,15 @@ def _m(id, title, meta, fmt, tipe, course, updated, size, shared, review=False):
             "needsReview": review, "ai": "siap" if fmt in AI_FORMATS else "tidak"}
 
 MATERIALS = [
-    _m("m1", "Ecosystems field study guide", "PDF · 12 halaman", "PDF", "Lembar kerja", "AP Biology", "2026-10-20", 4.8, True),
-    _m("m2", "Cell structure lab slides", "Slide · 28 slide", "PPTX", "Presentasi", "AP Biology", "2026-10-19", 8.1, True),
-    _m("m13", "Cell division study notes", "PDF · 14 halaman", "PDF", "Panduan belajar", "AP Biology", "2026-10-18", 2.4, True),
-    _m("m3", "Week 4 reading pack", "PDF · 34 halaman", "PDF", "Bacaan", "English Literature", "2026-09-28", 12.3, False),
-    _m("m4", "Carbon cycle explainer", "Video · 08:42", "MP4", "Video", "Chemistry 101", "2026-09-25", 126, True),
-    _m("m5", "Genetics vocabulary set", "PDF · 6 halaman", "PDF", "Panduan belajar", "AP Biology", "2026-09-22", 0.7, False),
-    _m("m6", "Lab report rubric", "PDF · 2 halaman", "PDF", "Rubrik", "Semua kelas", "2026-09-18", 0.3, True),
-    _m("m7", "Integration practice set", "PDF · 8 halaman", "PDF", "Lembar kerja", "Calculus II", "2026-09-10", 2.1, False, True),
-    _m("m8", "Cold War timeline slides", "Slide · 22 slide", "PPTX", "Presentasi", "World History", "2026-08-30", 6.4, True, True),
-    _m("m9", "Newton's laws demo", "Video · 12:10", "MP4", "Video", "Physics", "2026-08-14", 98, False, True),
-    _m("m10", "Poetry analysis guide", "PDF · 10 halaman", "PDF", "Panduan belajar", "English Literature", "2026-07-21", 1.9, False, True),
-    _m("m11", "Periodic table quick reference", "PDF · 1 halaman", "PDF", "Bacaan", "Chemistry 101", "2026-06-02", 0.5, True, True),
-    _m("m12", "Kinematics worksheet", "PDF · 5 halaman", "PDF", "Lembar kerja", "Physics", "2026-05-18", 1.2, False, True),
+    _m("m1", "Modul Pecahan & Desimal", "PDF · 12 halaman", "PDF", "Lembar kerja", "Matematika SD", "2026-10-20", 4.8, True),
+    _m("m2", "Slide Bangun Ruang Kubus & Balok", "Slide · 24 slide", "PPTX", "Presentasi", "Matematika SD", "2026-10-19", 8.1, True),
+    _m("m3", "Ringkasan Organ Pernapasan Manusia", "PDF · 10 halaman", "PDF", "Panduan belajar", "IPA SD", "2026-10-18", 2.4, True),
+    _m("m4", "Video Rantai Makanan Ekosistem", "Video · 08:42", "MP4", "Video", "IPA SD", "2026-09-25", 126, True),
+    _m("m5", "Panduan Menentukan Ide Pokok", "PDF · 8 halaman", "PDF", "Bacaan", "Bahasa Indonesia SD", "2026-09-28", 1.8, True),
+    _m("m6", "Lembar Kerja Teks Eksplanasi", "PDF · 6 halaman", "PDF", "Lembar kerja", "Bahasa Indonesia SD", "2026-09-22", 0.9, False),
+    _m("m7", "Peta Keragaman Budaya Indonesia", "Slide · 20 slide", "PPTX", "Presentasi", "IPS SD", "2026-08-30", 6.4, True, True),
+    _m("m8", "Ringkasan Nilai-Nilai Pancasila", "PDF · 5 halaman", "PDF", "Panduan belajar", "PPKn SD", "2026-09-18", 0.7, True),
+    _m("m9", "Latihan Daily Activities & Tenses", "PDF · 7 halaman", "PDF", "Lembar kerja", "Bahasa Inggris SD", "2026-09-10", 1.5, True),
 ]
 COURSE_OPTIONS = ["Semua kelas"] + [c["name"] for c in CLASSES]
 

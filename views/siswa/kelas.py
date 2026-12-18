@@ -5,10 +5,12 @@ from services.db import CLASSES, SUBJECTS
 header("Kelas saya", "Daftar kelas yang kamu ikuti semester ini.")
 
 ENROLLED_PROGRESS = {
-    "bio": 62,
-    "calc": 48,
-    "lit": 70,
-    "chem": 41,
+    "mtk": 82,
+    "ipa": 76,
+    "bindo": 88,
+    "ips": 74,
+    "ppkn": 90,
+    "bing": 79,
 }
 
 kelas_siswa = [

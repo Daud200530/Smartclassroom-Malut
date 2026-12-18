@@ -1,0 +1,419 @@
+{
+  "quizzes": [
+    {
+      "id": "q_mtk_1",
+      "class_id": "mtk",
+      "title": "Kuis Pecahan & Bangun Ruang",
+      "created": "2026-10-15",
+      "questions": [
+        {
+          "options": [
+            "2/6",
+            "3/4",
+            "2/4",
+            "1/6"
+          ],
+          "answer": 1,
+          "topic": "Pecahan & Desimal",
+          "q": "Hasil dari 1/2 + 1/4 adalah..."
+        },
+        {
+          "options": [
+            "16 cm3",
+            "32 cm3",
+            "64 cm3",
+            "48 cm3"
+          ],
+          "answer": 2,
+          "topic": "Bangun Ruang",
+          "q": "Volume kubus dengan panjang sisi 4 cm adalah..."
+        },
+        {
+          "options": [
+            "40 km/jam",
+            "60 km/jam",
+            "80 km/jam",
+            "100 km/jam"
+          ],
+          "answer": 1,
+          "topic": "Kecepatan & Debit",
+          "q": "Jarak 120 km ditempuh dalam 2 jam. Kecepatannya adalah..."
+        }
+      ],
+      "due": "2026-12-31"
+    },
+    {
+      "id": "q_ipa_1",
+      "class_id": "ipa",
+      "title": "Kuis Organ & Ekosistem SD",
+      "created": "2026-10-16",
+      "questions": [
+        {
+          "options": [
+            "Jantung",
+            "Paru-paru",
+            "Lambung",
+            "Ginjal"
+          ],
+          "answer": 1,
+          "topic": "Organ Pernapasan",
+          "q": "Organ utama pernapasan pada manusia adalah..."
+        },
+        {
+          "options": [
+            "Konsumen I",
+            "Produsen",
+            "Pengurai",
+            "Predator"
+          ],
+          "answer": 1,
+          "topic": "Ekosistem",
+          "q": "Tumbuhan hijau dalam rantai makanan berperan sebagai..."
+        },
+        {
+          "options": [
+            "Konveksi",
+            "Radiasi",
+            "Konduksi",
+            "Evaporasi"
+          ],
+          "answer": 2,
+          "topic": "Perpindahan Kalor",
+          "q": "Perpindahan panas melalui zat padat tanpa disertai perpindahan partikel disebut..."
+        }
+      ],
+      "due": "2026-12-31"
+    },
+    {
+      "id": "q_bindo_1",
+      "class_id": "bindo",
+      "title": "Kuis Paragraf & Teks Eksplanasi",
+      "created": "2026-10-17",
+      "questions": [
+        {
+          "options": [
+            "Kalimat penjelas",
+            "Ide pokok",
+            "Judul",
+            "Kesimpulan"
+          ],
+          "answer": 1,
+          "topic": "Ide Pokok Paragraf",
+          "q": "Gagasan utama yang menjadi dasar pengembangan sebuah paragraf disebut..."
+        },
+        {
+          "options": [
+            "Narasi",
+            "Eksplanasi",
+            "Prosedur",
+            "Pantun"
+          ],
+          "answer": 1,
+          "topic": "Teks Eksplanasi",
+          "q": "Teks yang menjelaskan proses terjadinya fenomena alam atau sosial disebut teks..."
+        }
+      ],
+      "due": "2026-12-31"
+    },
+    {
+      "id": "q_ips_1",
+      "class_id": "ips",
+      "title": "Kuis Keragaman & Ekonomi SD",
+      "created": "2026-10-18",
+      "questions": [
+        {
+          "options": [
+            "Tut Wuri Handayani",
+            "Bhinneka Tunggal Ika",
+            "Ing Ngarsa Sung Tulada",
+            "Pancasila"
+          ],
+          "answer": 1,
+          "topic": "Keragaman Budaya",
+          "q": "Semboyan bangsa Indonesia yang menggambarkan keragaman adalah..."
+        },
+        {
+          "options": [
+            "Produksi",
+            "Distribusi",
+            "Konsumsi",
+            "Investasi"
+          ],
+          "answer": 1,
+          "topic": "Kegiatan Ekonomi",
+          "q": "Kegiatan menyalurkan barang dari produsen ke konsumen disebut..."
+        }
+      ],
+      "due": "2026-12-31"
+    },
+    {
+      "id": "q_ppkn_1",
+      "class_id": "ppkn",
+      "title": "Kuis Nilai Pancasila SD",
+      "created": "2026-10-19",
+      "questions": [
+        {
+          "options": [
+            "Bintang",
+            "Rantai",
+            "Pohon Beringin",
+            "Padi dan Kapas"
+          ],
+          "answer": 1,
+          "topic": "Nilai Pancasila",
+          "q": "Lambang sila kedua Pancasila adalah..."
+        },
+        {
+          "options": [
+            "Voting",
+            "Musyawarah",
+            "Debat",
+            "Kompetisi"
+          ],
+          "answer": 1,
+          "topic": "Musyawarah",
+          "q": "Menyelesaikan masalah bersama dengan berdiskusi untuk mencapai mufakat disebut..."
+        }
+      ],
+      "due": "2026-12-31"
+    },
+    {
+      "id": "q_bing_1",
+      "class_id": "bing",
+      "title": "Kuis Daily Activities SD",
+      "created": "2026-10-20",
+      "questions": [
+        {
+          "options": [
+            "go",
+            "goes",
+            "going",
+            "went"
+          ],
+          "answer": 1,
+          "topic": "Simple Present Tense",
+          "q": "She ___ to school every morning."
+        },
+        {
+          "options": [
+            "Makan siang",
+            "Makan malam",
+            "Sarapan",
+            "Minum"
+          ],
+          "answer": 2,
+          "topic": "Vocabulary",
+          "q": "Arti kata breakfast dalam bahasa Indonesia adalah..."
+        }
+      ],
+      "due": "2026-12-31"
+    }
+  ],
+  "results": [
+    {
+      "quiz_id": "4c32131e",
+      "student_id": "s3",
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "score": 67,
+      "topics": {
+        "Genetic Transcription": [
+          1,
+          1
+        ],
+        "Punnett Square Probability": [
+          1,
+          1
+        ],
+        "Genetic Translation": [
+          0,
+          1
+        ]
+      },
+      "time": "2026-12-17T19:15:45"
+    },
+    {
+      "quiz_id": "4c32131e",
+      "student_id": "junior",
+      "answers": [
+        1,
+        0,
+        1
+      ],
+      "score": 33,
+      "topics": {
+        "Genetic Transcription": [
+          1,
+          1
+        ],
+        "Punnett Square Probability": [
+          0,
+          1
+        ],
+        "Genetic Translation": [
+          0,
+          1
+        ]
+      },
+      "time": "2026-12-17T19:27:05"
+    },
+    {
+      "quiz_id": "4c32131e",
+      "student_id": "akbar",
+      "answers": [
+        1,
+        0,
+        1
+      ],
+      "score": 33,
+      "topics": {
+        "Genetic Transcription": [
+          1,
+          1
+        ],
+        "Punnett Square Probability": [
+          0,
+          1
+        ],
+        "Genetic Translation": [
+          0,
+          1
+        ]
+      },
+      "time": "2026-12-17T19:29:41"
+    },
+    {
+      "quiz_id": "4c32131e",
+      "student_id": "daud",
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "score": 67,
+      "topics": {
+        "Genetic Transcription": [
+          0,
+          1
+        ],
+        "Punnett Square Probability": [
+          1,
+          1
+        ],
+        "Genetic Translation": [
+          1,
+          1
+        ]
+      },
+      "time": "2026-12-17T19:43:24"
+    },
+    {
+      "quiz_id": "q_ipa_1",
+      "student_id": "akbar",
+      "answers": [
+        1,
+        1,
+        2
+      ],
+      "score": 100,
+      "topics": {
+        "Organ Pernapasan": [
+          1,
+          1
+        ],
+        "Ekosistem": [
+          1,
+          1
+        ],
+        "Perpindahan Kalor": [
+          1,
+          1
+        ]
+      },
+      "time": "2026-12-17T20:28:37"
+    },
+    {
+      "quiz_id": "q_bindo_1",
+      "student_id": "akbar",
+      "answers": [
+        1,
+        0
+      ],
+      "score": 50,
+      "topics": {
+        "Ide Pokok Paragraf": [
+          1,
+          1
+        ],
+        "Teks Eksplanasi": [
+          0,
+          1
+        ]
+      },
+      "time": "2026-12-17T20:29:12"
+    },
+    {
+      "quiz_id": "q_ips_1",
+      "student_id": "akbar",
+      "answers": [
+        1,
+        1
+      ],
+      "score": 100,
+      "topics": {
+        "Keragaman Budaya": [
+          1,
+          1
+        ],
+        "Kegiatan Ekonomi": [
+          1,
+          1
+        ]
+      },
+      "time": "2026-12-17T20:30:35"
+    },
+    {
+      "quiz_id": "q_ppkn_1",
+      "student_id": "akbar",
+      "answers": [
+        1,
+        1
+      ],
+      "score": 100,
+      "topics": {
+        "Nilai Pancasila": [
+          1,
+          1
+        ],
+        "Musyawarah": [
+          1,
+          1
+        ]
+      },
+      "time": "2026-12-17T20:31:23"
+    },
+    {
+      "quiz_id": "q_bing_1",
+      "student_id": "akbar",
+      "answers": [
+        1,
+        2
+      ],
+      "score": 100,
+      "topics": {
+        "Simple Present Tense": [
+          1,
+          1
+        ],
+        "Vocabulary": [
+          1,
+          1
+        ]
+      },
+      "time": "2026-12-17T20:31:51"
+    }
+  ]
+}
