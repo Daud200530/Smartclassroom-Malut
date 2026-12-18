@@ -1,27 +1,68 @@
-"""Klien HTTP untuk backend pengenalan wajah (api.py milik tim backend).
+"""Klien HTTP untuk backend pengenalan wajah (backend/api.py).
 
-Backend harus sudah jalan (python api.py). Alamatnya bisa diganti lewat
-environment variable FACE_API_URL, default http://127.0.0.1:5000
+Alamat backend dibaca dari environment variable FACE_API_URL atau Streamlit
+Secrets (st.secrets["FACE_API_URL"]), default http://127.0.0.1:5000.
 """
 import os
 import requests
 
-API_URL = os.getenv("FACE_API_URL", "http://127.0.0.1:5000").rstrip("/")
-# Foto pertama lama: backend baru memuat model DeepFace saat itu (bisa sambil mengunduh bobot).
-TIMEOUT = int(os.getenv("FACE_API_TIMEOUT", "180"))
+
+def get_api_url():
+    """Ambil URL backend dari env atau st.secrets, default http://127.0.0.1:5000."""
+    env_url = os.getenv("FACE_API_URL", "").strip()
+    if env_url:
+        return env_url.rstrip("/")
+    try:
+        import streamlit as st
+        secret_url = str(st.secrets.get("FACE_API_URL", "")).strip()
+        if secret_url:
+            return secret_url.rstrip("/")
+    except Exception:
+        pass
+    return "http://127.0.0.1:5000"
+
+
+def is_remote_configured():
+    """True jika FACE_API_URL diarahkan ke server terpisah (bukan localhost)."""
+    url = get_api_url().lower()
+    return not (
+        url.startswith("http://127.0.0.1")
+        or url.startswith("http://localhost")
+        or url.startswith("https://127.0.0.1")
+        or url.startswith("https://localhost")
+    )
+
+
+def _get_timeout():
+    try:
+        return int(os.getenv("FACE_API_TIMEOUT", "180"))
+    except ValueError:
+        return 180
+
+
+def health_status(timeout=12):
+    """Kembalikan (dict_info, pesan_error). Jika berhasil, pesan_error is None."""
+    api_url = get_api_url()
+    try:
+        r = requests.get(f"{api_url}/api/health", timeout=timeout)
+        r.raise_for_status()
+        return r.json(), None
+    except requests.Timeout:
+        return None, f"Timeout menghubungi {api_url} setelah {timeout} detik (backend mungkin sedang bangun / cold start)."
+    except requests.RequestException as err:
+        return None, f"Tidak dapat terhubung ke {api_url}: {err}"
+    except ValueError:
+        return None, f"Respons /api/health dari {api_url} bukan JSON valid."
 
 
 def health():
     """Mengembalikan dict status backend, atau None bila backend tidak bisa dihubungi."""
-    try:
-        r = requests.get(f"{API_URL}/api/health", timeout=3)
-        return r.json()
-    except (requests.RequestException, ValueError):
-        return None
+    info, _ = health_status()
+    return info
 
 
 def backend_siap(info, butuh_identitas=True):
-    """True bila backend aktif, model YOLO siap, database terhubung, dan identitas siap (jika diminta)."""
+    """True bila backend aktif, model deteksi siap, database terhubung, dan identitas siap (jika diminta)."""
     if not info:
         return False
     identitas_ok = info.get("pengenalan_identitas") == "siap" if butuh_identitas else True
@@ -32,17 +73,36 @@ def backend_siap(info, butuh_identitas=True):
     )
 
 
+def get_json(path, params=None, timeout=15):
+    """GET ke backend dan kembalikan dict JSON, atau None jika gagal."""
+    api_url = get_api_url()
+    try:
+        r = requests.get(f"{api_url}{path}", params=params, timeout=timeout)
+        r.raise_for_status()
+        return r.json()
+    except (requests.RequestException, ValueError):
+        return None
+
+
 def _kirim(path, **kwargs):
     """POST ke backend; selalu mengembalikan dict dengan kunci 'status'."""
+    api_url = get_api_url()
+    timeout = _get_timeout()
     try:
-        r = requests.post(f"{API_URL}{path}", timeout=TIMEOUT, **kwargs)
+        r = requests.post(f"{api_url}{path}", timeout=timeout, **kwargs)
     except requests.Timeout:
-        return {"status": "error",
-                "pesan": f"Backend belum merespons dalam {TIMEOUT} detik. Foto pertama memang lama "
-                         "(model dimuat). Lihat terminal backend, lalu coba lagi."}
+        return {
+            "status": "error",
+            "pesan": (
+                f"Backend belum merespons dalam {timeout} detik. "
+                "Jika memakai Hugging Face Spaces, container mungkin sedang bangun; coba ulangi sebentar lagi."
+            ),
+        }
     except requests.RequestException:
-        return {"status": "error",
-                "pesan": "Backend wajah tidak dapat dihubungi. Pastikan api.py sedang berjalan."}
+        return {
+            "status": "error",
+            "pesan": f"Backend wajah di {api_url} tidak dapat dihubungi. Pastikan api.py sedang berjalan.",
+        }
 
     try:
         data = r.json()

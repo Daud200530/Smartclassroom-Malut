@@ -5,3 +5,4 @@ deepface==0.0.104
 opencv-python==5.0.0.93
 numpy==2.5.4
 requests==2.34.2
+onnxruntime>=1.19.0

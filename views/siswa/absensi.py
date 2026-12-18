@@ -2,22 +2,14 @@ import hashlib
 from html import escape
 import pandas as pd
 import streamlit as st
-from components.ui import header, html, badge
-from services.face_api import health, backend_siap, recognize
+from components.ui import badge, header, html, pastikan_backend_wajah
 from services.absensi_db import db_tersedia, riwayat_absensi
+from services.face_api import recognize
 
 header("Absensi", "Absen hari ini dengan pengenalan wajah")
 
 # --- Status backend ---
-info = health()
-if not backend_siap(info):
-    st.error(
-        "Layanan pengenalan wajah belum aktif. "
-        "Jalankan backend dari folder `backend` (`python api.py`), lalu muat ulang halaman."
-    )
-    if info and info.get("error"):
-        st.caption(f"Detail: {info['error']}")
-    st.stop()
+pastikan_backend_wajah(butuh_identitas=True)
 
 # --- Ambil foto ---
 foto = st.camera_input("Arahkan wajah ke kamera, lalu ambil foto")
@@ -46,8 +38,11 @@ if status == "dikenali":
             f"<div class='s'>NIM {escape(str(hasil.get('nim', '-')))}</div>"
         )
         html(
-            badge("Sudah absen hari ini" if sudah else "Absen tercatat",
-                  "warning" if sudah else "success", dot=True)
+            badge(
+                "Sudah absen hari ini" if sudah else "Absen tercatat",
+                "warning" if sudah else "success",
+                dot=True,
+            )
         )
         st.write(f"{hasil.get('tanggal', '-')} · {hasil.get('waktu', '-')} · {hasil.get('status_absensi', '-')}")
     if sudah:
@@ -55,22 +50,24 @@ if status == "dikenali":
     else:
         st.success("Absen berhasil dicatat.")
 
-    # Riwayat absen untuk NIM yang dikenali (baca langsung dari database)
+    # Riwayat absen untuk NIM yang dikenali
     if db_tersedia() and hasil.get("nim"):
         riwayat = riwayat_absensi(hasil["nim"], limit=30)
         if riwayat:
             with st.expander("Riwayat absensi"):
                 st.dataframe(
-                    pd.DataFrame(riwayat)[["tanggal", "waktu", "status"]]
-                    .rename(columns={"tanggal": "Tanggal", "waktu": "Waktu", "status": "Status"}),
-                    hide_index=True, width="stretch",
+                    pd.DataFrame(riwayat)[["tanggal", "waktu", "status"]].rename(
+                        columns={"tanggal": "Tanggal", "waktu": "Waktu", "status": "Status"}
+                    ),
+                    hide_index=True,
+                    width="stretch",
                     alt="Tabel riwayat absensi wajah siswa",
                 )
 elif status == "tidak_dikenali":
     pesan = str(hasil.get("pesan", "Wajah tidak dikenali")).rstrip(". ")
     st.warning(f"{pesan}. Coba ambil foto lagi dari posisi lebih terang, wajah menghadap lurus ke kamera.")
     jarak = hasil.get("distance")
-    batas = hasil.get("threshold", 0.40)
+    batas = hasil.get("threshold", 0.30)
     if isinstance(jarak, (int, float)):
         st.caption(f"Jarak ke wajah terdekat: {jarak:.3f} (dikenali jika {batas:.3f} atau lebih kecil).")
 else:

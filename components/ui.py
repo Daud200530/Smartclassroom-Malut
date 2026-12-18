@@ -182,3 +182,47 @@ def rekomendasi_page():
         with st.container(border=True):
             st.markdown(f"**{mapel}**")
             st.write(teks)
+
+
+def pastikan_backend_wajah(butuh_identitas=True):
+    """Periksa kesiapan backend wajah; tampilkan panduan jelas & opsi uji kamera bila belum aktif."""
+    from services.face_api import backend_siap, get_api_url, health_status, is_remote_configured
+
+    info, err_msg = health_status()
+    if backend_siap(info, butuh_identitas=butuh_identitas):
+        return info
+
+    api_url = get_api_url()
+    if info and info.get("model_yolo11") == "siap" and info.get("database") == "terhubung":
+        st.warning(
+            f"Backend di `{api_url}` aktif, tetapi belum ada identitas wajah terdaftar di database. "
+            "Daftarkan minimal satu wajah di menu Registrasi Wajah terlebih dahulu."
+        )
+    elif is_remote_configured():
+        st.error(
+            f"Layanan pengenalan wajah di `{api_url}` belum merespons. "
+            "Jika memakai Hugging Face Spaces, server mungkin sedang bangun (cold start 15–60 detik) atau URL Secrets belum sesuai."
+        )
+    else:
+        st.error(
+            "Layanan pengenalan wajah belum aktif (`FACE_API_URL` masih mengarah ke `http://127.0.0.1:5000`).\n\n"
+            "- **Jika dijalankan lokal:** jalankan `python api.py` dari folder `backend`.\n"
+            "- **Jika di-deploy ke Streamlit Cloud:** backend di folder `backend/` **wajib ikut di-hosting terpisah** "
+            "(mis. ke Hugging Face Spaces menggunakan `backend/Dockerfile`), lalu tambahkan "
+            "`FACE_API_URL = \"https://<space-anda>.hf.space\"` di **App Settings → Secrets** Streamlit Cloud."
+        )
+
+    detail = (info or {}).get("error") or err_msg
+    if detail:
+        st.caption(f"Detail teknis: {detail}")
+
+    if st.button("Hubungkan ulang ke backend", type="primary", key=f"retry_backend_{butuh_identitas}"):
+        st.rerun()
+
+    with st.expander("Uji kamera browser (tanpa backend)"):
+        st.caption("Gunakan ini hanya untuk memastikan izin kamera di browser berjalan normal.")
+        test_snap = st.camera_input("Pratinjau kamera", key=f"uji_cam_{butuh_identitas}")
+        if test_snap is not None:
+            st.success("Kamera browser berfungsi normal! Tinggal hubungkan backend untuk memproses foto.")
+
+    st.stop()

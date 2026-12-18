@@ -5,8 +5,8 @@ from services.absensi_db import DB_PATH, db_tersedia, daftar_mahasiswa, foto_mah
 header("Validasi Wajah", "Tinjau foto wajah yang terdaftar untuk setiap mahasiswa")
 
 if not db_tersedia():
-    st.error("Database tidak ditemukan. Atur lokasinya lewat variabel SMART_DB_PATH.")
-    st.caption(f"Lokasi yang dicari: {DB_PATH}")
+    st.error("Database tidak tersedia. Pastikan backend aktif (`FACE_API_URL`) atau `SMART_DB_PATH` sesuai.")
+    st.caption(f"Lokasi DB lokal: {DB_PATH}")
     st.stop()
 
 mhs = daftar_mahasiswa()

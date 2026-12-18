@@ -1,7 +1,7 @@
 from html import escape
 import streamlit as st
-from components.ui import header
-from services.face_api import health, backend_siap, register
+from components.ui import header, pastikan_backend_wajah
+from services.face_api import register
 
 TARGET = 10   # jumlah foto yang disarankan
 MINIMAL = 5   # batas minimal di halaman ini (backend sendiri meminta >= 3 foto valid)
@@ -10,15 +10,7 @@ MAKS = 30     # batas backend
 header("Registrasi Wajah", "Daftarkan wajahmu supaya bisa absen otomatis")
 
 # --- Status backend ---
-info = health()
-if not backend_siap(info, butuh_identitas=False):
-    st.error(
-        "Layanan pengenalan wajah belum aktif. "
-        "Jalankan backend dari folder `backend` (`python api.py`), lalu muat ulang halaman."
-    )
-    if info and info.get("error"):
-        st.caption(f"Detail: {info['error']}")
-    st.stop()
+pastikan_backend_wajah(butuh_identitas=False)
 
 st.session_state.setdefault("rw_foto", [])   # foto dari kamera
 st.session_state.setdefault("rw_cam", 0)     # ganti key kamera agar kembali kosong setelah foto disimpan
@@ -41,16 +33,16 @@ tab_kamera, tab_unggah = st.tabs(["Ambil dari kamera", "Unggah foto"])
 with tab_kamera:
     snap = st.camera_input("Ambil foto", key=f"rw_cam_{st.session_state.rw_cam}")
     if snap is not None:
-        st.info("Foto ini belum tersimpan. Klik **Simpan foto ini** supaya ikut dihitung.")
-        if st.button("Simpan foto ini", type="primary", key="rw_simpan"):
-            st.session_state.rw_foto.append(snap.getvalue())
-            st.session_state.rw_cam += 1
-            st.rerun()
+        st.session_state.rw_foto.append(snap.getvalue())
+        st.session_state.rw_cam += 1
+        st.rerun()
 
 with tab_unggah:
     unggahan = st.file_uploader(
-        "Pilih beberapa foto (JPG atau PNG)", type=["jpg", "jpeg", "png"],
-        accept_multiple_files=True, key="rw_unggah",
+        "Pilih beberapa foto (JPG atau PNG)",
+        type=["jpg", "jpeg", "png"],
+        accept_multiple_files=True,
+        key="rw_unggah",
     )
 
 semua = list(st.session_state.rw_foto) + [f.getvalue() for f in (unggahan or [])]
@@ -64,9 +56,14 @@ if semua:
         kolom[i % 6].image(data, alt=f"Pratinjau foto wajah ke-{i + 1}")
     if len(semua) > 12:
         st.caption(f"... dan {len(semua) - 12} foto lainnya.")
-if st.session_state.rw_foto and st.button("Hapus foto dari kamera", key="rw_hapus"):
-    st.session_state.rw_foto = []
-    st.rerun()
+if st.session_state.rw_foto:
+    c_undo, c_clear = st.columns(2)
+    if c_undo.button("Hapus foto kamera terakhir", key="rw_hapus_satu", width="stretch"):
+        st.session_state.rw_foto.pop()
+        st.rerun()
+    if c_clear.button("Hapus semua foto dari kamera", key="rw_hapus", width="stretch"):
+        st.session_state.rw_foto = []
+        st.rerun()
 
 # --- Kirim ---
 perbarui = st.checkbox("Perbarui data wajah jika NIM ini sudah terdaftar", key="rw_perbarui")
